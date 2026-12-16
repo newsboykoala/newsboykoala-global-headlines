@@ -1,20 +1,392 @@
 {
   "schemaVersion": 1,
   "entries": {
-    "14050881abe00c4fe2d3affd44ee470efad669f19c8b5818791eed5a759566a1": {
-      "titleKo": "라이브: ABC 뉴스 라이브",
-      "model": "gemini-2.5-flash",
-      "translatedAt": "2026-12-16T07:35:57.867Z",
-      "updatedAt": "2026-12-16T07:35:57.867Z"
-    },
     "dc11aa025bed92c870c13be2763f1fadb277f519c8888b13cba93bbf353374b7": {
       "titleKo": "자민당, 세제 개정 막바지 논의... 법인사업세의 지방 재분배 의견 교환",
       "model": "gemini-2.5-flash",
-      "translatedAt": "2026-12-16T07:35:57.867Z",
-      "updatedAt": "2026-12-16T07:35:57.867Z"
+      "translatedAt": "2026-12-16T18:23:16.170Z",
+      "updatedAt": "2026-12-16T18:23:16.170Z"
     },
     "cda79890a2dc434bfed40063fad3f71fdb56bf5b7512dbbe821dd7eb52a27ab0": {
       "titleKo": "미중 정상회담 올해 4번째, 이례적 빈도... 논의에 진전은?",
+      "model": "gemini-2.5-flash",
+      "translatedAt": "2026-12-16T18:23:16.170Z",
+      "updatedAt": "2026-12-16T18:23:16.170Z"
+    },
+    "4c98d4eec6701bb0e0bc956197a257096eadf3a05574d4539aa49485c52dcc65": {
+      "titleKo": "우크라이나: 부서진 버스 정류장이 키이우를 향한 러시아의 최근 공격을 증언하다",
+      "model": "gemini-2.5-flash",
+      "translatedAt": "2026-12-16T18:23:16.170Z",
+      "updatedAt": "2026-12-16T18:23:16.170Z"
+    },
+    "16779a75ae0fbec18b9d54b0a9d2a773223e309666c7af2c47a6cf7c0e5266de": {
+      "titleKo": "미나미토리시마 해저 희토류 \"2030년대 전반 생산 시작 목표로 검토\"",
+      "model": "gemini-2.5-flash",
+      "translatedAt": "2026-12-16T18:23:16.170Z",
+      "updatedAt": "2026-12-16T18:23:16.170Z"
+    },
+    "23e2e9757ac39a1edae6a08f7ace90367b4764f979dfabd1908135b4ac9abc68": {
+      "titleKo": "참의원 야당 6당, 참의원 특별위 \"모리야마 문부과학상 등 출석해 충분한 질의 시간을\"",
+      "model": "gemini-2.5-flash",
+      "translatedAt": "2026-12-16T18:23:16.170Z",
+      "updatedAt": "2026-12-16T18:23:16.170Z"
+    },
+    "5537b429dbd149624118de5cc121fc5ca8381d3703020a6d0c95a75fe218bab7": {
+      "titleKo": "닛케이 평균주가 소폭 하락, 오후 들어 매수세 강화돼",
+      "model": "gemini-2.5-flash",
+      "translatedAt": "2026-12-16T18:23:16.170Z",
+      "updatedAt": "2026-12-16T18:23:16.170Z"
+    },
+    "46747b89cb4095ed2341e894d44c36b175e44fc11e56998abe007d82ceb49f5c": {
+      "titleKo": "다카이치, 트럼프에게 일본 안보 정책 계획 변경 사항 설명해",
+      "model": "gemini-2.5-flash",
+      "translatedAt": "2026-12-16T18:23:16.170Z",
+      "updatedAt": "2026-12-16T18:23:16.170Z"
+    },
+    "9f9f93dd3ee6607060a3dd926dcc08544e3b6ca167391647161ed3a2fc0550f7": {
+      "titleKo": "네덜란드에서는 지하 깊은 곳에서 크리스마스의 즐거움을 찾을 수 있다",
+      "model": "gemini-2.5-flash",
+      "translatedAt": "2026-12-16T18:23:16.170Z",
+      "updatedAt": "2026-12-16T18:23:16.170Z"
+    },
+    "0766e070c244657a365842e2aec3222e1185e6919d460c64aec9970bddaf064e": {
+      "titleKo": "이스라엘 새 안보장관, 옴 확산 속 교도소 개혁 다짐",
+      "model": "gemini-2.5-flash",
+      "translatedAt": "2026-12-16T18:23:16.170Z",
+      "updatedAt": "2026-12-16T18:23:16.170Z"
+    },
+    "c64b985297eafc2f2e7e2116f4ad8dbb9c8ba8f0df3d0a5470db6b2e1bb59b35": {
+      "titleKo": "트래블롯지, 영국 내 노숙인 예약 취소로 '비인자하다' 비판 받아",
+      "model": "gemini-2.5-flash",
+      "translatedAt": "2026-12-16T18:23:16.170Z",
+      "updatedAt": "2026-12-16T18:23:16.170Z"
+    },
+    "60505cbe817c58097efdec97d445c14d71cdd830d841a0f87fe7ff63fe299356": {
+      "titleKo": "앤디 번햄이 그렇게 똑똑하다면, 왜 화석연료 로비의 주장을 앵무새처럼 따라 하는가? | 조지 몬비오트",
+      "model": "gemini-2.5-flash",
+      "translatedAt": "2026-12-16T18:23:16.170Z",
+      "updatedAt": "2026-12-16T18:23:16.170Z"
+    },
+    "988cc293fdc2fdce3cc7c74434c8b0bcfd269d69f0f72a574d9e088497abbe4e": {
+      "titleKo": "석면 산재 15년 연속 1,000명 넘어",
+      "model": "gemini-2.5-flash",
+      "translatedAt": "2026-12-16T18:23:16.170Z",
+      "updatedAt": "2026-12-16T18:23:16.170Z"
+    },
+    "375c66f0dff414813da9091a968194fccaa40aff928ab9cf90a7dba119514903": {
+      "titleKo": "러시아와 우크라이나, 대규모 포로 교환 진행 중… 양측에서 각 500명 교환",
+      "model": "gemini-2.5-flash",
+      "translatedAt": "2026-12-16T18:23:16.170Z",
+      "updatedAt": "2026-12-16T18:23:16.170Z"
+    },
+    "242172fd5718adf157d0d55f7e603c622c7ef8004c8af104cd04c878ccd65315": {
+      "titleKo": "후쿠오카현 의회 해외 활동, 의원 마사지 비용도 공금으로 지출됐나",
+      "model": "gemini-2.5-flash",
+      "translatedAt": "2026-12-16T18:23:16.170Z",
+      "updatedAt": "2026-12-16T18:23:16.170Z"
+    },
+    "834010be687021340378f18c1b797bd7599b11d5ebbd787538b8365a57dd94cb": {
+      "titleKo": "일본 무역 적자 확대, 에너지 수입이 수출 상쇄",
+      "model": "gemini-2.5-flash",
+      "translatedAt": "2026-12-16T18:23:16.170Z",
+      "updatedAt": "2026-12-16T18:23:16.170Z"
+    },
+    "48e335268d7bf87a65446754f3b0a7a3d6596586d5d1916bcb2818daec6b8810": {
+      "titleKo": "인도 동부 광산 폭발 사망자 18명으로 늘어… 실종자 생존 희망 점점 사라져",
+      "model": "gemini-2.5-flash",
+      "translatedAt": "2026-12-16T18:23:16.170Z",
+      "updatedAt": "2026-12-16T18:23:16.170Z"
+    },
+    "a41824a0f436f38502a208b3ab00893c48242bda7b8b18aae19509f9d6e5eac2": {
+      "titleKo": "조세특례조치 적용액 상위 10개사 사명 공개 방침",
+      "model": "gemini-2.5-flash",
+      "translatedAt": "2026-12-16T18:23:16.170Z",
+      "updatedAt": "2026-12-16T18:23:16.170Z"
+    },
+    "3a4e9110a1bc8d7466701847de76eeb60912f848048eda071126e7596fe7e23f": {
+      "titleKo": "미쓰비시중공업, 항공기 부품 금형 등 무상 보관시켜 권고... 공정취",
+      "model": "gemini-2.5-flash",
+      "translatedAt": "2026-12-16T18:23:16.170Z",
+      "updatedAt": "2026-12-16T18:23:16.170Z"
+    },
+    "fe0237302987787719e80504af1e1f5169ad42f8616b6949bd42868a6d2f5cd6": {
+      "titleKo": "호주 사이버 공격: 데이터 유출 물결에 대해 지금까지 우리가 알고 있는 것",
+      "model": "gemini-2.5-flash",
+      "translatedAt": "2026-12-16T18:23:16.170Z",
+      "updatedAt": "2026-12-16T18:23:16.170Z"
+    },
+    "3ee91a0a2ee47bcc94ec4c2e5e0816192513c39e712b082cdb903d5d6a8b845c": {
+      "titleKo": "2026년은 스모 상위권 남자들에게 조용히 놀라움을 준 해였다",
+      "model": "gemini-2.5-flash",
+      "translatedAt": "2026-12-16T18:23:16.170Z",
+      "updatedAt": "2026-12-16T18:23:16.170Z"
+    },
+    "6c5c13edf72789866845f95c18a46d314b5a90daed2fcfd6a28c710823b7f1c0": {
+      "titleKo": "인도 탄광 폭발 사고 후 사망자 증가",
+      "model": "gemini-2.5-flash",
+      "translatedAt": "2026-12-16T18:23:16.170Z",
+      "updatedAt": "2026-12-16T18:23:16.170Z"
+    },
+    "4d35b4b91c5b90e7051f7687de1755a586a89b27c0ef30ddfb80168df288e731": {
+      "titleKo": "최신 뉴스 속보 | 2026년 12월 16일 – 아침",
+      "model": "gemini-2.5-flash",
+      "translatedAt": "2026-12-16T18:23:16.170Z",
+      "updatedAt": "2026-12-16T18:23:16.170Z"
+    },
+    "7777218216c78cc4e1cd123f170a2ae9b9ec89129ee6d870f5e3e4e43dc37929": {
+      "titleKo": "히드로 공항 확장 없이는 번햄의 성장 계획은 터무니없다, 전 낫웨스트 의장 밝혀",
+      "model": "gemini-2.5-flash",
+      "translatedAt": "2026-12-16T18:23:16.170Z",
+      "updatedAt": "2026-12-16T18:23:16.170Z"
+    },
+    "2cd2752cbdc5b3b91cc113811cf3a4ca6482dc9bb673206adcc6614ad76a7d3c": {
+      "titleKo": "카렌 리드 사건 연대기",
+      "model": "gemini-2.5-flash",
+      "translatedAt": "2026-12-16T18:23:16.170Z",
+      "updatedAt": "2026-12-16T18:23:16.170Z"
+    },
+    "f123b848a0b4d581c58afbd16a2e2c6f508190509c6efa1d9177db8c622b109b": {
+      "titleKo": "시리아 공습 초기 이스라엘군 조사, 포탄이 목표물에서 약 1마일 벗어난 것으로 나타나… 이유는 불분명",
+      "model": "gemini-2.5-flash",
+      "translatedAt": "2026-12-16T18:23:16.170Z",
+      "updatedAt": "2026-12-16T18:23:16.170Z"
+    },
+    "7646f0164bbe27a3cbbe1ed9278c0d84143caa8648633497aefa950cd004477b": {
+      "titleKo": "뉴욕 검찰, 젠슨 황과 메가스피드 관련해 엔비디아 조사 중",
+      "model": "gemini-2.5-flash",
+      "translatedAt": "2026-12-16T18:23:16.170Z",
+      "updatedAt": "2026-12-16T18:23:16.170Z"
+    },
+    "c21d51070293978136f6bf60f401cd4c1031ba33c2a9db3909ca93969faec800": {
+      "titleKo": "정부, 북부 및 가자 국경 복구를 위한 8,800만 달러 자금 복원",
+      "model": "gemini-2.5-flash",
+      "translatedAt": "2026-12-16T18:23:16.170Z",
+      "updatedAt": "2026-12-16T18:23:16.170Z"
+    },
+    "d2dd0eab5a988de1685746ca78f9e2e240e50e99a2dea43e81fe0611409bfc75": {
+      "titleKo": "시리아 남부서 이스라엘 포격으로 UN 평화유지군 2명 사망, 구테흐스 사무총장 밝혀",
+      "model": "gemini-2.5-flash",
+      "translatedAt": "2026-12-16T18:23:16.170Z",
+      "updatedAt": "2026-12-16T18:23:16.170Z"
+    },
+    "b0deb40e9ef3e4cee6f2437b82bf367ddd7f31e7181301f55d001e3205fc134c": {
+      "titleKo": "초정통파 영적 지도자, 군대에 하레디가 있을 자리는 없다고 밝혀",
+      "model": "gemini-2.5-flash",
+      "translatedAt": "2026-12-16T18:23:16.170Z",
+      "updatedAt": "2026-12-16T18:23:16.170Z"
+    },
+    "6fdabfbee2525749e95ef994e3dfc1b65b9cc18bd2536ef529cd2cfcdb55d9b1": {
+      "titleKo": "유럽은 하이브리드전에 대응할 준비가 되어 있는가?",
+      "model": "gemini-2.5-flash",
+      "translatedAt": "2026-12-16T18:23:16.170Z",
+      "updatedAt": "2026-12-16T18:23:16.170Z"
+    },
+    "41012bf0614cb0ff6df211832476d36f1e25703fc9b59509f8083c16ffc37b48": {
+      "titleKo": "미 법무부, 주요 은행들이 트럼프와 대통령 연관 기업들을 '디뱅킹'했다고 비난 — 라이브",
+      "model": "gemini-2.5-flash",
+      "translatedAt": "2026-12-16T18:23:16.170Z",
+      "updatedAt": "2026-12-16T18:23:16.170Z"
+    },
+    "d6ee68384c07706503792fe3cc60811005f879c45ca5f0f52ef70e857d6becce": {
+      "titleKo": "캘리포니아에서 2억 달러 상당의 도난당한 엔비디아 칩 회수, 경찰 발표",
+      "model": "gemini-2.5-flash",
+      "translatedAt": "2026-12-16T18:23:16.170Z",
+      "updatedAt": "2026-12-16T18:23:16.170Z"
+    },
+    "fa9ab98115487f4daf77182beabd098575252cf9dc0a57ce0a0694edc1fb0af2": {
+      "titleKo": "이스라엘군, 시리아 내 UN 시설에 오발탄 떨어져 네팔 평화유지군 4명 사망했다고 밝혀",
+      "model": "gemini-2.5-flash",
+      "translatedAt": "2026-12-16T18:23:16.170Z",
+      "updatedAt": "2026-12-16T18:23:16.170Z"
+    },
+    "6275527a4ab6d82a4238f8e000954aacaf747364d564bbc11796235c74248b7c": {
+      "titleKo": "중대사기조사청, 택배회사 에브리 수사 중… 리즈에서 2명 체포",
+      "model": "gemini-2.5-flash",
+      "translatedAt": "2026-12-16T18:23:16.170Z",
+      "updatedAt": "2026-12-16T18:23:16.170Z"
+    },
+    "bea019efae18cb5614f68a0f4c8bc0d87f97af3cfedfcd09ece6377a6c0f8141": {
+      "titleKo": "미국 시리아 특사, UN과 이스라엘의 평화유지군 피살 검토를 위해 인내심 촉구",
+      "model": "gemini-2.5-flash",
+      "translatedAt": "2026-12-16T18:23:16.170Z",
+      "updatedAt": "2026-12-16T18:23:16.170Z"
+    },
+    "51ca66f30dbd29cdfb1dcd70fd9e7190943dbd79346dd0c153f4db5140889e24": {
+      "titleKo": "프랑스 극우 정당, 유가족 반대에도 홀로코스트 생존자 추모식 참석 예정",
+      "model": "gemini-2.5-flash",
+      "translatedAt": "2026-12-16T18:23:16.170Z",
+      "updatedAt": "2026-12-16T18:23:16.170Z"
+    },
+    "8399f71aeb67e505ed20ee699adb95708f860ebf7ad7659c31c8c031314df4f5": {
+      "titleKo": "대법원, 트랜스젠더 선수 정책 관련 공방에 개입하지 않기로",
+      "model": "gemini-2.5-flash",
+      "translatedAt": "2026-12-16T18:23:16.170Z",
+      "updatedAt": "2026-12-16T18:23:16.170Z"
+    },
+    "3efb7a311247c127f154013b7a14d761c2dedc30f432aff585f9889574b1bc92": {
+      "titleKo": "아이젠코트와 허커비, 총리의 다가오는 트럼프와의 회동 논의",
+      "model": "gemini-2.5-flash",
+      "translatedAt": "2026-12-16T18:23:16.170Z",
+      "updatedAt": "2026-12-16T18:23:16.170Z"
+    },
+    "e23c185b1489ff2c5e40bec068e2941bb84dfe66a554536ecfa715ea26359a3d": {
+      "titleKo": "민주당, 공공요금 상승에 따라 AI 데이터 센터에 세금 부과 추진",
+      "model": "gemini-2.5-flash",
+      "translatedAt": "2026-12-16T18:23:16.170Z",
+      "updatedAt": "2026-12-16T18:23:16.170Z"
+    },
+    "33b5d63e19b4a4ac513400cd7f5c35efc6f066eefe41a2c41ab27604702329e5": {
+      "titleKo": "샤스 영적 지도부, '좌파' 아이젠코트 정부 합류 거부",
+      "model": "gemini-2.5-flash",
+      "translatedAt": "2026-12-16T18:23:16.170Z",
+      "updatedAt": "2026-12-16T18:23:16.170Z"
+    },
+    "44e1e66de1d8a4558c703425f96c3d17b420f901d6cf38229a1fa736a816765e": {
+      "titleKo": "플로리다 부부, 반려 너구리가 아기를 물어 죽인 후 기소돼",
+      "model": "gemini-2.5-flash",
+      "translatedAt": "2026-12-16T18:23:16.170Z",
+      "updatedAt": "2026-12-16T18:23:16.170Z"
+    },
+    "20cfcea10e584c43086141d2b6bd9a90b0d3ef6740cfeeb93959be58c5448266": {
+      "titleKo": "시리아 내 UN 초소 오인 포격으로 사망자 4명으로 늘어",
+      "model": "gemini-2.5-flash",
+      "translatedAt": "2026-12-16T18:23:16.170Z",
+      "updatedAt": "2026-12-16T18:23:16.170Z"
+    },
+    "faa0a8a1effe0f5dcd398e6a9ba54113b2b7db30119f3300f01786456c3e1137": {
+      "titleKo": "쿠바, 크리스마스 앞두고 700명 이상의 수감자 석방한다고 밝혀",
+      "model": "gemini-2.5-flash",
+      "translatedAt": "2026-12-16T18:23:16.170Z",
+      "updatedAt": "2026-12-16T18:23:16.170Z"
+    },
+    "350c7e76eba3e4a83d5047f6c42e0ee3aaa5bbc69f773ed0bdb62710af800655": {
+      "titleKo": "프랑스: 르펜의 국민연합(RN), 홀로코스트 생존자 추모식 불참 요구 거부",
+      "model": "gemini-2.5-flash",
+      "translatedAt": "2026-12-16T18:23:16.170Z",
+      "updatedAt": "2026-12-16T18:23:16.170Z"
+    },
+    "5c1507c6a73b0ae309f63f41f01120044404b841d239de184dbe62e12c0b5a45": {
+      "titleKo": "폴리마켓 베팅으로 재판 받는 군인, 기밀 정보 수령 인정",
+      "model": "gemini-2.5-flash",
+      "translatedAt": "2026-12-16T18:23:16.170Z",
+      "updatedAt": "2026-12-16T18:23:16.170Z"
+    },
+    "9adbf21557524ffc453a102320156e0683e24823363b318bf8c82c39450a2f9c": {
+      "titleKo": "더 레인지, 홈베이스, 윌코, 사이버 보안 사고 피해 입어",
+      "model": "gemini-2.5-flash",
+      "translatedAt": "2026-12-16T18:23:16.170Z",
+      "updatedAt": "2026-12-16T18:23:16.170Z"
+    },
+    "8e911db689d51ab1b35b16850e044955826eb63f55789fd9b04975bc040aab20": {
+      "titleKo": "교통부 장관, 민간항공국이 외국 항공사를 심사하도록 결정",
+      "model": "gemini-2.5-flash",
+      "translatedAt": "2026-12-16T18:23:16.170Z",
+      "updatedAt": "2026-12-16T18:23:16.170Z"
+    },
+    "272791dc9fc067f4896fc6cb00252d4d1bd6bd3329bc3952607aba42712238d4": {
+      "titleKo": "FC 바르셀로나 데뷔한 이스라엘 십대, 온라인 악플에 시달려",
+      "model": "gemini-2.5-flash",
+      "translatedAt": "2026-12-16T18:23:16.170Z",
+      "updatedAt": "2026-12-16T18:23:16.170Z"
+    },
+    "c21a9e1f97419d3f5f1b37b36e0db63c53bc73784251645637e35362cba45b8a": {
+      "titleKo": "수류탄으로 무장한 용의자, 페타 티크바 아파트에 바리케이드 치고 대치",
+      "model": "gemini-2.5-flash",
+      "translatedAt": "2026-12-16T18:23:16.170Z",
+      "updatedAt": "2026-12-16T18:23:16.170Z"
+    },
+    "7181b8f27cbbcc84cd867e2033d768c9dc79a30f968b88ef94d5d6e57ad3fb65": {
+      "titleKo": "이슬람 극단주의 대량 살상 테러를 모의한 영국인 남성, 징역 20년 선고받아",
+      "model": "gemini-2.5-flash",
+      "translatedAt": "2026-12-16T18:23:16.170Z",
+      "updatedAt": "2026-12-16T18:23:16.170Z"
+    },
+    "87077ea05525eb58a80b6ef39c9d6a8f6f3646acedadea5a9f50f64176b79c1e": {
+      "titleKo": "6세 학생들의 입을 테이프로 막은 스웨덴 교사에게 벌금형 선고",
+      "model": "gemini-2.5-flash",
+      "translatedAt": "2026-12-16T18:23:16.170Z",
+      "updatedAt": "2026-12-16T18:23:16.170Z"
+    },
+    "2d39aac7a5f95881231e69a36954ac50aa24fcf8bb7631abbd72fc4c177423f2": {
+      "titleKo": "최고 검찰 책임자, 대형 은행들이 트럼프 지지자들을 '디뱅킹'하고 있다고 비난",
+      "model": "gemini-2.5-flash",
+      "translatedAt": "2026-12-16T18:23:16.170Z",
+      "updatedAt": "2026-12-16T18:23:16.170Z"
+    },
+    "5eaa8812925704fb6b28922d20dcb811de60ea38c3e54948a89405bc7f9d435d": {
+      "titleKo": "'그들은 내가 어디 출신인지 신경 쓰지 않는다': 튀르키예에서 축구 영웅이 된 이스라엘인",
+      "model": "gemini-2.5-flash",
+      "translatedAt": "2026-12-16T18:23:16.170Z",
+      "updatedAt": "2026-12-16T18:23:16.170Z"
+    },
+    "d17f87b7e6c02b8e4d21d46d76cfc47174eda6625b2285fddac5b3f017e383b1": {
+      "titleKo": "트럼프 미국 대통령이 쿠바에 대한 군사 개입을 밀어붙일 수 있을까?",
+      "model": "gemini-2.5-flash",
+      "translatedAt": "2026-12-16T18:23:16.170Z",
+      "updatedAt": "2026-12-16T18:23:16.170Z"
+    },
+    "9e1a81f63742a077be81518bd61f8caf09ba5ad9bce8e7cc1958ef31c91cfc76": {
+      "titleKo": "\"자유롭고 독립적이며 검증되었고 균형 잡힌 정보 없이는 민주주의도 없다\"",
+      "model": "gemini-2.5-flash",
+      "translatedAt": "2026-12-16T18:23:16.170Z",
+      "updatedAt": "2026-12-16T18:23:16.170Z"
+    },
+    "2bd59136608c8b834d00a81193e33f0883908e704e57aa4409a14c5e6bf95c5c": {
+      "titleKo": "\"사람들은 사실에 기반해 스스로 의견을 형성할 수 있는 신뢰할 수 있는 정보가 필요하다\"",
+      "model": "gemini-2.5-flash",
+      "translatedAt": "2026-12-16T18:23:16.170Z",
+      "updatedAt": "2026-12-16T18:23:16.170Z"
+    },
+    "953061161d07793bd53dc66653a2ddd0b134e8520ca9ab8ba41474e922180875": {
+      "titleKo": "\"우리 언론은 공격받고 있으며, 특히 가짜 신분이 우리 브랜드를 사칭할 때 더욱 그렇다\"",
+      "model": "gemini-2.5-flash",
+      "translatedAt": "2026-12-16T18:23:16.170Z",
+      "updatedAt": "2026-12-16T18:23:16.170Z"
+    },
+    "f102508350d822e6e4e775ccb56a3d1f3bb36e75c7aa657fe5cea41e2141568c": {
+      "titleKo": "\"민주주의 방패는 점점 더 압박받는 기자들을 보호하기 위한 것이기도 하다\"",
+      "model": "gemini-2.5-flash",
+      "translatedAt": "2026-12-16T18:23:16.170Z",
+      "updatedAt": "2026-12-16T18:23:16.170Z"
+    },
+    "3ee0850d0b656ddbfab6018564bb41aa1aeeead139606017225285307102dc39": {
+      "titleKo": "\"우리는 선거 개입 위험에 대해 결코 안주해서는 안 된다\"",
+      "model": "gemini-2.5-flash",
+      "translatedAt": "2026-12-16T18:23:16.170Z",
+      "updatedAt": "2026-12-16T18:23:16.170Z"
+    },
+    "6f619d52e5b68730bb87aafa4c24063401e52e4b9849f676d19a8cba32842d80": {
+      "titleKo": "갈릴래아의 작물 발원지 이름을 딴 우주 농업 실험, 궤도 진입",
+      "model": "gemini-2.5-flash",
+      "translatedAt": "2026-12-16T18:23:16.170Z",
+      "updatedAt": "2026-12-16T18:23:16.170Z"
+    },
+    "be1130a9be69c5eb3c833aa7abfe076940edb1456098b13adde82c320c5200ae": {
+      "titleKo": "\"사람들이 스스로 판단을 내릴 수 있도록 독립적이고 신뢰할 수 있는 정보가 필요하다\"",
+      "model": "gemini-2.5-flash",
+      "translatedAt": "2026-12-16T18:23:16.170Z",
+      "updatedAt": "2026-12-16T18:23:16.170Z"
+    },
+    "5c41114015fd326b1ae7430f11310c122e783632c3b23d04d5ae4245a5fb2e59": {
+      "titleKo": "벤그비르를 대신하는 골란, 팔레스타인 수감자 구금 정책 재검토 다짐",
+      "model": "gemini-2.5-flash",
+      "translatedAt": "2026-12-16T18:23:16.170Z",
+      "updatedAt": "2026-12-16T18:23:16.170Z"
+    },
+    "4fd61a8e54921531c6b36f0933b10614690e018bf0474d476317288025c7fadd": {
+      "titleKo": "치폴레, 소셜 미디어 반발 이후 테플론 그릴 및 조리기구 폐기하기로",
+      "model": "gemini-2.5-flash",
+      "translatedAt": "2026-12-16T18:23:16.170Z",
+      "updatedAt": "2026-12-16T18:23:16.170Z"
+    },
+    "f69d59aebc74ec0580ad462179131364952441fe40244e343f7fcaf87539bcf4": {
+      "titleKo": "노르웨이 양식 연어의 충격적인 영상에 판매 금지 촉구 목소리 나와",
+      "model": "gemini-2.5-flash",
+      "translatedAt": "2026-12-16T18:23:16.170Z",
+      "updatedAt": "2026-12-16T18:23:16.170Z"
+    },
+    "14050881abe00c4fe2d3affd44ee470efad669f19c8b5818791eed5a759566a1": {
+      "titleKo": "라이브: ABC 뉴스 라이브",
       "model": "gemini-2.5-flash",
       "translatedAt": "2026-12-16T07:35:57.867Z",
       "updatedAt": "2026-12-16T07:35:57.867Z"
@@ -37,26 +409,8 @@
       "translatedAt": "2026-12-16T07:35:57.867Z",
       "updatedAt": "2026-12-16T07:35:57.867Z"
     },
-    "4c98d4eec6701bb0e0bc956197a257096eadf3a05574d4539aa49485c52dcc65": {
-      "titleKo": "우크라이나: 부서진 버스 정류장이 키이우를 향한 러시아의 최근 공격을 증언하다",
-      "model": "gemini-2.5-flash",
-      "translatedAt": "2026-12-16T07:35:57.867Z",
-      "updatedAt": "2026-12-16T07:35:57.867Z"
-    },
-    "16779a75ae0fbec18b9d54b0a9d2a773223e309666c7af2c47a6cf7c0e5266de": {
-      "titleKo": "미나미토리시마 해저 희토류 \"2030년대 전반 생산 시작 목표로 검토\"",
-      "model": "gemini-2.5-flash",
-      "translatedAt": "2026-12-16T07:35:57.867Z",
-      "updatedAt": "2026-12-16T07:35:57.867Z"
-    },
     "ee005ab1eb2367619a5a17925f7538af50c6839350ab73d43ad154d62adbf789": {
       "titleKo": "울워스, 사이버 공격 여파로 온라인 쇼핑 2027년까지 재개되지 않을 것",
-      "model": "gemini-2.5-flash",
-      "translatedAt": "2026-12-16T07:35:57.867Z",
-      "updatedAt": "2026-12-16T07:35:57.867Z"
-    },
-    "23e2e9757ac39a1edae6a08f7ace90367b4764f979dfabd1908135b4ac9abc68": {
-      "titleKo": "참의원 야당 6당, 참의원 특별위 \"모리야마 문부과학상 등 출석해 충분한 질의 시간을\"",
       "model": "gemini-2.5-flash",
       "translatedAt": "2026-12-16T07:35:57.867Z",
       "updatedAt": "2026-12-16T07:35:57.867Z"
@@ -79,50 +433,14 @@
       "translatedAt": "2026-12-16T07:35:57.867Z",
       "updatedAt": "2026-12-16T07:35:57.867Z"
     },
-    "5537b429dbd149624118de5cc121fc5ca8381d3703020a6d0c95a75fe218bab7": {
-      "titleKo": "닛케이 평균주가 소폭 하락, 오후 들어 매수세 강화돼",
-      "model": "gemini-2.5-flash",
-      "translatedAt": "2026-12-16T07:35:57.867Z",
-      "updatedAt": "2026-12-16T07:35:57.867Z"
-    },
     "0d6e70ae87352e8f894b5fefa49103188b3984eede13477338b1b6b5685739c7": {
       "titleKo": "유럽, 미국, 호주, 라틴아메리카산 코카인 구매 점차 늘려",
       "model": "gemini-2.5-flash",
       "translatedAt": "2026-12-16T07:35:57.867Z",
       "updatedAt": "2026-12-16T07:35:57.867Z"
     },
-    "46747b89cb4095ed2341e894d44c36b175e44fc11e56998abe007d82ceb49f5c": {
-      "titleKo": "다카이치, 트럼프에게 일본 안보 정책 계획 변경 사항 설명해",
-      "model": "gemini-2.5-flash",
-      "translatedAt": "2026-12-16T07:35:57.867Z",
-      "updatedAt": "2026-12-16T07:35:57.867Z"
-    },
     "3156dd67781a7fdd42a456811f767881afa6bdd9a6e244b2fdf27ca9dbab5ca8": {
       "titleKo": "에너지 비용 상승으로 일본 수입 급증해 무역 적자 확대",
-      "model": "gemini-2.5-flash",
-      "translatedAt": "2026-12-16T07:35:57.867Z",
-      "updatedAt": "2026-12-16T07:35:57.867Z"
-    },
-    "9f9f93dd3ee6607060a3dd926dcc08544e3b6ca167391647161ed3a2fc0550f7": {
-      "titleKo": "네덜란드에서는 지하 깊은 곳에서 크리스마스의 즐거움을 찾을 수 있다",
-      "model": "gemini-2.5-flash",
-      "translatedAt": "2026-12-16T07:35:57.867Z",
-      "updatedAt": "2026-12-16T07:35:57.867Z"
-    },
-    "0766e070c244657a365842e2aec3222e1185e6919d460c64aec9970bddaf064e": {
-      "titleKo": "이스라엘 새 안보장관, 옴 확산 속 교도소 개혁 다짐",
-      "model": "gemini-2.5-flash",
-      "translatedAt": "2026-12-16T07:35:57.867Z",
-      "updatedAt": "2026-12-16T07:35:57.867Z"
-    },
-    "c64b985297eafc2f2e7e2116f4ad8dbb9c8ba8f0df3d0a5470db6b2e1bb59b35": {
-      "titleKo": "트래블롯지, 영국 내 노숙인 예약 취소로 '비인자하다' 비판 받아",
-      "model": "gemini-2.5-flash",
-      "translatedAt": "2026-12-16T07:35:57.867Z",
-      "updatedAt": "2026-12-16T07:35:57.867Z"
-    },
-    "60505cbe817c58097efdec97d445c14d71cdd830d841a0f87fe7ff63fe299356": {
-      "titleKo": "앤디 번햄이 그렇게 똑똑하다면, 왜 화석연료 로비의 주장을 앵무새처럼 따라 하는가? | 조지 몬비오트",
       "model": "gemini-2.5-flash",
       "translatedAt": "2026-12-16T07:35:57.867Z",
       "updatedAt": "2026-12-16T07:35:57.867Z"
@@ -145,20 +463,8 @@
       "translatedAt": "2026-12-16T07:35:57.867Z",
       "updatedAt": "2026-12-16T07:35:57.867Z"
     },
-    "988cc293fdc2fdce3cc7c74434c8b0bcfd269d69f0f72a574d9e088497abbe4e": {
-      "titleKo": "석면 산재 15년 연속 1,000명 넘어",
-      "model": "gemini-2.5-flash",
-      "translatedAt": "2026-12-16T07:35:57.867Z",
-      "updatedAt": "2026-12-16T07:35:57.867Z"
-    },
     "647be9cdae5efb6780b3f12ece4cac8e3c247cf753f2f03f1caa6447ec53c4e7": {
       "titleKo": "이스라엘 축구 선수 오리안 고렌, 바르셀로나 데뷔전 치러: \"어린 시절의 꿈\"",
-      "model": "gemini-2.5-flash",
-      "translatedAt": "2026-12-16T07:35:57.867Z",
-      "updatedAt": "2026-12-16T07:35:57.867Z"
-    },
-    "375c66f0dff414813da9091a968194fccaa40aff928ab9cf90a7dba119514903": {
-      "titleKo": "러시아와 우크라이나, 대규모 포로 교환 진행 중… 양측에서 각 500명 교환",
       "model": "gemini-2.5-flash",
       "translatedAt": "2026-12-16T07:35:57.867Z",
       "updatedAt": "2026-12-16T07:35:57.867Z"
@@ -169,38 +475,8 @@
       "translatedAt": "2026-12-16T07:35:57.867Z",
       "updatedAt": "2026-12-16T07:35:57.867Z"
     },
-    "242172fd5718adf157d0d55f7e603c622c7ef8004c8af104cd04c878ccd65315": {
-      "titleKo": "후쿠오카현 의회 해외 활동, 의원 마사지 비용도 공금으로 지출됐나",
-      "model": "gemini-2.5-flash",
-      "translatedAt": "2026-12-16T07:35:57.867Z",
-      "updatedAt": "2026-12-16T07:35:57.867Z"
-    },
-    "834010be687021340378f18c1b797bd7599b11d5ebbd787538b8365a57dd94cb": {
-      "titleKo": "일본 무역 적자 확대, 에너지 수입이 수출 상쇄",
-      "model": "gemini-2.5-flash",
-      "translatedAt": "2026-12-16T07:35:57.867Z",
-      "updatedAt": "2026-12-16T07:35:57.867Z"
-    },
-    "48e335268d7bf87a65446754f3b0a7a3d6596586d5d1916bcb2818daec6b8810": {
-      "titleKo": "인도 동부 광산 폭발 사망자 18명으로 늘어… 실종자 생존 희망 점점 사라져",
-      "model": "gemini-2.5-flash",
-      "translatedAt": "2026-12-16T07:35:57.867Z",
-      "updatedAt": "2026-12-16T07:35:57.867Z"
-    },
     "ccf3087e12746d517ae9f0fe0fc80c5d1acee8ca6a5e8028e40bcdb3ff90ac71": {
       "titleKo": "아이젠코트: 어젯밤 시위 중 아랍계에 대한 공격은 레드라인 넘어… 거리의 무법 천지 용납 안 할 것",
-      "model": "gemini-2.5-flash",
-      "translatedAt": "2026-12-16T07:35:57.867Z",
-      "updatedAt": "2026-12-16T07:35:57.867Z"
-    },
-    "a41824a0f436f38502a208b3ab00893c48242bda7b8b18aae19509f9d6e5eac2": {
-      "titleKo": "조세특례조치 적용액 상위 10개사 사명 공개 방침",
-      "model": "gemini-2.5-flash",
-      "translatedAt": "2026-12-16T07:35:57.867Z",
-      "updatedAt": "2026-12-16T07:35:57.867Z"
-    },
-    "3a4e9110a1bc8d7466701847de76eeb60912f848048eda071126e7596fe7e23f": {
-      "titleKo": "미쓰비시중공업, 항공기 부품 금형 등 무상 보관시켜 권고... 공정취",
       "model": "gemini-2.5-flash",
       "translatedAt": "2026-12-16T07:35:57.867Z",
       "updatedAt": "2026-12-16T07:35:57.867Z"
@@ -211,38 +487,8 @@
       "translatedAt": "2026-12-16T07:35:57.867Z",
       "updatedAt": "2026-12-16T07:35:57.867Z"
     },
-    "fe0237302987787719e80504af1e1f5169ad42f8616b6949bd42868a6d2f5cd6": {
-      "titleKo": "호주 사이버 공격: 데이터 유출 물결에 대해 지금까지 우리가 알고 있는 것",
-      "model": "gemini-2.5-flash",
-      "translatedAt": "2026-12-16T07:35:57.867Z",
-      "updatedAt": "2026-12-16T07:35:57.867Z"
-    },
-    "3ee91a0a2ee47bcc94ec4c2e5e0816192513c39e712b082cdb903d5d6a8b845c": {
-      "titleKo": "2026년은 스모 상위권 남자들에게 조용히 놀라움을 준 해였다",
-      "model": "gemini-2.5-flash",
-      "translatedAt": "2026-12-16T07:35:57.867Z",
-      "updatedAt": "2026-12-16T07:35:57.867Z"
-    },
     "86e04ab83a64c20c4778691f345f06185c3e4e2ba80dd98d3d78c9614d5337be": {
       "titleKo": "미네소타주, 알렉스 프리티 살해 사건으로 미 국경순찰대 요원을 살인죄로 기소",
-      "model": "gemini-2.5-flash",
-      "translatedAt": "2026-12-16T07:35:57.867Z",
-      "updatedAt": "2026-12-16T07:35:57.867Z"
-    },
-    "6c5c13edf72789866845f95c18a46d314b5a90daed2fcfd6a28c710823b7f1c0": {
-      "titleKo": "인도 탄광 폭발 사고 후 사망자 증가",
-      "model": "gemini-2.5-flash",
-      "translatedAt": "2026-12-16T07:35:57.867Z",
-      "updatedAt": "2026-12-16T07:35:57.867Z"
-    },
-    "4d35b4b91c5b90e7051f7687de1755a586a89b27c0ef30ddfb80168df288e731": {
-      "titleKo": "최신 뉴스 속보 | 2026년 12월 16일 – 아침",
-      "model": "gemini-2.5-flash",
-      "translatedAt": "2026-12-16T07:35:57.867Z",
-      "updatedAt": "2026-12-16T07:35:57.867Z"
-    },
-    "7777218216c78cc4e1cd123f170a2ae9b9ec89129ee6d870f5e3e4e43dc37929": {
-      "titleKo": "히드로 공항 확장 없이는 번햄의 성장 계획은 터무니없다, 전 낫웨스트 의장 밝혀",
       "model": "gemini-2.5-flash",
       "translatedAt": "2026-12-16T07:35:57.867Z",
       "updatedAt": "2026-12-16T07:35:57.867Z"
@@ -10005,12 +10251,6 @@
     },
     "d3e26b5a4e18401e15d6d03501588b6a2c081bb387f9838f47a10ac9ed9bf3a6": {
       "titleKo": "항소법원, 육군의 아이오와 폭발물 폭파 허용",
-      "model": "gemini-2.5-flash",
-      "translatedAt": "2026-11-24T10:56:50.276Z",
-      "updatedAt": "2026-11-24T10:56:50.276Z"
-    },
-    "2cd2752cbdc5b3b91cc113811cf3a4ca6482dc9bb673206adcc6614ad76a7d3c": {
-      "titleKo": "카렌 리드 사건 연대기",
       "model": "gemini-2.5-flash",
       "translatedAt": "2026-11-24T10:56:50.276Z",
       "updatedAt": "2026-11-24T10:56:50.276Z"
@@ -29757,246 +29997,6 @@
     },
     "c786953d9d94ae6a4b177a5ba9c21cf09ab8beebadac29004630015e566d22c1": {
       "titleKo": "사우디, 트럼프에 이란 군사옵션 전 '외교에 기회 달라' 요청…소식통 '포스트'에 전해",
-      "model": "gemini-2.5-flash",
-      "translatedAt": "2026-10-30T09:23:49.798Z",
-      "updatedAt": "2026-10-30T09:23:49.798Z"
-    },
-    "72a207521203754bc3426653c9972d20827c5af59a6b4ef3faacfde69525b374": {
-      "titleKo": "우크라이나 체르니히우, 러시아 공습으로 10대 소녀 2명 사망",
-      "model": "gemini-2.5-flash",
-      "translatedAt": "2026-10-30T09:23:49.798Z",
-      "updatedAt": "2026-10-30T09:23:49.798Z"
-    },
-    "0528b3740a619b8d3e4546bb8a6e0d88ac72211b78034d84d3cf5db66f168eca": {
-      "titleKo": "네타냐후, 권력 유지 위해 아랍 유권자 비방 혐의",
-      "model": "gemini-2.5-flash",
-      "translatedAt": "2026-10-30T09:23:49.798Z",
-      "updatedAt": "2026-10-30T09:23:49.798Z"
-    },
-    "b8535b3ca92f97b3eea6fe6c1dadae4f6d494c830fd04792619ba53681831c75": {
-      "titleKo": "CBS 뉴스 베테랑이자 선구적인 언론인 린다 메이슨, 84세로 별세",
-      "model": "gemini-2.5-flash",
-      "translatedAt": "2026-10-30T09:23:49.798Z",
-      "updatedAt": "2026-10-30T09:23:49.798Z"
-    },
-    "343040b4e68de54ede1b7416dd01c22a7eb649ef14c6dfa3e78f2a9080fb5651": {
-      "titleKo": "스페인, 국왕 병원 방문 중 열차 참사 희생자 추모 묵념",
-      "model": "gemini-2.5-flash",
-      "translatedAt": "2026-10-30T09:23:49.798Z",
-      "updatedAt": "2026-10-30T09:23:49.798Z"
-    },
-    "1cefb426293913c51db713855686970936f86cf6ed59307c7cc8c54949274214": {
-      "titleKo": "미 국토안보부, 직원 4만여 명 개인정보 유출 가능성",
-      "model": "gemini-2.5-flash",
-      "translatedAt": "2026-10-30T09:23:49.798Z",
-      "updatedAt": "2026-10-30T09:23:49.798Z"
-    },
-    "51466a3e88a5eff47801d87334c78d8be26ef89299daedc8322691277db6b861": {
-      "titleKo": "독일 알렉산더 즈베레프, 테니스 세계 랭킹 1위 등극",
-      "model": "gemini-2.5-flash",
-      "translatedAt": "2026-10-30T09:23:49.798Z",
-      "updatedAt": "2026-10-30T09:23:49.798Z"
-    },
-    "79ce799a3f29e373487d92d36ba1f2ce0dfd62132e4f05626727f48d39db09fc": {
-      "titleKo": "독일 메르츠 총리, 다카이치 총리에게 우크라이나 방공 지원 요청",
-      "model": "gemini-2.5-flash",
-      "translatedAt": "2026-10-30T09:23:49.798Z",
-      "updatedAt": "2026-10-30T09:23:49.798Z"
-    },
-    "4673b8ddd06becbd6b2eb40af101b754de085a8b923ba7e8d0d2f4b5de8f0181": {
-      "titleKo": "시위대, 아이젠코트 자택 밖에서 아랍 정당 연정 포함 요구하며 집회",
-      "model": "gemini-2.5-flash",
-      "translatedAt": "2026-10-30T09:23:49.798Z",
-      "updatedAt": "2026-10-30T09:23:49.798Z"
-    },
-    "2eecf604245217c3cbed7d3adcc377c13ba74a94d9c83ba96d659a3d90e82b83": {
-      "titleKo": "헥세스, '정보 유출' 의혹으로 고위 육군 전략가 해고 보도",
-      "model": "gemini-2.5-flash",
-      "translatedAt": "2026-10-30T09:23:49.798Z",
-      "updatedAt": "2026-10-30T09:23:49.798Z"
-    },
-    "bc8b5bfa47dfbccce6f7e736a0599746959b1e502869c075cb9486a84f60f0d9": {
-      "titleKo": "'스타트렉', '엑스맨'으로 유명한 패트릭 스튜어트 86세로 사망",
-      "model": "gemini-2.5-flash",
-      "translatedAt": "2026-10-30T09:23:49.798Z",
-      "updatedAt": "2026-10-30T09:23:49.798Z"
-    },
-    "69a62f6029eb98db69a59a8384810c718dfc244ff41ead3e76236aa1fa3bbd0b": {
-      "titleKo": "국방부 합참 최고위 장성, 기밀 유출 혐의로 해고",
-      "model": "gemini-2.5-flash",
-      "translatedAt": "2026-10-30T09:23:49.798Z",
-      "updatedAt": "2026-10-30T09:23:49.798Z"
-    },
-    "b3e72c84410de95ee74e7557ccb7656afe8e179030aaaa43c9c8ef4c8d22d729": {
-      "titleKo": "이스라엘 총선, 여야 모두 과반 확보 실패…연립 협상 돌입",
-      "model": "gemini-2.5-flash",
-      "translatedAt": "2026-10-30T09:23:49.798Z",
-      "updatedAt": "2026-10-30T09:23:49.798Z"
-    },
-    "d2bef9f327ad0974cc816dbca136970286726748cfc5b2fdbd9dc0e7ba1e52cf": {
-      "titleKo": "오리건 공항 인근서 헬기 2대 공중 충돌로 3명 사망",
-      "model": "gemini-2.5-flash",
-      "translatedAt": "2026-10-30T09:23:49.798Z",
-      "updatedAt": "2026-10-30T09:23:49.798Z"
-    },
-    "0f483f313ffad69bda32b4ea5393f9083de8a6ca121f1fd2d9a4e63c1eef3d0f": {
-      "titleKo": "아카자와 경제산업상, 주부전력에 업무개선 명령 발동 절차 개시",
-      "model": "gemini-2.5-flash",
-      "translatedAt": "2026-10-30T09:23:49.798Z",
-      "updatedAt": "2026-10-30T09:23:49.798Z"
-    },
-    "1a9eb3883b326ee7cab86f7763d09c3bda817c08c25468dca20428df8592bb6e": {
-      "titleKo": "양쪽 해안 주택가·상가 침수시킨 킹타이드 영상 공개",
-      "model": "gemini-2.5-flash",
-      "translatedAt": "2026-10-30T09:23:49.798Z",
-      "updatedAt": "2026-10-30T09:23:49.798Z"
-    },
-    "f6359fb2764e1c0b9a72bef9ee73796c44be6104551ecfe40d97a158df23ade1": {
-      "titleKo": "\"내가 뽑지 않은 정부가 왜 나를 집에서 쫓아내야 하는가?\"",
-      "model": "gemini-2.5-flash",
-      "translatedAt": "2026-10-30T09:23:49.798Z",
-      "updatedAt": "2026-10-30T09:23:49.798Z"
-    },
-    "604dd4139aff5eabb9ca98f9c1e987d269bcc7ff0caaecdf3ac2bf373cc89857": {
-      "titleKo": "트럼프, 알래스카 선거 수사 혼란 가중 속 메리 펠톨라 기소 재차 촉구",
-      "model": "gemini-2.5-flash",
-      "translatedAt": "2026-10-30T09:23:49.798Z",
-      "updatedAt": "2026-10-30T09:23:49.798Z"
-    },
-    "54599a8e10dc2b93ac2b777a2670d14cd0eecfaf58ef1d63f9cd3a245d7108cd": {
-      "titleKo": "시부야역 앞 '하치코 동상', 핼러윈 앞두고 시트로 덮여",
-      "model": "gemini-2.5-flash",
-      "translatedAt": "2026-10-30T09:23:49.798Z",
-      "updatedAt": "2026-10-30T09:23:49.798Z"
-    },
-    "61cf51a5af3a61132e1d5ea8d696d88a521d38fb7d6a6cd52b6c3918fa0e6004": {
-      "titleKo": "소비세 감세 법안 다음 달 4일 질의…국민민주당 대안도 심의 착수 확인",
-      "model": "gemini-2.5-flash",
-      "translatedAt": "2026-10-30T09:23:49.798Z",
-      "updatedAt": "2026-10-30T09:23:49.798Z"
-    },
-    "aaec3955bb1715bd756dd5d7ea7b8dac436d09a5051201dcd1c51c3874186274": {
-      "titleKo": "튀르키예 관광 명소 카파도키아, 바위 붕괴로 3명 사망",
-      "model": "gemini-2.5-flash",
-      "translatedAt": "2026-10-30T09:23:49.798Z",
-      "updatedAt": "2026-10-30T09:23:49.798Z"
-    },
-    "ff4b73229fb8a49662a158baf37e16095616ad15b8a872927a871dd0576f3bc3": {
-      "titleKo": "미군 항공기 10대 이스라엘 도착…미국, '단기 집중' 이란전 경고 (보도)",
-      "model": "gemini-2.5-flash",
-      "translatedAt": "2026-10-30T09:23:49.798Z",
-      "updatedAt": "2026-10-30T09:23:49.798Z"
-    },
-    "ed692b38f2d585060b3d8a386189f9c39ceb2216be4fb4b8b21223ea4805b892": {
-      "titleKo": "9월 완전 실업률 2.4%…전월보다 0.1%p 개선 (총무성)",
-      "model": "gemini-2.5-flash",
-      "translatedAt": "2026-10-30T09:23:49.798Z",
-      "updatedAt": "2026-10-30T09:23:49.798Z"
-    },
-    "0cde4228e4dcf5316bed6e14024f54d4d6ad5cc91bc6545fd77e2ed1b6630207": {
-      "titleKo": "파푸아뉴기니, 엘니뇨발 가뭄 '국가적 위기'…강물 고갈·농장 황폐화",
-      "model": "gemini-2.5-flash",
-      "translatedAt": "2026-10-30T09:23:49.798Z",
-      "updatedAt": "2026-10-30T09:23:49.798Z"
-    },
-    "5d68d372017e9c7c6c27cf6a868c3293aec230f74423181ce92653c376dbb5d8": {
-      "titleKo": "캘리포니아 고속철도 청장, '지출 스캔들' 논란 속 사임",
-      "model": "gemini-2.5-flash",
-      "translatedAt": "2026-10-30T09:23:49.798Z",
-      "updatedAt": "2026-10-30T09:23:49.798Z"
-    },
-    "d35e9cdc6164575bfe2ba1556c42f998382c3f7b9377a8ca5219a0e9a03cfe76": {
-      "titleKo": "2026년 10월 주택 시장 현황: 가격 하락세 지속",
-      "model": "gemini-2.5-flash",
-      "translatedAt": "2026-10-30T09:23:49.798Z",
-      "updatedAt": "2026-10-30T09:23:49.798Z"
-    },
-    "0c0f9573a0956f9332dd730a2fa805586fbe8b0d416770ecc0be362c958377ea": {
-      "titleKo": "베네수엘라 마차도, 귀국 후 첫 기자회견…공개 정치 활동 예고",
-      "model": "gemini-2.5-flash",
-      "translatedAt": "2026-10-30T09:23:49.798Z",
-      "updatedAt": "2026-10-30T09:23:49.798Z"
-    },
-    "461b218d25ada9a2cbda0bd20ee8057113a13a6883a3799593ae4c80cd1f2107": {
-      "titleKo": "주요 9개 기업, 개인 데이터 활용한 가격·임금 책정 방식 공개 명령 받아",
-      "model": "gemini-2.5-flash",
-      "translatedAt": "2026-10-30T09:23:49.798Z",
-      "updatedAt": "2026-10-30T09:23:49.798Z"
-    },
-    "fe7ac807eaaaa309e1ac9717d6666eb7a1e18c8eed6be2a83beef8349cbe34b1": {
-      "titleKo": "체코 대사관 예루살렘 지부장, 목요일 교통사고로 사망",
-      "model": "gemini-2.5-flash",
-      "translatedAt": "2026-10-30T09:23:49.798Z",
-      "updatedAt": "2026-10-30T09:23:49.798Z"
-    },
-    "a86e3240954de9e5d9dd2d59e7365a58b57598d89ac97a99c60a6087e9369e5d": {
-      "titleKo": "11월 식품 1400품목 가격 인상, 높은 수준 지속…무 등도 고가 예상",
-      "model": "gemini-2.5-flash",
-      "translatedAt": "2026-10-30T09:23:49.798Z",
-      "updatedAt": "2026-10-30T09:23:49.798Z"
-    },
-    "faf264c60fc203752e0c4a04c5086dd2c386ab0b012de10798493280b28f269e": {
-      "titleKo": "중간선거 실시간 업데이트: 트럼프, 아이오와·캔자스 주말 유세 취소",
-      "model": "gemini-2.5-flash",
-      "translatedAt": "2026-10-30T09:23:49.798Z",
-      "updatedAt": "2026-10-30T09:23:49.798Z"
-    },
-    "0f0dc210b5a9c51e555ebbb1f5f90966a4662aaa4c9b15221323c63835218965": {
-      "titleKo": "바이낸스, 보안 침해 피해액 63억 달러로 추정",
-      "model": "gemini-2.5-flash",
-      "translatedAt": "2026-10-30T09:23:49.798Z",
-      "updatedAt": "2026-10-30T09:23:49.798Z"
-    },
-    "784a86edae74ce12fdb048446ad869ddb25159b95fb6f1a518c645f09fed8e59": {
-      "titleKo": "암호화폐 대기업 바이낸스, 63억 달러 해킹 피해…역대 최대 규모 추정",
-      "model": "gemini-2.5-flash",
-      "translatedAt": "2026-10-30T09:23:49.798Z",
-      "updatedAt": "2026-10-30T09:23:49.798Z"
-    },
-    "57906fedb2c364809faf2291d95b2ddcdcf09290522a0aa53dbc5dc4a9e176f1": {
-      "titleKo": "【부정 접속】30일에도 개인정보 유출 등 발표 잇따라",
-      "model": "gemini-2.5-flash",
-      "translatedAt": "2026-10-30T09:23:49.798Z",
-      "updatedAt": "2026-10-30T09:23:49.798Z"
-    },
-    "7f2a5244faea9bd7d72e0478d80aab2e7b602324ee8cbf6e126aca183e4c8737": {
-      "titleKo": "바람 국방장관, 코버넌트 방문 중 군수품 독립 추진",
-      "model": "gemini-2.5-flash",
-      "translatedAt": "2026-10-30T09:23:49.798Z",
-      "updatedAt": "2026-10-30T09:23:49.798Z"
-    },
-    "0bca4f1028f75cdee7017b69396ce454271206b210c40f97bad21f16239b7d46": {
-      "titleKo": "러시아 자유 언론 보루 '노바야 가제타', 크렘린 압력에 폐쇄",
-      "model": "gemini-2.5-flash",
-      "translatedAt": "2026-10-30T09:23:49.798Z",
-      "updatedAt": "2026-10-30T09:23:49.798Z"
-    },
-    "f9dfe4be4dd957985a6fbfb2329d24cb0e8ee2d6d0fe49d9a58f3875563021c3": {
-      "titleKo": "네티봇 인근서 트랙터와 충돌, 버스 운전사 사망·수십 명 부상",
-      "model": "gemini-2.5-flash",
-      "translatedAt": "2026-10-30T09:23:49.798Z",
-      "updatedAt": "2026-10-30T09:23:49.798Z"
-    },
-    "37168ee4cbcd2c591337592796b339bcdc3ece5406c56dba65bed556bf18bb0a": {
-      "titleKo": "케냐인들, 1억3천만 달러 규모 미국 '유령 학생' 사기극에 어떻게 연루됐나",
-      "model": "gemini-2.5-flash",
-      "translatedAt": "2026-10-30T09:23:49.798Z",
-      "updatedAt": "2026-10-30T09:23:49.798Z"
-    },
-    "4aac05e83591061b08bfdcc49c7367e7b60f5696d6f942c1e4a641ffb0add613": {
-      "titleKo": "게이단렌, 춘투 방침 초안에 '전례 없는 표현'으로 가격 전가 협상 요구",
-      "model": "gemini-2.5-flash",
-      "translatedAt": "2026-10-30T09:23:49.798Z",
-      "updatedAt": "2026-10-30T09:23:49.798Z"
-    },
-    "862809b66f043cee7a62a397ac8b0d354745beacba70c423017877aea1eac7be": {
-      "titleKo": "골란, 아랍 정당들과 협력 재차 촉구…'무시하는 건 비민주적'",
-      "model": "gemini-2.5-flash",
-      "translatedAt": "2026-10-30T09:23:49.798Z",
-      "updatedAt": "2026-10-30T09:23:49.798Z"
-    },
-    "54069e417ad8028baeb708b16dcd6ac96d0705a29e582abbb3a80649c9dfa67f": {
-      "titleKo": "버스 운전사, 트랙터와 충돌로 사망…승객 20여 명 부상 (의료진)",
       "model": "gemini-2.5-flash",
       "translatedAt": "2026-10-30T09:23:49.798Z",
       "updatedAt": "2026-10-30T09:23:49.798Z"
