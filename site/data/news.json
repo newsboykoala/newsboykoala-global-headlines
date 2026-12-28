@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-27T23:07:47.665Z",
+  "generatedAt": "2026-12-28T02:50:46.185Z",
   "articleCount": 300,
   "collection": {
     "state": "ok",
@@ -10,26 +10,746 @@
   "translation": {
     "state": "translated",
     "model": "gemini-2.5-flash",
-    "translated": 136,
+    "translated": 150,
     "fallback": 0,
-    "pending": 164,
+    "pending": 150,
     "message": "번역이 완료되었습니다."
   },
   "articles": [
     {
-      "id": "922e83509082e1a9",
+      "id": "a940323e63f97f94",
       "sourceId": "nhk",
       "source": "NHK",
       "sourceKo": "NHK",
       "regions": [
         "world"
       ],
-      "titleOriginal": "米 キューバへ軍事的圧力強める カリブ海諸国は懸念の声明発表",
-      "titleKo": "미국, 쿠바에 군사적 압박 강화… 카리브해 국가들은 우려 성명 발표",
-      "url": "https://news.web.nhk/newsweb/na/nd-20261228de98729",
-      "publishedAt": "2026-12-27T23:03:04.000Z",
-      "collectedAt": "2026-12-27T23:07:36.821Z",
+      "titleOriginal": "【速報中】関文科相が辞表提出 後任に高階恵美子氏",
+      "titleKo": "【속보중】 세키 문부과학상 사표 제출… 후임에 다카나시 에미코",
+      "url": "https://news.web.nhk/newsweb/na/nd-20261228de98720",
+      "publishedAt": "2026-12-28T02:49:16.000Z",
+      "collectedAt": "2026-12-28T02:50:31.435Z",
       "translationStatus": "translated"
+    },
+    {
+      "id": "e4ee47959c767352",
+      "sourceId": "nhk",
+      "source": "NHK",
+      "sourceKo": "NHK",
+      "regions": [
+        "world"
+      ],
+      "titleOriginal": "相模原殺傷事件の植松聖死刑囚ら2人 死刑執行",
+      "titleKo": "사스가마하라 살상 사건 우에마쓰 사형수 등 2명 사형 집행",
+      "url": "https://news.web.nhk/newsweb/na/nd-20261228de98730",
+      "publishedAt": "2026-12-28T02:43:23.000Z",
+      "collectedAt": "2026-12-28T02:50:31.442Z",
+      "translationStatus": "translated"
+    },
+    {
+      "id": "ff9c8f27cb820017",
+      "sourceId": "japantimes",
+      "source": "The Japan Times",
+      "sourceKo": "재팬타임스",
+      "regions": [
+        "asia"
+      ],
+      "titleOriginal": "Embattled education minister Yoshihiro Seki submits resignation",
+      "titleKo": "구설에 오른 세키 요시히로 교육장관 사임계 제출",
+      "url": "https://www.japantimes.co.jp/news/2026/12/28/japan/politics/education-minister-seki-resigns",
+      "publishedAt": "2026-12-28T02:41:00.000Z",
+      "collectedAt": "2026-12-28T02:50:31.617Z",
+      "translationStatus": "translated"
+    },
+    {
+      "id": "e321af11cddc9348",
+      "sourceId": "japantimes",
+      "source": "The Japan Times",
+      "sourceKo": "재팬타임스",
+      "regions": [
+        "asia"
+      ],
+      "titleOriginal": "Japan life insurers revamp products in battle for savings",
+      "titleKo": "일본 생명보험사들, 저축성 자금 경쟁 속 상품 개편",
+      "url": "https://www.japantimes.co.jp/business/2026/12/28/companies/life-insurance-revamp-products",
+      "publishedAt": "2026-12-28T02:38:00.000Z",
+      "collectedAt": "2026-12-28T02:50:31.617Z",
+      "translationStatus": "translated"
+    },
+    {
+      "id": "d56183aac37cc8c9",
+      "sourceId": "abcnews",
+      "source": "ABC News",
+      "sourceKo": "ABC뉴스",
+      "regions": [
+        "world"
+      ],
+      "titleOriginal": "Japan executes 2 death row inmates including 2016 care home killer",
+      "titleKo": "일본, 2016년 요양원 살해범 포함 사형수 2명 사형 집행",
+      "url": "https://abcnews.com/International/wireStory/japan-executes-2-death-row-inmates-including-2016-139201601",
+      "publishedAt": "2026-12-28T02:37:15.000Z",
+      "collectedAt": "2026-12-28T02:50:30.861Z",
+      "translationStatus": "translated"
+    },
+    {
+      "id": "8d984bc4f736ad29",
+      "sourceId": "timesofisrael",
+      "source": "The Times of Israel",
+      "sourceKo": "타임스오브이스라엘",
+      "regions": [
+        "middleeast"
+      ],
+      "titleOriginal": "Trump says he asked Eisenkot to normalize ties with Syria during meeting last week",
+      "titleKo": "트럼프, 지난주 회담서 아이젠코트에게 시리아와 관계 정상화 요청했다고 밝혀",
+      "url": "https://www.timesofisrael.com/trump-says-he-asked-eisenkot-to-normalize-ties-with-syria-during-meeting-last-week",
+      "publishedAt": "2026-12-28T02:29:15.000Z",
+      "collectedAt": "2026-12-28T02:50:30.448Z",
+      "translationStatus": "translated"
+    },
+    {
+      "id": "6192a0689be4e942",
+      "sourceId": "timesofisrael",
+      "source": "The Times of Israel",
+      "sourceKo": "타임스오브이스라엘",
+      "regions": [
+        "middleeast"
+      ],
+      "titleOriginal": "Explosions in Hezbollah’s Beirut stronghold caused by fire inside shoe factory, group says",
+      "titleKo": "헤즈볼라 베이루트 근거지 폭발은 신발 공장 내부 화재로 발생했다고 단체 밝혀",
+      "url": "https://www.timesofisrael.com/liveblog-december-28-2026",
+      "publishedAt": "2026-12-28T02:27:16.000Z",
+      "collectedAt": "2026-12-28T02:50:30.448Z",
+      "translationStatus": "translated"
+    },
+    {
+      "id": "d06a0fdd4ca721e2",
+      "sourceId": "nhk",
+      "source": "NHK",
+      "sourceKo": "NHK",
+      "regions": [
+        "economy"
+      ],
+      "titleOriginal": "日銀 物価上振れリスクに警戒感 先行きも利上げ必要",
+      "titleKo": "일본은행 물가 상방 리스크에 경계감… 향후에도 금리 인상 필요",
+      "url": "https://news.web.nhk/newsweb/na/nd-20261228de98767",
+      "publishedAt": "2026-12-28T02:10:41.000Z",
+      "collectedAt": "2026-12-28T02:50:31.485Z",
+      "translationStatus": "translated"
+    },
+    {
+      "id": "e41924a33a0a0abc",
+      "sourceId": "japantimes",
+      "source": "The Japan Times",
+      "sourceKo": "재팬타임스",
+      "regions": [
+        "asia"
+      ],
+      "titleOriginal": "Higashikokubaru returns as Miyazaki governor after 16 years",
+      "titleKo": "히가시코쿠바루, 16년 만에 미야자키 지사로 복귀",
+      "url": "https://www.japantimes.co.jp/news/2026/12/28/japan/politics/miyazaki-governor-higashikokubaru",
+      "publishedAt": "2026-12-28T02:07:00.000Z",
+      "collectedAt": "2026-12-28T02:50:31.617Z",
+      "translationStatus": "translated"
+    },
+    {
+      "id": "de45df09f42463e3",
+      "sourceId": "timesofisrael",
+      "source": "The Times of Israel",
+      "sourceKo": "타임스오브이스라엘",
+      "regions": [
+        "middleeast"
+      ],
+      "titleOriginal": "Hezbollah says explosions in south Beirut caused by a fire inside shoe factory",
+      "titleKo": "헤즈볼라 \"베이루트 남부 폭발은 신발 공장 내부 화재 때문\"",
+      "url": "https://www.timesofisrael.com/liveblog_entry/hezbollah-says-explosions-in-south-beirut-caused-by-a-fire-inside-shoe-factory",
+      "publishedAt": "2026-12-28T02:05:03.000Z",
+      "collectedAt": "2026-12-28T02:50:30.448Z",
+      "translationStatus": "translated"
+    },
+    {
+      "id": "9c9e51803081c98f",
+      "sourceId": "jpost",
+      "source": "The Jerusalem Post",
+      "sourceKo": "예루살렘포스트",
+      "regions": [
+        "middleeast"
+      ],
+      "titleOriginal": "Eisenkot seen as more unifying leader than Netanyahu, Annual Social Tension Index reveals - poll",
+      "titleKo": "아이젠코트, 네타냐후보다 더 통합적인 지도자로 평가… 연례 사회적 갈등 지수 조사 결과",
+      "url": "https://www.jpost.com/israel-news/politics-and-diplomacy/article-919539",
+      "publishedAt": "2026-12-28T02:04:29.000Z",
+      "collectedAt": "2026-12-28T02:50:31.620Z",
+      "translationStatus": "translated"
+    },
+    {
+      "id": "5c8c249931f71a4d",
+      "sourceId": "japantimes",
+      "source": "The Japan Times",
+      "sourceKo": "재팬타임스",
+      "regions": [
+        "asia"
+      ],
+      "titleOriginal": "Famed Russian figure skating coach Tatyana Tarasova dies at 79",
+      "titleKo": "유명 러시아 피겨스케이팅 코치 타티아나 타라소바, 79세로 별세",
+      "url": "https://www.japantimes.co.jp/sports/2026/12/28/more-sports/tatyana-tarasova-russian-legend-dies",
+      "publishedAt": "2026-12-28T02:02:00.000Z",
+      "collectedAt": "2026-12-28T02:50:31.617Z",
+      "translationStatus": "translated"
+    },
+    {
+      "id": "602801c0ca5c144d",
+      "sourceId": "jpost",
+      "source": "The Jerusalem Post",
+      "sourceKo": "예루살렘포스트",
+      "regions": [
+        "middleeast"
+      ],
+      "titleOriginal": "Study finds a quarter of before-and-after plastic surgery social media photos edited with AI",
+      "titleKo": "성형 수술 전후 소셜미디어 사진의 4분의 1이 AI로 조작됐다는 연구 결과 나와",
+      "url": "https://www.jpost.com/international/article-919542",
+      "publishedAt": "2026-12-28T02:00:53.000Z",
+      "collectedAt": "2026-12-28T02:50:31.620Z",
+      "translationStatus": "translated"
+    },
+    {
+      "id": "f608d876f0d78d90",
+      "sourceId": "guardian",
+      "source": "The Guardian",
+      "sourceKo": "가디언",
+      "regions": [
+        "world"
+      ],
+      "titleOriginal": "Extreme heat and catastrophic fire danger forecast in parts of Australia with Melbourne to hit 40C",
+      "titleKo": "호주 일부 지역에 폭염 및 대형 화재 위험 예보… 멜버른 40도 기록 전망",
+      "url": "https://www.theguardian.com/australia-news/2026/dec/28/extreme-heat-catastrophic-fire-danger-weather-forecast-australia",
+      "publishedAt": "2026-12-28T02:00:06.000Z",
+      "collectedAt": "2026-12-28T02:50:30.311Z",
+      "translationStatus": "translated"
+    },
+    {
+      "id": "a031acb815b47b7c",
+      "sourceId": "japantimes",
+      "source": "The Japan Times",
+      "sourceKo": "재팬타임스",
+      "regions": [
+        "asia"
+      ],
+      "titleOriginal": "India promises security for Sheikh Hasina as Bangladesh vows to arrest her",
+      "titleKo": "방글라데시가 셰이크 하시나 체포를 다짐한 가운데 인도가 신변 안전 보장 약속",
+      "url": "https://www.japantimes.co.jp/news/2026/12/28/asia-pacific/society/sheikh-hasina-bangladesh-india",
+      "publishedAt": "2026-12-28T01:45:00.000Z",
+      "collectedAt": "2026-12-28T02:50:31.617Z",
+      "translationStatus": "translated"
+    },
+    {
+      "id": "dde0835f78b6b228",
+      "sourceId": "abcnews",
+      "source": "ABC News",
+      "sourceKo": "ABC뉴스",
+      "regions": [
+        "us"
+      ],
+      "titleOriginal": "US Navy warship spotted near Cuba",
+      "titleKo": "쿠바 인근서 미 해군 군함 포착",
+      "url": "https://abcnews.com/International/us-warship-spotted-headed-cuba/story?id=139182986",
+      "publishedAt": "2026-12-28T01:42:31.000Z",
+      "collectedAt": "2026-12-28T02:50:30.837Z",
+      "translationStatus": "translated"
+    },
+    {
+      "id": "e592670e8c78cd8b",
+      "sourceId": "nhk",
+      "source": "NHK",
+      "sourceKo": "NHK",
+      "regions": [
+        "world"
+      ],
+      "titleOriginal": "セルビア大統領選 「学生リスト」支持の大学教授が勝利宣言",
+      "titleKo": "세르비아 대선, '학생 명부' 지지 대학 교수 승리 선언",
+      "url": "https://news.web.nhk/newsweb/na/nd-20261228de98746",
+      "publishedAt": "2026-12-28T01:41:00.000Z",
+      "collectedAt": "2026-12-28T02:50:31.429Z",
+      "translationStatus": "translated"
+    },
+    {
+      "id": "c39f755f232b3498",
+      "sourceId": "jpost",
+      "source": "The Jerusalem Post",
+      "sourceKo": "예루살렘포스트",
+      "regions": [
+        "middleeast"
+      ],
+      "titleOriginal": "Utopia Film Festival at Tel Aviv Cinematheque explores new worlds",
+      "titleKo": "텔아비브 시네마테크의 유토피아 영화제, 새로운 세계를 탐구하다",
+      "url": "https://www.jpost.com/israel-news/culture/article-919541",
+      "publishedAt": "2026-12-28T01:37:53.000Z",
+      "collectedAt": "2026-12-28T02:50:31.620Z",
+      "translationStatus": "translated"
+    },
+    {
+      "id": "5ccd28b7b8a13dc6",
+      "sourceId": "nhk",
+      "source": "NHK",
+      "sourceKo": "NHK",
+      "regions": [
+        "world"
+      ],
+      "titleOriginal": "米半導体輸出規制強化法案 トランプ大統領の署名なしで成立へ",
+      "titleKo": "미국 반도체 수출 규제 강화 법안, 트럼프 대통령 서명 없이 성립될 전망",
+      "url": "https://news.web.nhk/newsweb/na/nd-20261228de98735",
+      "publishedAt": "2026-12-28T01:36:50.000Z",
+      "collectedAt": "2026-12-28T02:50:31.429Z",
+      "translationStatus": "translated"
+    },
+    {
+      "id": "d5c1a845ec2b46d0",
+      "sourceId": "abcnews",
+      "source": "ABC News",
+      "sourceKo": "ABC뉴스",
+      "regions": [
+        "us"
+      ],
+      "titleOriginal": "Trump says he won't sign chip export control bill but will let it become law",
+      "titleKo": "트럼프, 반도체 수출 통제 법안에 서명하지 않겠지만 법으로 발효되도록 둘 것이라고 밝혀",
+      "url": "https://abcnews.com/Politics/trump-sign-chip-export-control-bill-become-law/story?id=139199507",
+      "publishedAt": "2026-12-28T01:35:44.000Z",
+      "collectedAt": "2026-12-28T02:50:30.837Z",
+      "translationStatus": "translated"
+    },
+    {
+      "id": "4095b9f334a8d0b8",
+      "sourceId": "japantimes",
+      "source": "The Japan Times",
+      "sourceKo": "재팬타임스",
+      "regions": [
+        "asia"
+      ],
+      "titleOriginal": "Chiefs shut down 49ers to move closer to clinching playoff berth",
+      "titleKo": "치프스, 49ers를 꺾고 플레이오프 진출 확정에 다가가",
+      "url": "https://www.japantimes.co.jp/sports/2026/12/28/more-sports/chiefs-defense-shut-down-49ers",
+      "publishedAt": "2026-12-28T01:27:00.000Z",
+      "collectedAt": "2026-12-28T02:50:31.617Z",
+      "translationStatus": "translated"
+    },
+    {
+      "id": "da10011ea5f616f9",
+      "sourceId": "timesofisrael",
+      "source": "The Times of Israel",
+      "sourceKo": "타임스오브이스라엘",
+      "regions": [
+        "middleeast"
+      ],
+      "titleOriginal": "Israel did not conduct ‘any strikes overnight’ in Beirut — military official",
+      "titleKo": "이스라엘군 관계자 \"베이루트에 야간 공습 전혀 없었다\"",
+      "url": "https://www.timesofisrael.com/liveblog_entry/israel-did-not-conduct-any-strikes-overnight-in-beirut-military-official",
+      "publishedAt": "2026-12-28T01:23:10.000Z",
+      "collectedAt": "2026-12-28T02:50:30.448Z",
+      "translationStatus": "translated"
+    },
+    {
+      "id": "767e5b3ecbaf5034",
+      "sourceId": "japantimes",
+      "source": "The Japan Times",
+      "sourceKo": "재팬타임스",
+      "regions": [
+        "asia"
+      ],
+      "titleOriginal": "Fire in Hokkaido killed at least four, police say",
+      "titleKo": "홋카이도 화재로 최소 4명 사망했다고 경찰이 밝혀",
+      "url": "https://www.japantimes.co.jp/news/2026/12/28/japan/society/hokkaido-fire-four-dead",
+      "publishedAt": "2026-12-28T01:20:00.000Z",
+      "collectedAt": "2026-12-28T02:50:31.617Z",
+      "translationStatus": "translated"
+    },
+    {
+      "id": "2e825f62cc35af41",
+      "sourceId": "guardian",
+      "source": "The Guardian",
+      "sourceKo": "가디언",
+      "regions": [
+        "world"
+      ],
+      "titleOriginal": "VietJet puts Qantas and Virgin on notice as it seeks to ‘shake up’ domestic flights in Australia",
+      "titleKo": "비엣젯, 호주 국내선 '변혁' 추구하며 콴타스와 버진에 경고장 날려",
+      "url": "https://www.theguardian.com/business/2026/dec/28/vietjet-australia-qantas-virgin-on-notice-domestic-flights",
+      "publishedAt": "2026-12-28T01:18:43.000Z",
+      "collectedAt": "2026-12-28T02:50:30.311Z",
+      "translationStatus": "translated"
+    },
+    {
+      "id": "37351267acbc607b",
+      "sourceId": "bbc",
+      "source": "BBC News",
+      "sourceKo": "BBC",
+      "regions": [
+        "world"
+      ],
+      "titleOriginal": "Organisers detained after 21 die at Tiakola concert crush in Cameroon",
+      "titleKo": "카메룬 티아콜라 콘서트 압사 사고로 21명 사망 후 주최측 구금돼",
+      "url": "https://www.bbc.co.uk/news/articles/c3n0019vj08do?at_medium=RSS&at_campaign=rss",
+      "publishedAt": "2026-12-28T01:13:42.000Z",
+      "collectedAt": "2026-12-28T02:50:30.734Z",
+      "translationStatus": "translated"
+    },
+    {
+      "id": "d9e91c9f8530e1e8",
+      "sourceId": "haaretz",
+      "source": "Haaretz",
+      "sourceKo": "하아레츠",
+      "regions": [
+        "middleeast"
+      ],
+      "titleOriginal": "After years of war, Lebanon is caught in another conflict it never wanted",
+      "titleKo": "수년간의 전쟁 끝에, 레바논은 결코 원하지 않았던 또 다른 분쟁에 휘말렸다",
+      "url": "https://www.haaretz.com/middle-east-news/lebanonnews/2026-12-28/ty-article/.premium/after-years-of-war-lebanon-is-caught-in-another-conflict-it-never-wanted/000001a2-b660-dba8-a5f6-bffa88a20000",
+      "publishedAt": "2026-12-28T01:09:58.000Z",
+      "collectedAt": "2026-12-28T02:50:30.856Z",
+      "translationStatus": "translated"
+    },
+    {
+      "id": "60a5d414c8ba17ac",
+      "sourceId": "japantimes",
+      "source": "The Japan Times",
+      "sourceKo": "재팬타임스",
+      "regions": [
+        "asia"
+      ],
+      "titleOriginal": "Death row inmate executed over 2016 Sagamihara care center mass stabbing",
+      "titleKo": "2016년 사가미하라 요양원 무차별 흉기 난동범, 사형 집행",
+      "url": "https://www.japantimes.co.jp/news/2026/12/28/japan/crime-legal/sagamihara-execution-mass-murder",
+      "publishedAt": "2026-12-28T00:59:00.000Z",
+      "collectedAt": "2026-12-28T02:50:31.617Z",
+      "translationStatus": "translated"
+    },
+    {
+      "id": "7b72abd321350496",
+      "sourceId": "japantimes",
+      "source": "The Japan Times",
+      "sourceKo": "재팬타임스",
+      "regions": [
+        "asia"
+      ],
+      "titleOriginal": "Trump cites Cuban drones and missiles as threat in comments to Fox News",
+      "titleKo": "트럼프, 폭스 뉴스와의 인터뷰에서 쿠바산 드론과 미사일을 위협으로 언급",
+      "url": "https://www.japantimes.co.jp/news/2026/12/28/world/trump-cuba-drone-missile",
+      "publishedAt": "2026-12-28T00:58:00.000Z",
+      "collectedAt": "2026-12-28T02:50:31.617Z",
+      "translationStatus": "translated"
+    },
+    {
+      "id": "4a1c33f9eb8af34a",
+      "sourceId": "nhk",
+      "source": "NHK",
+      "sourceKo": "NHK",
+      "regions": [
+        "world"
+      ],
+      "titleOriginal": "【動画】Pickup NEWS（12月28日）",
+      "titleKo": "【영상】 픽업 뉴스 (12월 28일)",
+      "url": "https://news.web.nhk/newsweb/na/nd-20261227de98594",
+      "publishedAt": "2026-12-28T00:56:46.000Z",
+      "collectedAt": "2026-12-28T02:50:31.442Z",
+      "translationStatus": "translated"
+    },
+    {
+      "id": "03fc1f80a7a6f3c9",
+      "sourceId": "haaretz",
+      "source": "Haaretz",
+      "sourceKo": "하아레츠",
+      "regions": [
+        "middleeast"
+      ],
+      "titleOriginal": "Hezbollah MP says chemicals at Beirut factory caused explosions, not IDF strikes",
+      "titleKo": "헤즈볼라 의원, 베이루트 공장의 화학물질이 폭발을 일으켰으며 IDF 공습은 아니라고 주장",
+      "url": "https://www.haaretz.com/middle-east-news/lebanonnews/2026-12-28/ty-article/.premium/report-three-israeli-strikes-target-beirut-overnight/000001a2-ba05-dba8-a5f6-bfdfc4e10000",
+      "publishedAt": "2026-12-28T00:43:34.000Z",
+      "collectedAt": "2026-12-28T02:50:30.856Z",
+      "translationStatus": "translated"
+    },
+    {
+      "id": "ec4125230c0ef9ee",
+      "sourceId": "japantimes",
+      "source": "The Japan Times",
+      "sourceKo": "재팬타임스",
+      "regions": [
+        "asia"
+      ],
+      "titleOriginal": "Tiger Woods makes shaky return for Jupiter Links Golf Club in TGL season opener",
+      "titleKo": "타이거 우즈, TGL 시즌 개막전서 주피터 링크스 골프 클럽 소속으로 불안정한 복귀전 치러",
+      "url": "https://www.japantimes.co.jp/sports/2026/12/28/more-sports/tiger-woods-tgl-return",
+      "publishedAt": "2026-12-28T00:43:00.000Z",
+      "collectedAt": "2026-12-28T02:50:31.617Z",
+      "translationStatus": "translated"
+    },
+    {
+      "id": "490cbaa01f535e35",
+      "sourceId": "guardian",
+      "source": "The Guardian",
+      "sourceKo": "가디언",
+      "regions": [
+        "us"
+      ],
+      "titleOriginal": "Trump says he will not veto bill to toughen controls on AI chip exports",
+      "titleKo": "트럼프, AI 칩 수출 통제 강화 법안에 거부권 행사하지 않겠다고 밝혀",
+      "url": "https://www.theguardian.com/us-news/2026/dec/27/trump-chip-export-sales-china-legislation",
+      "publishedAt": "2026-12-28T00:39:46.000Z",
+      "collectedAt": "2026-12-28T02:50:30.351Z",
+      "translationStatus": "translated"
+    },
+    {
+      "id": "bc5b0d7c6b02f9a7",
+      "sourceId": "guardian",
+      "source": "The Guardian",
+      "sourceKo": "가디언",
+      "regions": [
+        "us"
+      ],
+      "titleOriginal": "NFL roundup: Chiefs spoil Purdy’s party and beat 49ers; Jets thrash Patriots after Smith’s injury",
+      "titleKo": "NFL 종합: 치프스, 퍼디의 파티 망치고 49ers 제압… 제츠는 스미스 부상 후 패트리어츠 대파",
+      "url": "https://www.theguardian.com/sport/2026/dec/27/nfl-roundup-sunday-football-scores",
+      "publishedAt": "2026-12-28T00:37:40.000Z",
+      "collectedAt": "2026-12-28T02:50:30.351Z",
+      "translationStatus": "translated"
+    },
+    {
+      "id": "d0e4098a9c24b5f2",
+      "sourceId": "timesofisrael",
+      "source": "The Times of Israel",
+      "sourceKo": "타임스오브이스라엘",
+      "regions": [
+        "middleeast"
+      ],
+      "titleOriginal": "Lebanese security sources report Israeli strikes in Beirut’s southern suburbs; IDF source denies",
+      "titleKo": "레바논 안보 소식통, 베이루트 남부 교외에서 이스라엘 공습 보고… IDF 소식통은 부인",
+      "url": "https://www.timesofisrael.com/liveblog_entry/three-israeli-strikes-target-beiruts-southern-suburbs-lebanese-security-sources",
+      "publishedAt": "2026-12-28T00:37:40.000Z",
+      "collectedAt": "2026-12-28T02:50:30.448Z",
+      "translationStatus": "translated"
+    },
+    {
+      "id": "2ad2c505535608f4",
+      "sourceId": "france24",
+      "source": "France 24",
+      "sourceKo": "프랑스24",
+      "regions": [
+        "world"
+      ],
+      "titleOriginal": "US lawmakers warn against military action in Cuba as fears of attack grow",
+      "titleKo": "미국 의원들, 쿠바 공격 우려 고조 속 군사적 행동 경고",
+      "url": "https://www.france24.com/en/americas/20261228-us-lawmakers-warn-against-cuba-military-action",
+      "publishedAt": "2026-12-28T00:31:23.000Z",
+      "collectedAt": "2026-12-28T02:50:30.459Z",
+      "translationStatus": "translated"
+    },
+    {
+      "id": "515257b727825af6",
+      "sourceId": "cbsnews",
+      "source": "CBS News",
+      "sourceKo": "CBS뉴스",
+      "regions": [
+        "us"
+      ],
+      "titleOriginal": "Why 100 teams carry on Catalonia&#039;s human tower tradition",
+      "titleKo": "100개 팀이 카탈루냐의 인간 탑 전통을 이어가는 이유",
+      "url": "https://www.cbsnews.com/news/human-towers-catalonia-spain-60-minutes",
+      "publishedAt": "2026-12-28T00:30:20.000Z",
+      "collectedAt": "2026-12-28T02:50:30.904Z",
+      "translationStatus": "translated"
+    },
+    {
+      "id": "1d641edb7702f3c9",
+      "sourceId": "cbsnews",
+      "source": "CBS News",
+      "sourceKo": "CBS뉴스",
+      "regions": [
+        "us"
+      ],
+      "titleOriginal": "60 Minutes Transcript: Catalonia, Spain&#039;s human towers tradition",
+      "titleKo": "시스코 마이누츠 대담록: 스페인 카탈루냐의 인간 탑 전통",
+      "url": "https://www.cbsnews.com/news/centuries-old-tradition-of-building-human-towers-catalonia-spain-60-minutes-transcript",
+      "publishedAt": "2026-12-28T00:30:18.000Z",
+      "collectedAt": "2026-12-28T02:50:30.904Z",
+      "translationStatus": "translated"
+    },
+    {
+      "id": "9af646e3e5a3eaf8",
+      "sourceId": "cbsnews",
+      "source": "CBS News",
+      "sourceKo": "CBS뉴스",
+      "regions": [
+        "us"
+      ],
+      "titleOriginal": "China racing ahead on EV sales as U.S. tries to pump BYD&#039;s brakes",
+      "titleKo": "미국이 비야디(BYD)의 제동을 시도하는 동안 중국은 전기차 판매에서 질주 중",
+      "url": "https://www.cbsnews.com/news/china-byd-ev-sales-outpacing-us-60-minutes",
+      "publishedAt": "2026-12-28T00:30:16.000Z",
+      "collectedAt": "2026-12-28T02:50:30.904Z",
+      "translationStatus": "translated"
+    },
+    {
+      "id": "f311767fdf94201b",
+      "sourceId": "cbsnews",
+      "source": "CBS News",
+      "sourceKo": "CBS뉴스",
+      "regions": [
+        "us"
+      ],
+      "titleOriginal": "60 Minutes Transcript: The rise of BYD&#039;s Chinese electric cars",
+      "titleKo": "시스코 마이누츠 대담록: 중국 비야디(BYD) 전기차의 부상",
+      "url": "https://www.cbsnews.com/news/byd-worlds-top-ev-producer-has-automakers-outside-china-raising-alarms-60-minutes-transcript",
+      "publishedAt": "2026-12-28T00:30:14.000Z",
+      "collectedAt": "2026-12-28T02:50:30.904Z",
+      "translationStatus": "translated"
+    },
+    {
+      "id": "3630b6156b69625c",
+      "sourceId": "cbsnews",
+      "source": "CBS News",
+      "sourceKo": "CBS뉴스",
+      "regions": [
+        "us"
+      ],
+      "titleOriginal": "Hundreds build human towers, with a child at the top, as part of Catalan tradition | 60 Minutes",
+      "titleKo": "카탈루냐 전통의 일환으로 수백 명이 맨 꼭대기에 아이를 태우고 인간 탑을 쌓다 | 시스코 마이누츠",
+      "url": "https://www.cbsnews.com/video/human-towers-catalonia-tradition-60-minutes-video-2026-12-27",
+      "publishedAt": "2026-12-28T00:30:00.000Z",
+      "collectedAt": "2026-12-28T02:50:30.905Z",
+      "translationStatus": "translated"
+    },
+    {
+      "id": "f8ce9e69810695c7",
+      "sourceId": "cbsnews",
+      "source": "CBS News",
+      "sourceKo": "CBS뉴스",
+      "regions": [
+        "us"
+      ],
+      "titleOriginal": "Inside BYD: The Chinese EV company making cars you can&#039;t buy in America | 60 Minutes",
+      "titleKo": "비야디(BYD) 내부: 미국에서 살 수 없는 자동차를 만드는 중국 전기차 회사 | 시스코 마이누츠",
+      "url": "https://www.cbsnews.com/video/byd-china-ev-60-minutes-video-2026-12-27",
+      "publishedAt": "2026-12-28T00:30:00.000Z",
+      "collectedAt": "2026-12-28T02:50:30.905Z",
+      "translationStatus": "translated"
+    },
+    {
+      "id": "3d10e50e255659e0",
+      "sourceId": "cbsnews",
+      "source": "CBS News",
+      "sourceKo": "CBS뉴스",
+      "regions": [
+        "us"
+      ],
+      "titleOriginal": "Donations pour in to help Ukraine&#039;s stolen children after 60 Minutes report | 60 Minutes",
+      "titleKo": "시스코 마이누츠 보도 이후 우크라이나의 납치된 아이들을 돕기 위한 기부 물김 | 시스코 마이누츠",
+      "url": "https://www.cbsnews.com/video/donations-helping-ukraine-children-60-minutes-video-2026-12-27",
+      "publishedAt": "2026-12-28T00:30:00.000Z",
+      "collectedAt": "2026-12-28T02:50:30.905Z",
+      "translationStatus": "translated"
+    },
+    {
+      "id": "3dac6f8530916b8c",
+      "sourceId": "cbsnews",
+      "source": "CBS News",
+      "sourceKo": "CBS뉴스",
+      "regions": [
+        "us"
+      ],
+      "titleOriginal": "Buried treasure at the Basilica of Saint Mary in Minneapolis",
+      "titleKo": "Buried treasure at the Basilica of Saint Mary in Minneapolis",
+      "url": "https://www.cbsnews.com/video/buried-treasure-basilica-of-saint-mary-minneapolis",
+      "publishedAt": "2026-12-28T00:26:41.000Z",
+      "collectedAt": "2026-12-28T02:50:30.905Z",
+      "translationStatus": "pending"
+    },
+    {
+      "id": "6427bb0ea56fe402",
+      "sourceId": "japantimes",
+      "source": "The Japan Times",
+      "sourceKo": "재팬타임스",
+      "regions": [
+        "asia"
+      ],
+      "titleOriginal": "Will AI vindicate Karl Marx?",
+      "titleKo": "Will AI vindicate Karl Marx?",
+      "url": "https://www.japantimes.co.jp/commentary/2026/12/28/world/ai-karl-marx",
+      "publishedAt": "2026-12-28T00:25:00.000Z",
+      "collectedAt": "2026-12-28T02:50:31.617Z",
+      "translationStatus": "pending"
+    },
+    {
+      "id": "e959e8c750326810",
+      "sourceId": "cbsnews",
+      "source": "CBS News",
+      "sourceKo": "CBS뉴스",
+      "regions": [
+        "world"
+      ],
+      "titleOriginal": "A secret look at Italy&#039;s iconic Trevi Fountain",
+      "titleKo": "A secret look at Italy&#039;s iconic Trevi Fountain",
+      "url": "https://www.cbsnews.com/video/secret-look-italys-iconic-trevi-fountain",
+      "publishedAt": "2026-12-28T00:21:47.000Z",
+      "collectedAt": "2026-12-28T02:50:30.897Z",
+      "translationStatus": "pending"
+    },
+    {
+      "id": "9d4c710aecc6aea3",
+      "sourceId": "cbsnews",
+      "source": "CBS News",
+      "sourceKo": "CBS뉴스",
+      "regions": [
+        "us"
+      ],
+      "titleOriginal": "Spacewalkers free jammed coolant line, proceed with pump swap out",
+      "titleKo": "Spacewalkers free jammed coolant line, proceed with pump swap out",
+      "url": "https://www.cbsnews.com/news/spacewalk-begins-remove-stuck-coolant-line-critical-pump-bid-to-install-replacement",
+      "publishedAt": "2026-12-28T00:17:28.000Z",
+      "collectedAt": "2026-12-28T02:50:30.905Z",
+      "translationStatus": "pending"
+    },
+    {
+      "id": "edb59dcdac6cb570",
+      "sourceId": "japantimes",
+      "source": "The Japan Times",
+      "sourceKo": "재팬타임스",
+      "regions": [
+        "asia"
+      ],
+      "titleOriginal": "Mauricio Pochettino thinks Marcus Rashford can help Manchester United avoid relegation",
+      "titleKo": "Mauricio Pochettino thinks Marcus Rashford can help Manchester United avoid relegation",
+      "url": "https://www.japantimes.co.jp/sports/2026/12/28/soccer/manchester-united-marcus-rashford-win",
+      "publishedAt": "2026-12-28T00:17:00.000Z",
+      "collectedAt": "2026-12-28T02:50:31.617Z",
+      "translationStatus": "pending"
+    },
+    {
+      "id": "fc799b8590a34190",
+      "sourceId": "cbsnews",
+      "source": "CBS News",
+      "sourceKo": "CBS뉴스",
+      "regions": [
+        "us"
+      ],
+      "titleOriginal": "Astronauts successfully replace failing cooling pumps outside ISS",
+      "titleKo": "Astronauts successfully replace failing cooling pumps outside ISS",
+      "url": "https://www.cbsnews.com/video/astronauts-successfully-replace-failing-cooling-pumps-outside-iss",
+      "publishedAt": "2026-12-28T00:16:33.000Z",
+      "collectedAt": "2026-12-28T02:50:30.905Z",
+      "translationStatus": "pending"
+    },
+    {
+      "id": "9765821cfda682f9",
+      "sourceId": "cbsnews",
+      "source": "CBS News",
+      "sourceKo": "CBS뉴스",
+      "regions": [
+        "us"
+      ],
+      "titleOriginal": "Weekend of gunfire and fights at shopping malls following Christmas",
+      "titleKo": "Weekend of gunfire and fights at shopping malls following Christmas",
+      "url": "https://www.cbsnews.com/video/weekend-gunfire-fights-shopping-malls-following-christmas",
+      "publishedAt": "2026-12-28T00:16:03.000Z",
+      "collectedAt": "2026-12-28T02:50:30.905Z",
+      "translationStatus": "pending"
     },
     {
       "id": "37077b59886c1d58",
@@ -42,24 +762,399 @@
       "titleOriginal": "Potential nor&#039;easter could cause another holiday travel headache",
       "titleKo": "잠재적 북동부 폭풍으로 또 다른 명절 여행 혼란 우려",
       "url": "https://www.cbsnews.com/news/potential-noreaster-holiday-travel-atmospheric-river-storms",
-      "publishedAt": "2026-12-27T22:59:34.000Z",
-      "collectedAt": "2026-12-27T23:07:36.467Z",
+      "publishedAt": "2026-12-28T00:14:03.000Z",
+      "collectedAt": "2026-12-28T02:50:30.905Z",
       "translationStatus": "translated"
     },
     {
-      "id": "8523f6c1cb06ac46",
+      "id": "05850f435acae89a",
+      "sourceId": "cbsnews",
+      "source": "CBS News",
+      "sourceKo": "CBS뉴스",
+      "regions": [
+        "world"
+      ],
+      "titleOriginal": "100 arrested, 74 injured in anti-government protests in Tel Aviv",
+      "titleKo": "100 arrested, 74 injured in anti-government protests in Tel Aviv",
+      "url": "https://www.cbsnews.com/news/tel-aviv-israel-protest-netanyahu-anti-government-eisenkot",
+      "publishedAt": "2026-12-28T00:13:18.000Z",
+      "collectedAt": "2026-12-28T02:50:30.897Z",
+      "translationStatus": "pending"
+    },
+    {
+      "id": "9c5cfb51bf45bd37",
+      "sourceId": "cbsnews",
+      "source": "CBS News",
+      "sourceKo": "CBS뉴스",
+      "regions": [
+        "us"
+      ],
+      "titleOriginal": "U.S. lawmakers warn Trump against military action in Cuba",
+      "titleKo": "미국 의원들, 트럼프에게 쿠바 군사 개입 경고",
+      "url": "https://www.cbsnews.com/news/lawmakers-warn-trump-cuba-military-operation",
+      "publishedAt": "2026-12-28T00:11:55.000Z",
+      "collectedAt": "2026-12-28T02:50:30.905Z",
+      "translationStatus": "translated"
+    },
+    {
+      "id": "6f6d1b913eeaeb3f",
+      "sourceId": "cbsnews",
+      "source": "CBS News",
+      "sourceKo": "CBS뉴스",
+      "regions": [
+        "world"
+      ],
+      "titleOriginal": "Eisenkot faces trouble in Israel amid more violent protests",
+      "titleKo": "Eisenkot faces trouble in Israel amid more violent protests",
+      "url": "https://www.cbsnews.com/video/eisenkot-faces-trouble-israel-amid-more-violent-protests",
+      "publishedAt": "2026-12-28T00:11:00.000Z",
+      "collectedAt": "2026-12-28T02:50:30.898Z",
+      "translationStatus": "pending"
+    },
+    {
+      "id": "de0fd127fe47d0ce",
+      "sourceId": "cbsnews",
+      "source": "CBS News",
+      "sourceKo": "CBS뉴스",
+      "regions": [
+        "world"
+      ],
+      "titleOriginal": "Lawmakers warn Trump against military action in Cuba",
+      "titleKo": "Lawmakers warn Trump against military action in Cuba",
+      "url": "https://www.cbsnews.com/video/lawmakers-warn-trump-against-military-action-cuba",
+      "publishedAt": "2026-12-28T00:10:00.000Z",
+      "collectedAt": "2026-12-28T02:50:30.898Z",
+      "translationStatus": "pending"
+    },
+    {
+      "id": "eaa22d6301b285f3",
+      "sourceId": "cbsnews",
+      "source": "CBS News",
+      "sourceKo": "CBS뉴스",
+      "regions": [
+        "us"
+      ],
+      "titleOriginal": "Mid-air close call above Wichita, Kansas; holiday traffic turns to gridlock in LA",
+      "titleKo": "Mid-air close call above Wichita, Kansas; holiday traffic turns to gridlock in LA",
+      "url": "https://www.cbsnews.com/video/mid-air-close-call-above-wichita-kansas-holiday-traffic-turns-gridlock-la",
+      "publishedAt": "2026-12-28T00:08:00.000Z",
+      "collectedAt": "2026-12-28T02:50:30.905Z",
+      "translationStatus": "pending"
+    },
+    {
+      "id": "b0423c316fc8063d",
+      "sourceId": "nhk",
+      "source": "NHK",
+      "sourceKo": "NHK",
+      "regions": [
+        "economy"
+      ],
+      "titleOriginal": "11月の鉱工業生産指数 前月を0.2％上回る",
+      "titleKo": "11月の鉱工業生産指数 前月を0.2％上回る",
+      "url": "https://news.web.nhk/newsweb/na/nd-20261228de98712",
+      "publishedAt": "2026-12-28T00:02:00.000Z",
+      "collectedAt": "2026-12-28T02:50:31.485Z",
+      "translationStatus": "pending"
+    },
+    {
+      "id": "b64d3503cf9ee9f0",
       "sourceId": "japantimes",
       "source": "The Japan Times",
       "sourceKo": "재팬타임스",
       "regions": [
         "asia"
       ],
-      "titleOriginal": "Why Sanae Takaichi remains Japan’s Teflon prime minister",
-      "titleKo": "다카이치 사나에는 왜 일본의 '철면피' 총리로 남는가",
+      "titleOriginal": "Trump says he won’t sign chip export control bill, but will allow it to become law",
+      "titleKo": "Trump says he won’t sign chip export control bill, but will allow it to become law",
+      "url": "https://www.japantimes.co.jp/business/2026/12/28/tech/trump-china-chips-bill-taiwan",
+      "publishedAt": "2026-12-28T00:01:00.000Z",
+      "collectedAt": "2026-12-28T02:50:31.617Z",
+      "translationStatus": "pending"
+    },
+    {
+      "id": "7bf444b3d71d4cf4",
+      "sourceId": "jpost",
+      "source": "The Jerusalem Post",
+      "sourceKo": "예루살렘포스트",
+      "regions": [
+        "middleeast"
+      ],
+      "titleOriginal": "IDF denies attacking Lebanon after reports of strikes on Hezbollah stronghold in Beirut",
+      "titleKo": "IDF denies attacking Lebanon after reports of strikes on Hezbollah stronghold in Beirut",
+      "url": "https://www.jpost.com/israel-news/defense-news/article-919538",
+      "publishedAt": "2026-12-27T23:59:06.000Z",
+      "collectedAt": "2026-12-28T02:50:31.620Z",
+      "translationStatus": "pending"
+    },
+    {
+      "id": "c5f0ec045c4bcba3",
+      "sourceId": "haaretz",
+      "source": "Haaretz",
+      "sourceKo": "하아레츠",
+      "regions": [
+        "middleeast"
+      ],
+      "titleOriginal": "Daily Cartoon, December 28, 2026",
+      "titleKo": "Daily Cartoon, December 28, 2026",
+      "url": "https://www.haaretz.com/opinion/daily-cartoon/2026-12-28/ty-article-opinion/daily-cartoon-december-28-2026/000001a2-b9e6-dcd0-adbf-bdf77d780000",
+      "publishedAt": "2026-12-27T23:49:10.000Z",
+      "collectedAt": "2026-12-28T02:50:30.856Z",
+      "translationStatus": "pending"
+    },
+    {
+      "id": "fecd586c4e7bbf81",
+      "sourceId": "nhk",
+      "source": "NHK",
+      "sourceKo": "NHK",
+      "regions": [
+        "world"
+      ],
+      "titleOriginal": "高市首相動静 2026年12月25日～27日",
+      "titleKo": "高市首相動静 2026年12月25日～27日",
+      "url": "https://news.web.nhk/newsweb/na/nd-20261228de98734",
+      "publishedAt": "2026-12-27T23:46:58.000Z",
+      "collectedAt": "2026-12-28T02:50:31.435Z",
+      "translationStatus": "pending"
+    },
+    {
+      "id": "6317f400c6d23950",
+      "sourceId": "france24",
+      "source": "France 24",
+      "sourceKo": "프랑스24",
+      "regions": [
+        "world"
+      ],
+      "titleOriginal": "Ousted Bangladesh PM Sheikh Hasina plans return from exile despite death sentence",
+      "titleKo": "Ousted Bangladesh PM Sheikh Hasina plans return from exile despite death sentence",
+      "url": "https://www.france24.com/en/asia-pacific/20261227-bangladesh-sheikh-hasina-return-exile-death-sentence",
+      "publishedAt": "2026-12-27T23:43:00.000Z",
+      "collectedAt": "2026-12-28T02:50:30.459Z",
+      "translationStatus": "pending"
+    },
+    {
+      "id": "fec5034f474a8ff6",
+      "sourceId": "guardian",
+      "source": "The Guardian",
+      "sourceKo": "가디언",
+      "regions": [
+        "world"
+      ],
+      "titleOriginal": "Queensland tropical low downgraded and now ‘unlikely’ to form first cyclone of season",
+      "titleKo": "Queensland tropical low downgraded and now ‘unlikely’ to form first cyclone of season",
+      "url": "https://www.theguardian.com/australia-news/2026/dec/28/queensland-tropical-low-downgraded-cyclone-unlikely-weather",
+      "publishedAt": "2026-12-27T23:39:54.000Z",
+      "collectedAt": "2026-12-28T02:50:30.311Z",
+      "translationStatus": "pending"
+    },
+    {
+      "id": "4b006d6e8fbb96c0",
+      "sourceId": "jpost",
+      "source": "The Jerusalem Post",
+      "sourceKo": "예루살렘포스트",
+      "regions": [
+        "middleeast"
+      ],
+      "titleOriginal": "From Gaza to Lebanon: Israel's military operations under Eisenkot's government",
+      "titleKo": "From Gaza to Lebanon: Israel's military operations under Eisenkot's government",
+      "url": "https://www.jpost.com/israel-news/defense-news/article-919537",
+      "publishedAt": "2026-12-27T23:36:39.000Z",
+      "collectedAt": "2026-12-28T02:50:31.620Z",
+      "translationStatus": "pending"
+    },
+    {
+      "id": "f65c33b6844633dc",
+      "sourceId": "haaretz",
+      "source": "Haaretz",
+      "sourceKo": "하아레츠",
+      "regions": [
+        "middleeast"
+      ],
+      "titleOriginal": "Prosecutors to weigh bribery, fraud charges against former Netanyahu minister May Golan",
+      "titleKo": "Prosecutors to weigh bribery, fraud charges against former Netanyahu minister May Golan",
+      "url": "https://www.haaretz.com/israel-news/israel-crime/2026-12-28/ty-article/.premium/prosecutors-to-weigh-bribery-fraud-charges-against-former-netanyahu-minister/000001a2-b7fc-dd7b-a3aa-b7ff81af0000",
+      "publishedAt": "2026-12-27T23:34:53.000Z",
+      "collectedAt": "2026-12-28T02:50:30.856Z",
+      "translationStatus": "pending"
+    },
+    {
+      "id": "a6d0e82d74b7ba25",
+      "sourceId": "timesofisrael",
+      "source": "The Times of Israel",
+      "sourceKo": "타임스오브이스라엘",
+      "regions": [
+        "middleeast"
+      ],
+      "titleOriginal": "Vance, Bessent said to pitch direct talks to Iran in recent letter, but got no response",
+      "titleKo": "Vance, Bessent said to pitch direct talks to Iran in recent letter, but got no response",
+      "url": "https://www.timesofisrael.com/vance-bessent-said-to-pitch-direct-talks-to-iran-in-recent-letter-but-got-no-response",
+      "publishedAt": "2026-12-27T23:34:52.000Z",
+      "collectedAt": "2026-12-28T02:50:30.448Z",
+      "translationStatus": "pending"
+    },
+    {
+      "id": "2cbb97a87083974c",
+      "sourceId": "timesofisrael",
+      "source": "The Times of Israel",
+      "sourceKo": "타임스오브이스라엘",
+      "regions": [
+        "middleeast"
+      ],
+      "titleOriginal": "127 police officers injured over past three weeks of Tel Aviv protests — report",
+      "titleKo": "127 police officers injured over past three weeks of Tel Aviv protests — report",
+      "url": "https://www.timesofisrael.com/liveblog_entry/127-police-officers-injured-over-past-three-weeks-of-tel-aviv-protests-report",
+      "publishedAt": "2026-12-27T23:18:57.000Z",
+      "collectedAt": "2026-12-28T02:50:30.448Z",
+      "translationStatus": "pending"
+    },
+    {
+      "id": "44d01db773bb137d",
+      "sourceId": "japantimes",
+      "source": "The Japan Times",
+      "sourceKo": "재팬타임스",
+      "regions": [
+        "asia"
+      ],
+      "titleOriginal": "‘Extraordinary Attorney Minami’ is a remake done right",
+      "titleKo": "‘Extraordinary Attorney Minami’ is a remake done right",
+      "url": "https://www.japantimes.co.jp/culture/2026/12/28/tv-streaming/extraordinary-attorney-minami",
+      "publishedAt": "2026-12-27T23:15:00.000Z",
+      "collectedAt": "2026-12-28T02:50:31.617Z",
+      "translationStatus": "pending"
+    },
+    {
+      "id": "7f247574e12ffb90",
+      "sourceId": "jpost",
+      "source": "The Jerusalem Post",
+      "sourceKo": "예루살렘포스트",
+      "regions": [
+        "middleeast"
+      ],
+      "titleOriginal": "Trump will not sign bill curbing China's access to AI chips, will still allow it to pass",
+      "titleKo": "Trump will not sign bill curbing China's access to AI chips, will still allow it to pass",
+      "url": "https://www.jpost.com/american-politics/article-919536",
+      "publishedAt": "2026-12-27T23:06:29.000Z",
+      "collectedAt": "2026-12-28T02:50:31.620Z",
+      "translationStatus": "pending"
+    },
+    {
+      "id": "954500aedf0aaf3e",
+      "sourceId": "bbc",
+      "source": "BBC News",
+      "sourceKo": "BBC",
+      "regions": [
+        "world"
+      ],
+      "titleOriginal": "Zelensky hails strike on Russia using only Ukrainian ballistic and cruise missiles",
+      "titleKo": "Zelensky hails strike on Russia using only Ukrainian ballistic and cruise missiles",
+      "url": "https://www.bbc.co.uk/news/articles/cx2447z85m8do?at_medium=RSS&at_campaign=rss",
+      "publishedAt": "2026-12-27T23:05:52.000Z",
+      "collectedAt": "2026-12-28T02:50:30.734Z",
+      "translationStatus": "pending"
+    },
+    {
+      "id": "013904c243aff6e4",
+      "sourceId": "haaretz",
+      "source": "Haaretz",
+      "sourceKo": "하아레츠",
+      "regions": [
+        "middleeast"
+      ],
+      "titleOriginal": "Police seek to keep in custody just 12 of 74 arrested at anti-government protests",
+      "titleKo": "Police seek to keep in custody just 12 of 74 arrested at anti-government protests",
+      "url": "https://www.haaretz.com/israel-news/israel-crime/2026-12-28/ty-article/.premium/police-seek-to-keep-in-custody-just-12-of-74-arrested-at-anti-government-riots/000001a2-b93d-df37-aff6-bbbf7d390000",
+      "publishedAt": "2026-12-27T23:04:49.000Z",
+      "collectedAt": "2026-12-28T02:50:30.856Z",
+      "translationStatus": "pending"
+    },
+    {
+      "id": "922e83509082e1a9",
+      "sourceId": "nhk",
+      "source": "NHK",
+      "sourceKo": "NHK",
+      "regions": [
+        "world"
+      ],
+      "titleOriginal": "米 キューバへ軍事的圧力強める カリブ海諸国は懸念の声明発表",
+      "titleKo": "미국, 쿠바에 군사적 압박 강화… 카리브해 국가들은 우려 성명 발표",
+      "url": "https://news.web.nhk/newsweb/na/nd-20261228de98729",
+      "publishedAt": "2026-12-27T23:03:04.000Z",
+      "collectedAt": "2026-12-28T02:50:31.429Z",
+      "translationStatus": "translated"
+    },
+    {
+      "id": "8d3d08c438ea0562",
+      "sourceId": "bbc",
+      "source": "BBC News",
+      "sourceKo": "BBC",
+      "regions": [
+        "world"
+      ],
+      "titleOriginal": "Trump says he will not sign bill that puts tight limits on AI chip exports",
+      "titleKo": "Trump says he will not sign bill that puts tight limits on AI chip exports",
+      "url": "https://www.bbc.co.uk/news/articles/cr4ggw79p2qvo?at_medium=RSS&at_campaign=rss",
+      "publishedAt": "2026-12-27T22:57:46.000Z",
+      "collectedAt": "2026-12-28T02:50:30.734Z",
+      "translationStatus": "pending"
+    },
+    {
+      "id": "6d93f8d5993b17ee",
+      "sourceId": "jpost",
+      "source": "The Jerusalem Post",
+      "sourceKo": "예루살렘포스트",
+      "regions": [
+        "middleeast"
+      ],
+      "titleOriginal": "Modi'in Illit yeshiva students suspected in assault on Arab bus driver arrested in southern Israel",
+      "titleKo": "Modi'in Illit yeshiva students suspected in assault on Arab bus driver arrested in southern Israel",
+      "url": "https://www.jpost.com/israel-news/crime-in-israel/article-919534",
+      "publishedAt": "2026-12-27T22:57:18.000Z",
+      "collectedAt": "2026-12-28T02:50:31.620Z",
+      "translationStatus": "pending"
+    },
+    {
+      "id": "7cca2724452a7c85",
+      "sourceId": "guardian",
+      "source": "The Guardian",
+      "sourceKo": "가디언",
+      "regions": [
+        "us"
+      ],
+      "titleOriginal": "US family killed in crash while driving wrongfully accused son home from jail",
+      "titleKo": "US family killed in crash while driving wrongfully accused son home from jail",
+      "url": "https://www.theguardian.com/us-news/2026/dec/27/new-york-family-killed-car-crash-son-released-jail",
+      "publishedAt": "2026-12-27T22:50:23.000Z",
+      "collectedAt": "2026-12-28T02:50:30.351Z",
+      "translationStatus": "pending"
+    },
+    {
+      "id": "923f066cde787e7d",
+      "sourceId": "japantimes",
+      "source": "The Japan Times",
+      "sourceKo": "재팬타임스",
+      "regions": [
+        "asia"
+      ],
+      "titleOriginal": "Teflon Takaichi: Why controversy hasn’t hurt the Japanese PM",
+      "titleKo": "Teflon Takaichi: Why controversy hasn’t hurt the Japanese PM",
       "url": "https://www.japantimes.co.jp/news/2026/12/28/japan/politics/japan-sanae-takaichi-scandal",
       "publishedAt": "2026-12-27T22:50:00.000Z",
-      "collectedAt": "2026-12-27T23:07:37.395Z",
-      "translationStatus": "translated"
+      "collectedAt": "2026-12-28T02:50:31.617Z",
+      "translationStatus": "pending"
+    },
+    {
+      "id": "3584c49d0e63e0e2",
+      "sourceId": "jpost",
+      "source": "The Jerusalem Post",
+      "sourceKo": "예루살렘포스트",
+      "regions": [
+        "middleeast"
+      ],
+      "titleOriginal": "Dozens of minors arrested during pro-Netanyahu protests, police say at security assessment",
+      "titleKo": "Dozens of minors arrested during pro-Netanyahu protests, police say at security assessment",
+      "url": "https://www.jpost.com/israel-news/politics-and-diplomacy/article-919533",
+      "publishedAt": "2026-12-27T22:47:44.000Z",
+      "collectedAt": "2026-12-28T02:50:31.620Z",
+      "translationStatus": "pending"
     },
     {
       "id": "418ec4d26c43bf26",
@@ -73,7 +1168,7 @@
       "titleKo": "트럼프, 반도체 수출 법안에 서명하지 않겠지만 진행은 허용할 것이라고 밝혀",
       "url": "https://www.cbsnews.com/news/trump-chip-export-bill-will-not-sign-allow-to-move-forward",
       "publishedAt": "2026-12-27T22:43:01.000Z",
-      "collectedAt": "2026-12-27T23:07:36.467Z",
+      "collectedAt": "2026-12-28T02:50:30.905Z",
       "translationStatus": "translated"
     },
     {
@@ -88,11 +1183,11 @@
       "titleKo": "트럼프, AI 반도체 수출 제한 강화 법안에 서명하지 않겠다고 밝혀",
       "url": "https://www.france24.com/en/technology/20261227-trump-bill-ai-chip-export-restrictions",
       "publishedAt": "2026-12-27T22:38:00.000Z",
-      "collectedAt": "2026-12-27T23:07:36.146Z",
+      "collectedAt": "2026-12-28T02:50:30.459Z",
       "translationStatus": "translated"
     },
     {
-      "id": "e84ed5b2728c8ee9",
+      "id": "44d25c8fb3c845e7",
       "sourceId": "bbc",
       "source": "BBC News",
       "sourceKo": "BBC",
@@ -100,11 +1195,11 @@
         "world"
       ],
       "titleOriginal": "Record Himalayan snow and rain raises threat of avalanches and landslides",
-      "titleKo": "히말라야의 기록적인 폭설과 폭우로 사나운 눈사태 및 산사태 위협 고조",
+      "titleKo": "Record Himalayan snow and rain raises threat of avalanches and landslides",
       "url": "https://www.bbc.co.uk/news/articles/cq788x74yjz2o?at_medium=RSS&at_campaign=rss",
       "publishedAt": "2026-12-27T22:37:54.000Z",
-      "collectedAt": "2026-12-27T23:07:36.274Z",
-      "translationStatus": "translated"
+      "collectedAt": "2026-12-28T02:50:30.734Z",
+      "translationStatus": "pending"
     },
     {
       "id": "faf549ee273271b7",
@@ -118,7 +1213,7 @@
       "titleKo": "정치 신예 사이치치, 세르비아 대선 승리 선언",
       "url": "https://www.theguardian.com/world/2026/dec/27/serbias-saicic-set-to-win-presidential-election-exit-polls-suggest",
       "publishedAt": "2026-12-27T22:33:48.000Z",
-      "collectedAt": "2026-12-27T23:07:35.830Z",
+      "collectedAt": "2026-12-28T02:50:30.311Z",
       "translationStatus": "translated"
     },
     {
@@ -133,7 +1228,7 @@
       "titleKo": "아이젠콧, 군사적 암살은 해결책이 아니다",
       "url": "https://www.haaretz.com/opinion/2026-12-28/ty-article-opinion/eisenkot-military-assassinations-are-not-the-way/000001a2-b957-da91-afeb-f9df416c0000",
       "publishedAt": "2026-12-27T22:24:49.000Z",
-      "collectedAt": "2026-12-27T23:07:36.440Z",
+      "collectedAt": "2026-12-28T02:50:30.856Z",
       "translationStatus": "translated"
     },
     {
@@ -148,37 +1243,7 @@
       "titleKo": "이스라엘, 교도관 성추행한 팔레스타인 수감자에 징역 8년 추가 선고",
       "url": "https://www.haaretz.com/israel-news/israel-security/2026-12-28/ty-article/.premium/palestinian-inmate-handed-eight-more-years-for-sexually-assaulting-women-guards/000001a2-b919-da91-afeb-f99f724a0000",
       "publishedAt": "2026-12-27T22:08:46.000Z",
-      "collectedAt": "2026-12-27T23:07:36.440Z",
-      "translationStatus": "translated"
-    },
-    {
-      "id": "5c8118d53cef3df9",
-      "sourceId": "guardian",
-      "source": "The Guardian",
-      "sourceKo": "가디언",
-      "regions": [
-        "us"
-      ],
-      "titleOriginal": "NFL roundup: Ravens top Browns in OT; Dolphins’ doink helps No 1 pick odds",
-      "titleKo": "NFL 종합: 레이븐스, 연장 접전 끝에 브라운스 제압… 돌핀스의 '골대 맞고 튄 공'은 전체 1순위 지명권 확률에 도움",
-      "url": "https://www.theguardian.com/sport/2026/dec/27/nfl-roundup-sunday-football-scores",
-      "publishedAt": "2026-12-27T21:59:58.000Z",
-      "collectedAt": "2026-12-27T23:07:35.853Z",
-      "translationStatus": "translated"
-    },
-    {
-      "id": "9ef9be9b2e5b7b88",
-      "sourceId": "bbc",
-      "source": "BBC News",
-      "sourceKo": "BBC",
-      "regions": [
-        "world"
-      ],
-      "titleOriginal": "More than 20 killed in crush at Cameroon stadium before Tiakola concert",
-      "titleKo": "카메룬 스타디움 티아콜라 콘서트 전 압사 사고로 20명 이상 사망",
-      "url": "https://www.bbc.co.uk/news/articles/cv5yye85lrrro?at_medium=RSS&at_campaign=rss",
-      "publishedAt": "2026-12-27T21:55:31.000Z",
-      "collectedAt": "2026-12-27T23:07:36.274Z",
+      "collectedAt": "2026-12-28T02:50:30.856Z",
       "translationStatus": "translated"
     },
     {
@@ -192,8 +1257,8 @@
       "titleOriginal": "経済安全保障上 重要な技術の国外提供に事前届け出制を検討",
       "titleKo": "경제안보상 중요 기술의 국외 제공에 사전 신고제 검토",
       "url": "https://news.web.nhk/newsweb/na/nd-20261227de98664",
-      "publishedAt": "2026-12-27T21:53:35.000Z",
-      "collectedAt": "2026-12-27T23:07:36.775Z",
+      "publishedAt": "2026-12-27T21:53:00.000Z",
+      "collectedAt": "2026-12-28T02:50:31.442Z",
       "translationStatus": "translated"
     },
     {
@@ -208,7 +1273,7 @@
       "titleKo": "이스라엘의 정물화: 전 인질 아비가일 이단의 고모, 끝나지 않은 임무에 나서다",
       "url": "https://www.timesofisrael.com/still-life-in-israel-former-hostage-avigail-idans-great-aunt-on-a-mission-that-hasnt-ended",
       "publishedAt": "2026-12-27T21:47:44.000Z",
-      "collectedAt": "2026-12-27T23:07:36.027Z",
+      "collectedAt": "2026-12-28T02:50:30.448Z",
       "translationStatus": "translated"
     },
     {
@@ -223,53 +1288,23 @@
       "titleKo": "트럼프, 미 의원들 경고 속 \"쿠바를 해방할 기회가 있다\" 발언",
       "url": "https://www.theguardian.com/world/2026/dec/27/caribbean-countries-mediate-talks-cuba-us",
       "publishedAt": "2026-12-27T21:47:29.000Z",
-      "collectedAt": "2026-12-27T23:07:35.830Z",
+      "collectedAt": "2026-12-28T02:50:30.311Z",
       "translationStatus": "translated"
     },
     {
-      "id": "4a1c33f9eb8af34a",
-      "sourceId": "nhk",
-      "source": "NHK",
-      "sourceKo": "NHK",
-      "regions": [
-        "world"
-      ],
-      "titleOriginal": "【動画】Pickup NEWS（12月28日）",
-      "titleKo": "【영상】 픽업 뉴스 (12월 28일)",
-      "url": "https://news.web.nhk/newsweb/na/nd-20261227de98594",
-      "publishedAt": "2026-12-27T21:41:24.000Z",
-      "collectedAt": "2026-12-27T23:07:36.775Z",
-      "translationStatus": "translated"
-    },
-    {
-      "id": "3bbf61aaf3c3bac0",
-      "sourceId": "abcnews",
-      "source": "ABC News",
-      "sourceKo": "ABC뉴스",
-      "regions": [
-        "us"
-      ],
-      "titleOriginal": "‘Godfather of AI’ warns world risks a ‘very bleak future’ if AI isn’t controlled",
-      "titleKo": "'AI의 대부', AI가 통제되지 않으면 세계가 '매우 암울한 미래'를 맞을 위험이 있다고 경고",
-      "url": "https://abcnews.com/Politics/godfather-ai-warns-world-risks-bleak-future-ai/story?id=139072111",
-      "publishedAt": "2026-12-27T21:38:36.000Z",
-      "collectedAt": "2026-12-27T23:07:36.729Z",
-      "translationStatus": "translated"
-    },
-    {
-      "id": "9165549676b47315",
+      "id": "9882b1b29648be0c",
       "sourceId": "timesofisrael",
       "source": "The Times of Israel",
       "sourceKo": "타임스오브이스라엘",
       "regions": [
         "middleeast"
       ],
-      "titleOriginal": "Ministers said to believe Jewish ‘terrorists’ from West Bank driving rioting in Israel",
-      "titleKo": "요르단강 서안 지구 출신 유대인 '테러리스트'들이 이스라엘 내 폭동을 주도하고 있다고 장관들이 믿는 것으로 전해져",
+      "titleOriginal": "As riots spread, ministers said to believe Jewish ‘terrorists’ from West Bank organizing them",
+      "titleKo": "As riots spread, ministers said to believe Jewish ‘terrorists’ from West Bank organizing them",
       "url": "https://www.timesofisrael.com/ministers-said-to-believe-jewish-terrorists-from-west-bank-driving-rioting-in-israel",
       "publishedAt": "2026-12-27T21:34:23.000Z",
-      "collectedAt": "2026-12-27T23:07:36.027Z",
-      "translationStatus": "translated"
+      "collectedAt": "2026-12-28T02:50:30.448Z",
+      "translationStatus": "pending"
     },
     {
       "id": "5f515c5f00cbee82",
@@ -283,7 +1318,7 @@
       "titleKo": "트럼프, 이스라엘의 헤즈볼라 2인자 암살 치하하며 아이젠코트에 시리아와의 관계 정상화 요청했다고 밝혀",
       "url": "https://www.timesofisrael.com/liveblog_entry/trump-hails-israels-assassination-of-hezbollah-no-2-says-he-asked-eisenkot-to-normalize-syria-ties",
       "publishedAt": "2026-12-27T21:33:42.000Z",
-      "collectedAt": "2026-12-27T23:07:36.027Z",
+      "collectedAt": "2026-12-28T02:50:30.448Z",
       "translationStatus": "translated"
     },
     {
@@ -298,7 +1333,7 @@
       "titleKo": "소소가 히토미 씨, 어머니 미요시 씨 95세 맞아… 납치 피해자 전원 귀국 호소",
       "url": "https://news.web.nhk/newsweb/na/nd-20261227de98682",
       "publishedAt": "2026-12-27T21:27:00.000Z",
-      "collectedAt": "2026-12-27T23:07:36.775Z",
+      "collectedAt": "2026-12-28T02:50:31.442Z",
       "translationStatus": "translated"
     },
     {
@@ -313,7 +1348,7 @@
       "titleKo": "국가안전보장회의에서 아이젠코트, 장관 팀에 폭력 및 선동 대응 지시",
       "url": "https://www.timesofisrael.com/liveblog_entry/at-national-security-council-meeting-eisenkot-orders-team-of-ministers-to-tackle-violence-and-incitement",
       "publishedAt": "2026-12-27T21:19:20.000Z",
-      "collectedAt": "2026-12-27T23:07:36.027Z",
+      "collectedAt": "2026-12-28T02:50:30.449Z",
       "translationStatus": "translated"
     },
     {
@@ -328,7 +1363,7 @@
       "titleKo": "트럼프, 테러 연계 의혹으로 미국에서 소말리아로의 송금 금지 계획",
       "url": "https://www.euronews.com/2026/12/27/trump-plans-to-ban-money-transfers-from-us-to-somalia-over-alleged-links-to-terrorism",
       "publishedAt": "2026-12-27T21:17:24.000Z",
-      "collectedAt": "2026-12-27T23:07:33.259Z",
+      "collectedAt": "2026-12-28T02:50:30.180Z",
       "translationStatus": "translated"
     },
     {
@@ -343,7 +1378,7 @@
       "titleKo": "기밀 공군 검토 보고서, 이란전에서 미국의 약점 상세히 기술해… 보도에 따르면",
       "url": "https://www.haaretz.com/us-news/2026-12-27/ty-article/.premium/confidential-air-force-review-details-u-s-shortcomings-in-iran-war-report-says/000001a2-b8e0-df37-aff6-bbf2795e0000",
       "publishedAt": "2026-12-27T21:12:01.000Z",
-      "collectedAt": "2026-12-27T23:07:36.440Z",
+      "collectedAt": "2026-12-28T02:50:30.856Z",
       "translationStatus": "translated"
     },
     {
@@ -358,7 +1393,7 @@
       "titleKo": "인접국들이 영공 침범 보고한 가운데 우크라이나서 러시아 공습으로 최소 12명 사망",
       "url": "https://www.france24.com/en/europe/20261227-russian-strikes-kill-at-least-12-in-ukraine-as-neighbouring-countries-report-airspace-incursions",
       "publishedAt": "2026-12-27T21:11:34.000Z",
-      "collectedAt": "2026-12-27T23:07:36.146Z",
+      "collectedAt": "2026-12-28T02:50:30.459Z",
       "translationStatus": "translated"
     },
     {
@@ -373,7 +1408,7 @@
       "titleKo": "세르비아의 학생 주도 운동, 대선 승리 선언",
       "url": "https://www.bbc.co.uk/news/articles/cw2447qzr0vro?at_medium=RSS&at_campaign=rss",
       "publishedAt": "2026-12-27T21:08:48.000Z",
-      "collectedAt": "2026-12-27T23:07:36.273Z",
+      "collectedAt": "2026-12-28T02:50:30.734Z",
       "translationStatus": "translated"
     },
     {
@@ -388,7 +1423,7 @@
       "titleKo": "바쁜 휴일 여행 시즌 속 강력한 폭풍, 미국 동부 해안 강타 임박",
       "url": "https://www.theguardian.com/us-news/2026/dec/27/noreaster-storm-busy-holiday-travel-season",
       "publishedAt": "2026-12-27T20:55:45.000Z",
-      "collectedAt": "2026-12-27T23:07:35.853Z",
+      "collectedAt": "2026-12-28T02:50:30.351Z",
       "translationStatus": "translated"
     },
     {
@@ -403,7 +1438,7 @@
       "titleKo": "보도: 트럼프, 아이젠코트에 시리아와의 관계 정상화 요청",
       "url": "https://www.haaretz.com/israel-news/israel-security/2026-12-27/ty-article/report-trump-asks-eisenkot-to-normalize-relations-with-syria/000001a2-b942-dba8-a5f6-bdda91140000",
       "publishedAt": "2026-12-27T20:54:40.000Z",
-      "collectedAt": "2026-12-27T23:07:36.440Z",
+      "collectedAt": "2026-12-28T02:50:30.856Z",
       "translationStatus": "translated"
     },
     {
@@ -418,22 +1453,7 @@
       "titleKo": "트럼프, 아이젠코트에 시리아와 관계 정상화 촉구 및 긴장 고조 관련 이란 경고",
       "url": "https://www.jpost.com/american-politics/article-919532",
       "publishedAt": "2026-12-27T20:52:20.000Z",
-      "collectedAt": "2026-12-27T23:07:36.242Z",
-      "translationStatus": "translated"
-    },
-    {
-      "id": "ad5109c3b06ad55a",
-      "sourceId": "jpost",
-      "source": "The Jerusalem Post",
-      "sourceKo": "예루살렘포스트",
-      "regions": [
-        "middleeast"
-      ],
-      "titleOriginal": "Forer, Golan launch legislative blitz against organized crime, seek expanded police powers",
-      "titleKo": "포러와 골란, 조직범죄 대응 입법 공세 착수 및 경찰 권한 확대 추진",
-      "url": "https://www.jpost.com/israel-news/politics-and-diplomacy/article-919529",
-      "publishedAt": "2026-12-27T20:52:07.000Z",
-      "collectedAt": "2026-12-27T23:07:36.243Z",
+      "collectedAt": "2026-12-28T02:50:31.620Z",
       "translationStatus": "translated"
     },
     {
@@ -448,7 +1468,7 @@
       "titleKo": "미 공군, 인력 부족 속 이란전에 돌입해 탄약 소진했다고 조사 결과 나타나",
       "url": "https://www.timesofisrael.com/us-air-force-entered-iran-war-short-staffed-burned-through-munitions-probe-said-to-find",
       "publishedAt": "2026-12-27T20:49:19.000Z",
-      "collectedAt": "2026-12-27T23:07:36.027Z",
+      "collectedAt": "2026-12-28T02:50:30.449Z",
       "translationStatus": "translated"
     },
     {
@@ -463,7 +1483,7 @@
       "titleKo": "일가 5명 실종 화재, 4명 시신으로 발견… 수색 재개 예정 홋카이도 이와나이정",
       "url": "https://news.web.nhk/newsweb/na/nd-20261227de98690",
       "publishedAt": "2026-12-27T20:49:00.000Z",
-      "collectedAt": "2026-12-27T23:07:36.775Z",
+      "collectedAt": "2026-12-28T02:50:31.442Z",
       "translationStatus": "translated"
     },
     {
@@ -478,7 +1498,7 @@
       "titleKo": "이스라엘 경찰, 텔아비브 더비를 앞두고 무기 압수 및 용의자 12명 체포",
       "url": "https://www.jpost.com/israel-news/crime-in-israel/article-919531",
       "publishedAt": "2026-12-27T20:47:26.000Z",
-      "collectedAt": "2026-12-27T23:07:36.243Z",
+      "collectedAt": "2026-12-28T02:50:31.620Z",
       "translationStatus": "translated"
     },
     {
@@ -493,7 +1513,7 @@
       "titleKo": "젤렌스키 대통령 \"국산 미사일만으로 러시아 공장 공격 성공\"",
       "url": "https://news.web.nhk/newsweb/na/nd-20261228de98722",
       "publishedAt": "2026-12-27T20:47:06.000Z",
-      "collectedAt": "2026-12-27T23:07:36.821Z",
+      "collectedAt": "2026-12-28T02:50:31.429Z",
       "translationStatus": "translated"
     },
     {
@@ -508,7 +1528,7 @@
       "titleKo": "프랑스 래퍼 콘서트 앞두고 발생한 압사 사고로 최소 21명 사망",
       "url": "https://www.cbsnews.com/news/ngoa-ekelle-military-stadium-stampede-tiakola-concert",
       "publishedAt": "2026-12-27T20:43:18.000Z",
-      "collectedAt": "2026-12-27T23:07:36.450Z",
+      "collectedAt": "2026-12-28T02:50:30.898Z",
       "translationStatus": "translated"
     },
     {
@@ -523,7 +1543,7 @@
       "titleKo": "이스라엘, 가자 관련 외교적 긴장 속 유니세프 이사회 이사국 확보 및 유엔 내 영향력 확대",
       "url": "https://www.jpost.com/israel-news/article-919530",
       "publishedAt": "2026-12-27T20:42:45.000Z",
-      "collectedAt": "2026-12-27T23:07:36.243Z",
+      "collectedAt": "2026-12-28T02:50:31.620Z",
       "translationStatus": "translated"
     },
     {
@@ -538,7 +1558,7 @@
       "titleKo": "세르비아 학생 운동, 대선에서라도미르 사이치치 후보의 승리 선언",
       "url": "https://www.france24.com/en/europe/20261227-polls-close-in-serbia-s-presidential-election-with-student-backed-candidate-seen-as-favorite",
       "publishedAt": "2026-12-27T20:41:01.000Z",
-      "collectedAt": "2026-12-27T23:07:36.146Z",
+      "collectedAt": "2026-12-28T02:50:30.459Z",
       "translationStatus": "translated"
     },
     {
@@ -553,7 +1573,7 @@
       "titleKo": "수단, 국경 넘는 공격 의혹에 에티오피아를 '침략국'으로 규정",
       "url": "https://www.euronews.com/2026/12/27/sudan-declares-ethiopia-an-aggressor-state-over-alleged-cross-border-attacks",
       "publishedAt": "2026-12-27T20:38:54.000Z",
-      "collectedAt": "2026-12-27T23:07:33.259Z",
+      "collectedAt": "2026-12-28T02:50:30.180Z",
       "translationStatus": "translated"
     },
     {
@@ -568,22 +1588,7 @@
       "titleKo": "트럼프 주니어, 공화당 선거 운동 '더 어려워졌다' 밝혔다",
       "url": "https://www.theguardian.com/us-news/2026/dec/27/donald-trump-jr-republican-party",
       "publishedAt": "2026-12-27T20:34:30.000Z",
-      "collectedAt": "2026-12-27T23:07:35.853Z",
-      "translationStatus": "translated"
-    },
-    {
-      "id": "dde0835f78b6b228",
-      "sourceId": "abcnews",
-      "source": "ABC News",
-      "sourceKo": "ABC뉴스",
-      "regions": [
-        "us"
-      ],
-      "titleOriginal": "US Navy warship spotted near Cuba",
-      "titleKo": "쿠바 인근서 미 해군 군함 포착",
-      "url": "https://abcnews.com/International/us-warship-spotted-headed-cuba/story?id=139182986",
-      "publishedAt": "2026-12-27T20:33:41.000Z",
-      "collectedAt": "2026-12-27T23:07:36.729Z",
+      "collectedAt": "2026-12-28T02:50:30.351Z",
       "translationStatus": "translated"
     },
     {
@@ -598,7 +1603,7 @@
       "titleKo": "세르비아 학생 운동, 대통령 선거 승리 선언",
       "url": "https://www.dw.com/en/serbia-s-student-movement-declares-victory-in-presidential-election/a-80299723?maca=en-rss-en-world-4025-rdf",
       "publishedAt": "2026-12-27T20:31:00.000Z",
-      "collectedAt": "2026-12-27T23:07:35.753Z",
+      "collectedAt": "2026-12-28T02:50:30.232Z",
       "translationStatus": "translated"
     },
     {
@@ -613,7 +1618,7 @@
       "titleKo": "재생플라스틱 제조 거점 사업자에 5년간 1000억 엔 지원 환경성",
       "url": "https://news.web.nhk/newsweb/na/nd-20261227de98660",
       "publishedAt": "2026-12-27T20:16:00.000Z",
-      "collectedAt": "2026-12-27T23:07:36.775Z",
+      "collectedAt": "2026-12-28T02:50:31.442Z",
       "translationStatus": "translated"
     },
     {
@@ -628,7 +1633,7 @@
       "titleKo": "아르헨티나 랍비의 의문의 죽음으로 카슈루트 스캔들 촉발, 수백만 달러 육류 수입 중단",
       "url": "https://www.jpost.com/diaspora/article-919528",
       "publishedAt": "2026-12-27T20:07:54.000Z",
-      "collectedAt": "2026-12-27T23:07:36.243Z",
+      "collectedAt": "2026-12-28T02:50:31.620Z",
       "translationStatus": "translated"
     },
     {
@@ -643,7 +1648,7 @@
       "titleKo": "구마모토 지진 발생 후 5개월… 주거지 확보 못 해 해를 넘기는 이재민도",
       "url": "https://news.web.nhk/newsweb/na/nd-20261227de98686",
       "publishedAt": "2026-12-27T20:05:00.000Z",
-      "collectedAt": "2026-12-27T23:07:36.775Z",
+      "collectedAt": "2026-12-28T02:50:31.442Z",
       "translationStatus": "translated"
     },
     {
@@ -658,7 +1663,7 @@
       "titleKo": "関文科相 政府与党内で辞任不可避の見方も 審議への影響懸念",
       "url": "https://news.web.nhk/newsweb/na/nd-20261227de98681",
       "publishedAt": "2026-12-27T20:02:00.000Z",
-      "collectedAt": "2026-12-27T23:07:36.817Z",
+      "collectedAt": "2026-12-28T02:50:31.435Z",
       "translationStatus": "pending"
     },
     {
@@ -673,22 +1678,7 @@
       "titleKo": "Houthis say they attacked Saudi power stations and ‘sensitive target’",
       "url": "https://www.timesofisrael.com/liveblog_entry/houthis-say-they-attacked-saudi-power-stations-and-sensitive-target",
       "publishedAt": "2026-12-27T19:55:11.000Z",
-      "collectedAt": "2026-12-27T23:07:36.027Z",
-      "translationStatus": "pending"
-    },
-    {
-      "id": "d9d65dd5e71fd690",
-      "sourceId": "cbsnews",
-      "source": "CBS News",
-      "sourceKo": "CBS뉴스",
-      "regions": [
-        "us"
-      ],
-      "titleOriginal": "Full transcript of \"Face the Nation with Margaret Brennan,\" Dec. 20, 2026",
-      "titleKo": "Full transcript of \"Face the Nation with Margaret Brennan,\" Dec. 20, 2026",
-      "url": "https://www.cbsnews.com/news/face-the-nation-full-transcript-12-27-2026",
-      "publishedAt": "2026-12-27T19:46:44.000Z",
-      "collectedAt": "2026-12-27T23:07:36.467Z",
+      "collectedAt": "2026-12-28T02:50:30.449Z",
       "translationStatus": "pending"
     },
     {
@@ -703,7 +1693,7 @@
       "titleKo": "엘니뇨와 연계된 폭우가 지역을 강타한 가운데 에콰도르 해안에서 보트 전복으로 최소 6명 사망",
       "url": "https://abcnews.com/International/wireStory/6-killed-boat-capsizes-off-ecuadors-coast-heavy-139197961",
       "publishedAt": "2026-12-27T19:38:17.000Z",
-      "collectedAt": "2026-12-27T23:07:36.710Z",
+      "collectedAt": "2026-12-28T02:50:30.861Z",
       "translationStatus": "translated"
     },
     {
@@ -718,7 +1708,7 @@
       "titleKo": "Minnesota man arrested in suspected road-rage shooting that killed 19-year-old",
       "url": "https://www.theguardian.com/us-news/2026/dec/27/minnesota-road-rage-arrest-fatal-shooting",
       "publishedAt": "2026-12-27T19:29:13.000Z",
-      "collectedAt": "2026-12-27T23:07:35.853Z",
+      "collectedAt": "2026-12-28T02:50:30.351Z",
       "translationStatus": "pending"
     },
     {
@@ -733,7 +1723,7 @@
       "titleKo": "“경찰 3,000명도 소용없을 것”: 대다수 폭도들이 체포를 피해 우익 폭력 사태 진정에 대해 비관적인 입장을 밝힌 경찰",
       "url": "https://www.timesofisrael.com/liveblog_entry/even-3000-police-officers-wont-help-police-said-bleak-about-containing-right-wing-violence-as-most-rioters-evade-arrest",
       "publishedAt": "2026-12-27T19:26:07.000Z",
-      "collectedAt": "2026-12-27T23:07:36.027Z",
+      "collectedAt": "2026-12-28T02:50:30.449Z",
       "translationStatus": "translated"
     },
     {
@@ -748,7 +1738,7 @@
       "titleKo": "Eisenkot taps ex-IDF spokesman Daniel Hagari as spokesperson for local and world media",
       "url": "https://www.timesofisrael.com/eisenkot-taps-ex-idf-spokesman-daniel-hagari-as-national-spokesperson",
       "publishedAt": "2026-12-27T19:17:46.000Z",
-      "collectedAt": "2026-12-27T23:07:36.027Z",
+      "collectedAt": "2026-12-28T02:50:30.449Z",
       "translationStatus": "pending"
     },
     {
@@ -763,7 +1753,7 @@
       "titleKo": "이스라엘 중앙은행 총재, 임기 조기 퇴임하며 정부가 직면한 경제적 난제 경고",
       "url": "https://www.timesofisrael.com/bank-of-israel-head-steps-down-early-warns-of-economic-challenges-facing-government",
       "publishedAt": "2026-12-27T19:16:38.000Z",
-      "collectedAt": "2026-12-27T23:07:36.027Z",
+      "collectedAt": "2026-12-28T02:50:30.449Z",
       "translationStatus": "translated"
     },
     {
@@ -778,7 +1768,7 @@
       "titleKo": "학생들이 부치치의 권력 구조 일부를 해체하는 가운데 세르비아 대선 투표 마감",
       "url": "https://abcnews.com/International/wireStory/serbia-votes-presidential-election-wake-deadly-factory-blasts-139192629",
       "publishedAt": "2026-12-27T19:14:14.000Z",
-      "collectedAt": "2026-12-27T23:07:36.710Z",
+      "collectedAt": "2026-12-28T02:50:30.861Z",
       "translationStatus": "translated"
     },
     {
@@ -793,7 +1783,7 @@
       "titleKo": "우주비행사들, 국제우주정거장(ISS)의 고장 난 펌프 수리를 위해 6시간 동안의 우주 유영 완료",
       "url": "https://www.bbc.co.uk/news/videos/cm700qxlwqylo?at_medium=RSS&at_campaign=rss",
       "publishedAt": "2026-12-27T19:07:14.000Z",
-      "collectedAt": "2026-12-27T23:07:36.274Z",
+      "collectedAt": "2026-12-28T02:50:30.734Z",
       "translationStatus": "translated"
     },
     {
@@ -808,7 +1798,7 @@
       "titleKo": "장관들, 이스라엘 내 폭동 사태 배후에 요르단강 서안의 유대인 '테러범'들 있다고 믿어... 신베트 개입 필요해",
       "url": "https://www.timesofisrael.com/liveblog_entry/ministers-said-to-believe-jewish-terrorists-from-west-bank-are-behind-wave-of-riots-in-israel-requiring-shin-bet-intervention",
       "publishedAt": "2026-12-27T19:06:47.000Z",
-      "collectedAt": "2026-12-27T23:07:36.027Z",
+      "collectedAt": "2026-12-28T02:50:30.449Z",
       "translationStatus": "translated"
     },
     {
@@ -823,7 +1813,7 @@
       "titleKo": "세르비아를 재편하는 학생 운동의 내부",
       "url": "https://www.france24.com/en/video/20261227-inside-the-student-movement-reshaping-serbia",
       "publishedAt": "2026-12-27T19:06:15.000Z",
-      "collectedAt": "2026-12-27T23:07:36.146Z",
+      "collectedAt": "2026-12-28T02:50:30.459Z",
       "translationStatus": "translated"
     },
     {
@@ -838,7 +1828,7 @@
       "titleKo": "팔레스타인인, 정착촌에 화염병 투척 후 총격 받아 부상… 이스라엘군 및 적신월사",
       "url": "https://www.timesofisrael.com/liveblog_entry/palestinian-hurls-firebomb-at-settlement-is-shot-and-wounded-idf-and-red-crescent",
       "publishedAt": "2026-12-27T18:55:55.000Z",
-      "collectedAt": "2026-12-27T23:07:36.027Z",
+      "collectedAt": "2026-12-28T02:50:30.449Z",
       "translationStatus": "translated"
     },
     {
@@ -853,7 +1843,7 @@
       "titleKo": "Will Israel’s killing of Hezbollah military chief Bilal Abu Issa spark another war? - analysis",
       "url": "https://www.jpost.com/israel-news/defense-news/article-919524",
       "publishedAt": "2026-12-27T18:52:04.000Z",
-      "collectedAt": "2026-12-27T23:07:36.242Z",
+      "collectedAt": "2026-12-28T02:50:31.620Z",
       "translationStatus": "pending"
     },
     {
@@ -868,7 +1858,7 @@
       "titleKo": "'아랍인에게 죽음을' 세대가 네타냐후 너머를 바라본다",
       "url": "https://www.haaretz.com/israel-news/haaretz-today/2026-12-27/ty-article/.highlight/the-death-to-arabs-generation-looks-beyond-netanyahu/000001a2-b8bc-dcd0-adbf-bcbdcfbc0000",
       "publishedAt": "2026-12-27T18:49:27.000Z",
-      "collectedAt": "2026-12-27T23:07:36.440Z",
+      "collectedAt": "2026-12-28T02:50:30.856Z",
       "translationStatus": "translated"
     },
     {
@@ -883,7 +1873,7 @@
       "titleKo": "콜로라도 당국, 1970년 십대 소녀 살해 용의자로 75세 남성 체포",
       "url": "https://www.theguardian.com/us-news/2026/dec/27/colorado-arrest-murder-cold-case",
       "publishedAt": "2026-12-27T18:46:12.000Z",
-      "collectedAt": "2026-12-27T23:07:35.853Z",
+      "collectedAt": "2026-12-28T02:50:30.351Z",
       "translationStatus": "translated"
     },
     {
@@ -898,7 +1888,7 @@
       "titleKo": "콩고 내 확진 판정 에볼라 사례 1만 4000건 넘어, 정부 밝혀",
       "url": "https://abcnews.com/International/wireStory/ebola-congo-tops-14000-confirmed-cases-139195713",
       "publishedAt": "2026-12-27T18:42:18.000Z",
-      "collectedAt": "2026-12-27T23:07:36.710Z",
+      "collectedAt": "2026-12-28T02:50:30.861Z",
       "translationStatus": "translated"
     },
     {
@@ -913,7 +1903,7 @@
       "titleKo": "장관들, 범죄 대응 '입법 총공세' 일환으로 생체 인식 ID 시스템 카메라 도입 추진",
       "url": "https://www.timesofisrael.com/liveblog_entry/ministers-seek-to-introduce-cameras-with-biometric-id-systems-as-part-of-legislative-blitz-to-fight-crime",
       "publishedAt": "2026-12-27T18:39:19.000Z",
-      "collectedAt": "2026-12-27T23:07:36.027Z",
+      "collectedAt": "2026-12-28T02:50:30.449Z",
       "translationStatus": "translated"
     },
     {
@@ -928,22 +1918,7 @@
       "titleKo": "Lebanon's Israel boycott law faces growing resistance as citizens openly advocate for peace",
       "url": "https://www.jpost.com/middle-east/article-919522",
       "publishedAt": "2026-12-27T18:33:41.000Z",
-      "collectedAt": "2026-12-27T23:07:36.243Z",
-      "translationStatus": "pending"
-    },
-    {
-      "id": "c482690cc37cf237",
-      "sourceId": "jpost",
-      "source": "The Jerusalem Post",
-      "sourceKo": "예루살렘포스트",
-      "regions": [
-        "middleeast"
-      ],
-      "titleOriginal": "Trump administration seeks direct talks with Iran 'within days' to prevent escalation - report",
-      "titleKo": "Trump administration seeks direct talks with Iran 'within days' to prevent escalation - report",
-      "url": "https://www.jpost.com/middle-east/article-919520",
-      "publishedAt": "2026-12-27T18:27:09.000Z",
-      "collectedAt": "2026-12-27T23:07:36.242Z",
+      "collectedAt": "2026-12-28T02:50:31.620Z",
       "translationStatus": "pending"
     },
     {
@@ -958,7 +1933,7 @@
       "titleKo": "위대한 가디: 이스라엘인들이 자신들만의 '비비' 추종문화를 만들어 조롱하다",
       "url": "https://www.haaretz.com/israel-news/2026-12-27/ty-article/.premium/shabbat-shalom-from-gadi-almighty-israelis-troll-netanyahus-faithful/000001a2-b85e-df37-aff6-bbfe6a480000",
       "publishedAt": "2026-12-27T18:26:46.000Z",
-      "collectedAt": "2026-12-27T23:07:36.440Z",
+      "collectedAt": "2026-12-28T02:50:30.856Z",
       "translationStatus": "translated"
     },
     {
@@ -973,38 +1948,8 @@
       "titleKo": "US sent secret letter to Iran proposing direct talks within days to avert war; Tehran ignored it – reports",
       "url": "https://www.timesofisrael.com/liveblog_entry/us-sent-secret-letter-to-iran-proposing-direct-talks-within-days-to-avert-war-report",
       "publishedAt": "2026-12-27T18:26:36.000Z",
-      "collectedAt": "2026-12-27T23:07:36.027Z",
+      "collectedAt": "2026-12-28T02:50:30.449Z",
       "translationStatus": "pending"
-    },
-    {
-      "id": "2d736b751f1d4c29",
-      "sourceId": "cbsnews",
-      "source": "CBS News",
-      "sourceKo": "CBS뉴스",
-      "regions": [
-        "us"
-      ],
-      "titleOriginal": "CBS News correspondents share the biggest stories of 2026 and what&#039;s ahead for 2027",
-      "titleKo": "CBS 뉴스 특파원들이 꼽은 2026년 최고의 뉴스 및 2027년 전망",
-      "url": "https://www.cbsnews.com/video/cbs-news-correspondents-share-the-biggest-stories-of-2026-and-whats-ahead-for-2027",
-      "publishedAt": "2026-12-27T18:24:01.000Z",
-      "collectedAt": "2026-12-27T23:07:36.467Z",
-      "translationStatus": "translated"
-    },
-    {
-      "id": "7157c9d338fb9d87",
-      "sourceId": "cbsnews",
-      "source": "CBS News",
-      "sourceKo": "CBS뉴스",
-      "regions": [
-        "us"
-      ],
-      "titleOriginal": "CBS News national security experts on the current state of the AI threat",
-      "titleKo": "CBS 뉴스 국가안보 전문가들이 진단한 AI 위협의 현주소",
-      "url": "https://www.cbsnews.com/video/cbs-news-national-security-experts-on-the-current-state-of-the-ai-threat",
-      "publishedAt": "2026-12-27T18:23:11.000Z",
-      "collectedAt": "2026-12-27T23:07:36.467Z",
-      "translationStatus": "translated"
     },
     {
       "id": "cc450ef72f40a42a",
@@ -1018,7 +1963,7 @@
       "titleKo": "이스라엘 내 격렬한 시위서 시위대와 경찰 충돌 - 영상",
       "url": "https://www.theguardian.com/world/video/2026/dec/27/demonstrators-clash-with-police-in-violent-israel-protests-video",
       "publishedAt": "2026-12-27T18:22:59.000Z",
-      "collectedAt": "2026-12-27T23:07:35.942Z",
+      "collectedAt": "2026-12-28T02:50:30.332Z",
       "translationStatus": "translated"
     },
     {
@@ -1033,22 +1978,7 @@
       "titleKo": "이스라엘, 헤즈볼라 겨냥 공습으로 레바논 군사 행동 격화",
       "url": "https://www.theguardian.com/world/2026/dec/27/israel-escalates-military-action-in-lebanon-with-airstrikes-aimed-at-hezbollah",
       "publishedAt": "2026-12-27T18:18:58.000Z",
-      "collectedAt": "2026-12-27T23:07:35.942Z",
-      "translationStatus": "translated"
-    },
-    {
-      "id": "9e66b381f3e634cf",
-      "sourceId": "timesofisrael",
-      "source": "The Times of Israel",
-      "sourceKo": "타임스오브이스라엘",
-      "regions": [
-        "middleeast"
-      ],
-      "titleOriginal": "Coalition whip urges Netanyahu to join government if he’s ‘sincere’ about unity",
-      "titleKo": "연합 원내대표, 네타냐후에게 단합에 '진심'이라면 정부에 합류할 것 촉구",
-      "url": "https://www.timesofisrael.com/coalition-whip-urges-netanyahu-to-join-government-if-hes-sincere-about-unity",
-      "publishedAt": "2026-12-27T18:18:26.000Z",
-      "collectedAt": "2026-12-27T23:07:36.027Z",
+      "collectedAt": "2026-12-28T02:50:30.332Z",
       "translationStatus": "translated"
     },
     {
@@ -1063,7 +1993,7 @@
       "titleKo": "이스라엘 최대 노동조합, 아랍계 버스 기사 피습 이후 전국적인 대중교통 운행 중단 경고",
       "url": "https://www.haaretz.com/israel-news/2026-12-27/ty-article/.premium/israels-largest-union-warns-of-transit-shutdown-after-attacks-on-arab-drivers/000001a2-b7d6-db40-a3fe-bfde53620000",
       "publishedAt": "2026-12-27T18:11:22.000Z",
-      "collectedAt": "2026-12-27T23:07:36.440Z",
+      "collectedAt": "2026-12-28T02:50:30.856Z",
       "translationStatus": "translated"
     },
     {
@@ -1078,7 +2008,7 @@
       "titleKo": "나이지리아서 2일간 세 번째 압사 사고 발생… 12명 사망",
       "url": "https://abcnews.com/International/wireStory/stampede-nigeria-2-days-kills-12-people-139197059",
       "publishedAt": "2026-12-27T18:09:21.000Z",
-      "collectedAt": "2026-12-27T23:07:36.710Z",
+      "collectedAt": "2026-12-28T02:50:30.861Z",
       "translationStatus": "translated"
     },
     {
@@ -1093,7 +2023,7 @@
       "titleKo": "카메룬서 프랑스 래퍼 티아콜라의 콘서트 앞두고 압사 사고 발생해 다수 사망",
       "url": "https://abcnews.com/International/wireStory/killed-stampede-ahead-french-rapper-tiakolas-concert-cameroon-139193605",
       "publishedAt": "2026-12-27T18:02:30.000Z",
-      "collectedAt": "2026-12-27T23:07:36.710Z",
+      "collectedAt": "2026-12-28T02:50:30.861Z",
       "translationStatus": "translated"
     },
     {
@@ -1108,7 +2038,7 @@
       "titleKo": "영국이 보안 침해 사상 최다 기록을 마주한 가운데 보다폰 쓰리 사이버 공격 받아",
       "url": "https://www.euronews.com/2026/12/27/vodafonethree-hit-by-cyberattack-as-uk-faces-record-year-for-security-breaches",
       "publishedAt": "2026-12-27T18:01:49.000Z",
-      "collectedAt": "2026-12-27T23:07:33.393Z",
+      "collectedAt": "2026-12-28T02:50:30.367Z",
       "translationStatus": "translated"
     },
     {
@@ -1123,7 +2053,7 @@
       "titleKo": "아지아 은행스, 두두 파루크와 교제 중… \"동전 뭉치 냄새만 안 나길 바란다\"",
       "url": "https://www.haaretz.com/israel-news/culture/2026-12-27/ty-article-magazine/.premium/azealia-banks-enters-her-dudu-faruk-era/000001a2-b7f6-da91-afeb-ffff74050000",
       "publishedAt": "2026-12-27T18:00:56.000Z",
-      "collectedAt": "2026-12-27T23:07:36.440Z",
+      "collectedAt": "2026-12-28T02:50:30.856Z",
       "translationStatus": "translated"
     },
     {
@@ -1138,52 +2068,7 @@
       "titleKo": "시리아, 헤즈볼라와 싸우기 위해 레바논에 병력 파견 제안 재개했다고 소식통 전해",
       "url": "https://www.jpost.com/middle-east/article-919519",
       "publishedAt": "2026-12-27T17:57:52.000Z",
-      "collectedAt": "2026-12-27T23:07:36.242Z",
-      "translationStatus": "translated"
-    },
-    {
-      "id": "1faffe99aabc6aaa",
-      "sourceId": "jpost",
-      "source": "The Jerusalem Post",
-      "sourceKo": "예루살렘포스트",
-      "regions": [
-        "middleeast"
-      ],
-      "titleOriginal": "Senior Shin Bet officials monitored right wing protest amid Jewish terror, Iran influence concerns",
-      "titleKo": "신베트 고위 관계자들, 유대인 테러 및 이란 개입 우려 속 극우 시위 감시",
-      "url": "https://www.jpost.com/israel-news/defense-news/article-919517",
-      "publishedAt": "2026-12-27T17:56:35.000Z",
-      "collectedAt": "2026-12-27T23:07:36.242Z",
-      "translationStatus": "translated"
-    },
-    {
-      "id": "9e6426449231fb71",
-      "sourceId": "timesofisrael",
-      "source": "The Times of Israel",
-      "sourceKo": "타임스오브이스라엘",
-      "regions": [
-        "middleeast"
-      ],
-      "titleOriginal": "Police arrest 2 suspects in Modiin Illit assault of Arab bus driver, who fled to south",
-      "titleKo": "경찰, 아랍인 버스 기사를 폭행하고 남부로 도주한 모디인 일릿의 용의자 2명 체포",
-      "url": "https://www.timesofisrael.com/liveblog_entry/police-arrest-2-suspects-in-modiin-illit-assault-of-arab-bus-driver-who-fled-to-south",
-      "publishedAt": "2026-12-27T17:54:20.000Z",
-      "collectedAt": "2026-12-27T23:07:36.027Z",
-      "translationStatus": "translated"
-    },
-    {
-      "id": "9c5cfb51bf45bd37",
-      "sourceId": "cbsnews",
-      "source": "CBS News",
-      "sourceKo": "CBS뉴스",
-      "regions": [
-        "us"
-      ],
-      "titleOriginal": "U.S. lawmakers warn Trump against military action in Cuba",
-      "titleKo": "미국 의원들, 트럼프에게 쿠바 군사 개입 경고",
-      "url": "https://www.cbsnews.com/news/lawmakers-warn-trump-cuba-military-operation",
-      "publishedAt": "2026-12-27T17:52:46.000Z",
-      "collectedAt": "2026-12-27T23:07:36.467Z",
+      "collectedAt": "2026-12-28T02:50:31.620Z",
       "translationStatus": "translated"
     },
     {
@@ -1198,7 +2083,7 @@
       "titleKo": "이스라엘 공습으로 사망한 헤즈볼라 지휘관의 장례식 엄수",
       "url": "https://www.bbc.co.uk/news/articles/cw5yy4l24873o?at_medium=RSS&at_campaign=rss",
       "publishedAt": "2026-12-27T17:51:10.000Z",
-      "collectedAt": "2026-12-27T23:07:36.273Z",
+      "collectedAt": "2026-12-28T02:50:30.734Z",
       "translationStatus": "translated"
     },
     {
@@ -1213,22 +2098,7 @@
       "titleKo": "아이젠코트, 다니엘 하가리를 이스라엘 국가 대변인으로 임명",
       "url": "https://www.haaretz.com/israel-news/israel-politics/2026-12-27/ty-article/.premium/eisenkot-names-daniel-hagari-as-israels-national-spokesman/000001a2-b88e-da8c-a9e3-fafe530a0000",
       "publishedAt": "2026-12-27T17:38:49.000Z",
-      "collectedAt": "2026-12-27T23:07:36.440Z",
-      "translationStatus": "translated"
-    },
-    {
-      "id": "bd992cfe47c3d6a7",
-      "sourceId": "timesofisrael",
-      "source": "The Times of Israel",
-      "sourceKo": "타임스오브이스라엘",
-      "regions": [
-        "middleeast"
-      ],
-      "titleOriginal": "Columbia University opens new center in Tel Aviv, drawing anti-Zionist backlash",
-      "titleKo": "컬럼비아대학교, 텔아비브에 새 센터 개소… 반시온주의 반발 불러일으켜",
-      "url": "https://www.timesofisrael.com/columbia-university-opens-new-center-in-tel-aviv-drawing-backlash",
-      "publishedAt": "2026-12-27T17:30:20.000Z",
-      "collectedAt": "2026-12-27T23:07:36.027Z",
+      "collectedAt": "2026-12-28T02:50:30.856Z",
       "translationStatus": "translated"
     },
     {
@@ -1243,22 +2113,7 @@
       "titleKo": "이스라엘이 레바논 공습으로 군사 사령관을 살해하자 헤즈볼라 보복 다짐",
       "url": "https://www.haaretz.com/israel-news/israel-security/2026-12-27/ty-article/.premium/hezbollah-vows-retaliation-after-idf-kills-its-military-chief-in-lebanon-strike/000001a2-b885-dcd0-adbf-bc95b9aa0000",
       "publishedAt": "2026-12-27T17:25:21.000Z",
-      "collectedAt": "2026-12-27T23:07:36.440Z",
-      "translationStatus": "translated"
-    },
-    {
-      "id": "e10e4fbc77905931",
-      "sourceId": "timesofisrael",
-      "source": "The Times of Israel",
-      "sourceKo": "타임스오브이스라엘",
-      "regions": [
-        "middleeast"
-      ],
-      "titleOriginal": "Eisenkot taps former IDF spokesman Daniel Hagari as national spokesperson for local and world media, public diplomacy chief",
-      "titleKo": "아이젠코트, 다니엘 하가리 전 IDF 대변인을 국내외 언론 대상 국가 대변인 겸 공공외교 책임자로 발탁",
-      "url": "https://www.timesofisrael.com/liveblog_entry/eisenkot-taps-former-idf-spokesman-daniel-hagari-as-israels-national-spokesperson-public-diplomacy-chief",
-      "publishedAt": "2026-12-27T17:24:15.000Z",
-      "collectedAt": "2026-12-27T23:07:36.027Z",
+      "collectedAt": "2026-12-28T02:50:30.856Z",
       "translationStatus": "translated"
     },
     {
@@ -1273,7 +2128,7 @@
       "titleKo": "콩고민주공화국, 에볼라 유행으로 약 1만 4,000건의 감염 중 7,000명 이상 사망",
       "url": "https://www.euronews.com/2026/12/27/ebola-epidemic-claims-over-7000-lives-from-nearly-14000-cases-in-dr-congo",
       "publishedAt": "2026-12-27T17:22:03.000Z",
-      "collectedAt": "2026-12-27T23:07:33.259Z",
+      "collectedAt": "2026-12-28T02:50:30.180Z",
       "translationStatus": "translated"
     },
     {
@@ -1288,7 +2143,7 @@
       "titleKo": "배경은 스위스처럼 보일지 몰라도, 정착민 폭도들은 순수한 이스라엘인이다",
       "url": "https://www.haaretz.com/opinion/2026-12-27/ty-article-opinion/.premium/the-setting-might-look-swiss-but-the-settler-rioters-are-pure-israeli/000001a2-b806-da91-afeb-f89fbaa80000",
       "publishedAt": "2026-12-27T17:18:13.000Z",
-      "collectedAt": "2026-12-27T23:07:36.440Z",
+      "collectedAt": "2026-12-28T02:50:30.856Z",
       "translationStatus": "translated"
     },
     {
@@ -1303,7 +2158,7 @@
       "titleKo": "Gunshots at one of the biggest US malls prompts large police response",
       "url": "https://www.theguardian.com/us-news/2026/dec/27/gunshots-american-dream-mall-police",
       "publishedAt": "2026-12-27T17:14:56.000Z",
-      "collectedAt": "2026-12-27T23:07:35.853Z",
+      "collectedAt": "2026-12-28T02:50:30.351Z",
       "translationStatus": "pending"
     },
     {
@@ -1318,7 +2173,7 @@
       "titleKo": "Eisenkot promises ‘firm action’ after more violent protests by Netanyahu supporters",
       "url": "https://www.theguardian.com/world/2026/dec/27/protest-eisenkot-government-israel-violent",
       "publishedAt": "2026-12-27T17:13:32.000Z",
-      "collectedAt": "2026-12-27T23:07:35.942Z",
+      "collectedAt": "2026-12-28T02:50:30.332Z",
       "translationStatus": "pending"
     },
     {
@@ -1333,7 +2188,7 @@
       "titleKo": "フィンランド上空飛行後に撃墜のミサイル ロシアのものと断定",
       "url": "https://news.web.nhk/newsweb/na/nd-20261227de98695",
       "publishedAt": "2026-12-27T17:11:09.000Z",
-      "collectedAt": "2026-12-27T23:07:36.821Z",
+      "collectedAt": "2026-12-28T02:50:31.429Z",
       "translationStatus": "pending"
     },
     {
@@ -1348,7 +2203,7 @@
       "titleKo": "Eisenkot taps former IDF spokesperson Daniel Hagari to head National Public Diplomacy Directorate",
       "url": "https://www.jpost.com/israel-news/politics-and-diplomacy/article-919515",
       "publishedAt": "2026-12-27T17:10:29.000Z",
-      "collectedAt": "2026-12-27T23:07:36.243Z",
+      "collectedAt": "2026-12-28T02:50:31.620Z",
       "translationStatus": "pending"
     },
     {
@@ -1363,7 +2218,7 @@
       "titleKo": "Latest news bulletin | December 27th, 2026 – Evening",
       "url": "https://www.euronews.com/video/2026/12/27/latest-news-bulletin-december-27th-2026-evening",
       "publishedAt": "2026-12-27T17:00:26.000Z",
-      "collectedAt": "2026-12-27T23:07:33.260Z",
+      "collectedAt": "2026-12-28T02:50:30.180Z",
       "translationStatus": "pending"
     },
     {
@@ -1378,7 +2233,7 @@
       "titleKo": "It's more than a café: Israelis deserve to know the truth about Jews for Jesus - opinion",
       "url": "https://www.jpost.com/opinion/article-919447",
       "publishedAt": "2026-12-27T17:00:00.000Z",
-      "collectedAt": "2026-12-27T23:07:36.243Z",
+      "collectedAt": "2026-12-28T02:50:31.620Z",
       "translationStatus": "pending"
     },
     {
@@ -1393,7 +2248,7 @@
       "titleKo": "Michigan governor says she would like meet the men who plotted to kidnap her",
       "url": "https://www.theguardian.com/us-news/2026/dec/27/gretchen-whitmer-michigan-governor-kidnap-plot",
       "publishedAt": "2026-12-27T16:55:38.000Z",
-      "collectedAt": "2026-12-27T23:07:35.853Z",
+      "collectedAt": "2026-12-28T02:50:30.351Z",
       "translationStatus": "pending"
     },
     {
@@ -1408,7 +2263,7 @@
       "titleKo": "Israeli Air Force major charged with using classified intel to cash in on Iran strikes in Polymarket bets",
       "url": "https://www.haaretz.com/israel-news/israel-security/2026-12-27/ty-article/.premium/israeli-air-force-officer-acused-of-using-classified-intel-to-bet-on-polymarket/000001a2-b801-de81-a5e2-b90940c70000",
       "publishedAt": "2026-12-27T16:52:50.000Z",
-      "collectedAt": "2026-12-27T23:07:36.440Z",
+      "collectedAt": "2026-12-28T02:50:30.856Z",
       "translationStatus": "pending"
     },
     {
@@ -1423,7 +2278,7 @@
       "titleKo": "At least 21 die in Cameroon stadium crush before show by French rapper Tiakola",
       "url": "https://www.theguardian.com/world/2026/dec/27/stadium-crush-tiakola-french-rapper-cameroon",
       "publishedAt": "2026-12-27T16:48:23.000Z",
-      "collectedAt": "2026-12-27T23:07:35.830Z",
+      "collectedAt": "2026-12-28T02:50:30.311Z",
       "translationStatus": "pending"
     },
     {
@@ -1438,22 +2293,7 @@
       "titleKo": "Bad romance: Mark Levin mistakes Lady Gaga concert for pro-Netanyahu rally",
       "url": "https://www.haaretz.com/israel-news/2026-12-27/ty-article/.premium/bad-romance-mark-levin-mistakes-lady-gaga-concert-for-pro-netanyahu-rally/000001a2-b823-da8c-a9e3-faff7d130000",
       "publishedAt": "2026-12-27T16:43:38.000Z",
-      "collectedAt": "2026-12-27T23:07:36.440Z",
-      "translationStatus": "pending"
-    },
-    {
-      "id": "9d4c710aecc6aea3",
-      "sourceId": "cbsnews",
-      "source": "CBS News",
-      "sourceKo": "CBS뉴스",
-      "regions": [
-        "us"
-      ],
-      "titleOriginal": "Spacewalkers free jammed coolant line, proceed with pump swap out",
-      "titleKo": "Spacewalkers free jammed coolant line, proceed with pump swap out",
-      "url": "https://www.cbsnews.com/news/spacewalk-begins-remove-stuck-coolant-line-critical-pump-bid-to-install-replacement",
-      "publishedAt": "2026-12-27T16:41:50.000Z",
-      "collectedAt": "2026-12-27T23:07:36.467Z",
+      "collectedAt": "2026-12-28T02:50:30.856Z",
       "translationStatus": "pending"
     },
     {
@@ -1468,37 +2308,7 @@
       "titleKo": "'This is a show of defiance': Crowds gather for Hezbollah commander's funeral procession",
       "url": "https://www.bbc.co.uk/news/videos/cmjrr8nyyrjyo?at_medium=RSS&at_campaign=rss",
       "publishedAt": "2026-12-27T16:40:24.000Z",
-      "collectedAt": "2026-12-27T23:07:36.274Z",
-      "translationStatus": "pending"
-    },
-    {
-      "id": "881748bb059d14bc",
-      "sourceId": "timesofisrael",
-      "source": "The Times of Israel",
-      "sourceKo": "타임스오브이스라엘",
-      "regions": [
-        "middleeast"
-      ],
-      "titleOriginal": "Lebanese army claims alleged Hezbollah sites targeted by IDF ‘have no military use’",
-      "titleKo": "Lebanese army claims alleged Hezbollah sites targeted by IDF ‘have no military use’",
-      "url": "https://www.timesofisrael.com/liveblog_entry/lebanese-army-claims-alleged-hezbollah-sites-targeted-by-idf-have-no-military-use",
-      "publishedAt": "2026-12-27T16:37:33.000Z",
-      "collectedAt": "2026-12-27T23:07:36.027Z",
-      "translationStatus": "pending"
-    },
-    {
-      "id": "baa62210033b867c",
-      "sourceId": "timesofisrael",
-      "source": "The Times of Israel",
-      "sourceKo": "타임스오브이스라엘",
-      "regions": [
-        "middleeast"
-      ],
-      "titleOriginal": "‘Culture of lies and slander’: Ex-Shin Bet chief urges court to reject Netanyahu’s defense in defamation suit",
-      "titleKo": "‘Culture of lies and slander’: Ex-Shin Bet chief urges court to reject Netanyahu’s defense in defamation suit",
-      "url": "https://www.timesofisrael.com/liveblog_entry/culture-of-lies-and-slander-ex-shin-bet-chief-urges-court-to-dismiss-netanyahus-defense-in-defamation-suit",
-      "publishedAt": "2026-12-27T16:37:02.000Z",
-      "collectedAt": "2026-12-27T23:07:36.027Z",
+      "collectedAt": "2026-12-28T02:50:30.734Z",
       "translationStatus": "pending"
     },
     {
@@ -1513,38 +2323,8 @@
       "titleKo": "スキーキャンプで3歳児死亡 横浜の幼児教育施設が保護者説明会",
       "url": "https://news.web.nhk/newsweb/na/nd-20261228de98715",
       "publishedAt": "2026-12-27T16:35:56.000Z",
-      "collectedAt": "2026-12-27T23:07:36.775Z",
+      "collectedAt": "2026-12-28T02:50:31.442Z",
       "translationStatus": "pending"
-    },
-    {
-      "id": "1f884f5a8358a23f",
-      "sourceId": "timesofisrael",
-      "source": "The Times of Israel",
-      "sourceKo": "타임스오브이스라엘",
-      "regions": [
-        "middleeast"
-      ],
-      "titleOriginal": "Police said to probe rabbi who permitted killing politicians who rely on Arab parties",
-      "titleKo": "Police said to probe rabbi who permitted killing politicians who rely on Arab parties",
-      "url": "https://www.timesofisrael.com/police-said-to-probe-rabbi-who-permitted-killing-politicians-who-rely-on-arab-parties",
-      "publishedAt": "2026-12-27T16:35:28.000Z",
-      "collectedAt": "2026-12-27T23:07:36.027Z",
-      "translationStatus": "pending"
-    },
-    {
-      "id": "a4fcbded34a9e1f5",
-      "sourceId": "cbsnews",
-      "source": "CBS News",
-      "sourceKo": "CBS뉴스",
-      "regions": [
-        "us"
-      ],
-      "titleOriginal": "This week on \"Sunday Morning\" (Dec. 27)",
-      "titleKo": "이번 주 '선데이 모닝' (12월 27일)",
-      "url": "https://www.cbsnews.com/news/this-week-on-sunday-morning-dec-27-2026",
-      "publishedAt": "2026-12-27T16:31:22.000Z",
-      "collectedAt": "2026-12-27T23:07:36.467Z",
-      "translationStatus": "translated"
     },
     {
       "id": "96d8a3cd53107b04",
@@ -1558,7 +2338,7 @@
       "titleKo": "New arrivals, old reliables: Which baby names topped Israel&#x27;s charts in 2026?",
       "url": "https://www.haaretz.com/israel-news/2026-12-27/ty-article/.premium/new-arrivals-old-reliables-which-baby-names-topped-israels-charts-in-2026/000001a2-b7f2-dba8-a5f6-bffa70b50000",
       "publishedAt": "2026-12-27T16:28:32.000Z",
-      "collectedAt": "2026-12-27T23:07:36.440Z",
+      "collectedAt": "2026-12-28T02:50:30.856Z",
       "translationStatus": "pending"
     },
     {
@@ -1573,7 +2353,7 @@
       "titleKo": "단백질 첨가로 건강한 변신 시도하는 스낵들",
       "url": "https://www.theguardian.com/food/2026/dec/27/how-snacks-are-attempting-a-healthy-makeover-with-a-protein-injection",
       "publishedAt": "2026-12-27T16:20:42.000Z",
-      "collectedAt": "2026-12-27T23:07:35.878Z",
+      "collectedAt": "2026-12-28T02:50:30.362Z",
       "translationStatus": "translated"
     },
     {
@@ -1588,7 +2368,7 @@
       "titleKo": "Trump, Netanyahu’s accelerated Iran war timeline left US military scrambling - report",
       "url": "https://www.jpost.com/middle-east/iran-news/article-919510",
       "publishedAt": "2026-12-27T16:17:26.000Z",
-      "collectedAt": "2026-12-27T23:07:36.242Z",
+      "collectedAt": "2026-12-28T02:50:31.620Z",
       "translationStatus": "pending"
     },
     {
@@ -1603,26 +2383,11 @@
       "titleKo": "タチアナ・タラソワさん死去 フィギュアで浅田真央さんら指導",
       "url": "https://news.web.nhk/newsweb/na/nd-20261227de98696",
       "publishedAt": "2026-12-27T16:15:23.000Z",
-      "collectedAt": "2026-12-27T23:07:36.821Z",
+      "collectedAt": "2026-12-28T02:50:31.429Z",
       "translationStatus": "pending"
     },
     {
-      "id": "2b43c67a003aa8b4",
-      "sourceId": "cbsnews",
-      "source": "CBS News",
-      "sourceKo": "CBS뉴스",
-      "regions": [
-        "us"
-      ],
-      "titleOriginal": "Open: This is \"Face the Nation with Margaret Brennan,\" Dec. 27, 2026",
-      "titleKo": "Open: This is \"Face the Nation with Margaret Brennan,\" Dec. 27, 2026",
-      "url": "https://www.cbsnews.com/video/open-this-is-face-the-nation-with-margaret-brennan-dec-27-2026",
-      "publishedAt": "2026-12-27T16:13:00.000Z",
-      "collectedAt": "2026-12-27T23:07:36.467Z",
-      "translationStatus": "pending"
-    },
-    {
-      "id": "f1325111089a2275",
+      "id": "a0210e22e6345193",
       "sourceId": "bbc",
       "source": "BBC News",
       "sourceKo": "BBC",
@@ -1633,7 +2398,7 @@
       "titleKo": "Historic Paris BHV department store closes after 170 years",
       "url": "https://www.bbc.co.uk/news/articles/c60rrq5gnxpro?at_medium=RSS&at_campaign=rss",
       "publishedAt": "2026-12-27T16:09:39.000Z",
-      "collectedAt": "2026-12-27T23:07:36.274Z",
+      "collectedAt": "2026-12-28T02:50:30.734Z",
       "translationStatus": "pending"
     },
     {
@@ -1648,7 +2413,7 @@
       "titleKo": "Shin Bet joins police in monitoring far-right activists at pro-Netanyahu rallies",
       "url": "https://www.haaretz.com/israel-news/israel-security/2026-12-27/ty-article/.premium/shin-bet-joins-police-in-monitoring-far-right-activists-at-pro-netanyahu-rallies/000001a2-b7a6-da73-abe6-f7ae6cec0000",
       "publishedAt": "2026-12-27T16:08:52.000Z",
-      "collectedAt": "2026-12-27T23:07:36.440Z",
+      "collectedAt": "2026-12-28T02:50:30.856Z",
       "translationStatus": "pending"
     },
     {
@@ -1663,22 +2428,7 @@
       "titleKo": "Britain’s safeguards against AI attacks are too weak | Letters",
       "url": "https://www.theguardian.com/technology/2026/dec/27/britains-safeguards-against-ai-attacks-are-too-weak",
       "publishedAt": "2026-12-27T16:03:10.000Z",
-      "collectedAt": "2026-12-27T23:07:35.878Z",
-      "translationStatus": "pending"
-    },
-    {
-      "id": "a6d8ae9d7845cbee",
-      "sourceId": "haaretz",
-      "source": "Haaretz",
-      "sourceKo": "하아레츠",
-      "regions": [
-        "middleeast"
-      ],
-      "titleOriginal": "The essential Haaretz interviews of 2026",
-      "titleKo": "The essential Haaretz interviews of 2026",
-      "url": "https://www.haaretz.com/israel-news/israel-politics/2026-12-27/ty-article-magazine/.premium/the-essential-haaretz-interviews-of-2026/000001a2-b696-df37-aff6-bfb69bbc0000",
-      "publishedAt": "2026-12-27T16:01:12.000Z",
-      "collectedAt": "2026-12-27T23:07:36.440Z",
+      "collectedAt": "2026-12-28T02:50:30.362Z",
       "translationStatus": "pending"
     },
     {
@@ -1693,22 +2443,7 @@
       "titleKo": "宮崎県知事選 東国原英夫氏が当選 16年ぶり復帰へ",
       "url": "https://news.web.nhk/newsweb/na/nd-20261227de98479",
       "publishedAt": "2026-12-27T16:01:00.000Z",
-      "collectedAt": "2026-12-27T23:07:36.817Z",
-      "translationStatus": "pending"
-    },
-    {
-      "id": "e072dc4db4666248",
-      "sourceId": "guardian",
-      "source": "The Guardian",
-      "sourceKo": "가디언",
-      "regions": [
-        "us"
-      ],
-      "titleOriginal": "Crumbling mansions, piers destroyed: how super El Niño changed the US west",
-      "titleKo": "Crumbling mansions, piers destroyed: how super El Niño changed the US west",
-      "url": "https://www.theguardian.com/us-news/2026/dec/28/super-el-nino-california-climate",
-      "publishedAt": "2026-12-27T16:00:55.000Z",
-      "collectedAt": "2026-12-27T23:07:35.853Z",
+      "collectedAt": "2026-12-28T02:50:31.435Z",
       "translationStatus": "pending"
     },
     {
@@ -1723,37 +2458,7 @@
       "titleKo": "Hasina faces arrest threat from Bangladeshi government",
       "url": "https://www.france24.com/en/hasina-faces-arrest-threat-from-bangladeshi-government",
       "publishedAt": "2026-12-27T15:59:07.000Z",
-      "collectedAt": "2026-12-27T23:07:36.146Z",
-      "translationStatus": "pending"
-    },
-    {
-      "id": "57395380b0d9bf1c",
-      "sourceId": "jpost",
-      "source": "The Jerusalem Post",
-      "sourceKo": "예루살렘포스트",
-      "regions": [
-        "middleeast"
-      ],
-      "titleOriginal": "Government approves extension of IDF reserve mobilization amid push for haredi draft exemption",
-      "titleKo": "Government approves extension of IDF reserve mobilization amid push for haredi draft exemption",
-      "url": "https://www.jpost.com/israel-news/defense-news/article-919505",
-      "publishedAt": "2026-12-27T15:47:35.000Z",
-      "collectedAt": "2026-12-27T23:07:36.243Z",
-      "translationStatus": "pending"
-    },
-    {
-      "id": "1352e7eaf39ff8e1",
-      "sourceId": "cbsnews",
-      "source": "CBS News",
-      "sourceKo": "CBS뉴스",
-      "regions": [
-        "us"
-      ],
-      "titleOriginal": "\"Hail and Farewell\": A tribute to those we lost in 2026",
-      "titleKo": "\"Hail and Farewell\": A tribute to those we lost in 2026",
-      "url": "https://www.cbsnews.com/news/hail-and-farewell-a-tribute-to-those-we-lost-in-2026",
-      "publishedAt": "2026-12-27T15:46:15.000Z",
-      "collectedAt": "2026-12-27T23:07:36.467Z",
+      "collectedAt": "2026-12-28T02:50:30.459Z",
       "translationStatus": "pending"
     },
     {
@@ -1768,7 +2473,7 @@
       "titleKo": "Russian attacks kill 10 in Ukraine",
       "url": "https://www.cbsnews.com/news/ukraine-russia-attacks-donetsk-kharkiv-christmas-ceasefire-over",
       "publishedAt": "2026-12-27T15:43:21.000Z",
-      "collectedAt": "2026-12-27T23:07:36.451Z",
+      "collectedAt": "2026-12-28T02:50:30.898Z",
       "translationStatus": "pending"
     },
     {
@@ -1783,7 +2488,7 @@
       "titleKo": "🔴 Cameroon: At least 21 killed in stadium crush before French rapper's concert",
       "url": "https://www.france24.com/en/africa/20261227-at-least-nine-people-killed-in-stadium-crush-before-french-rapper-s-cameroon-concert",
       "publishedAt": "2026-12-27T15:41:04.000Z",
-      "collectedAt": "2026-12-27T23:07:36.146Z",
+      "collectedAt": "2026-12-28T02:50:30.459Z",
       "translationStatus": "pending"
     },
     {
@@ -1798,7 +2503,7 @@
       "titleKo": "Drone that crashed in southeastern Poland was likely Russian, Polish minister says",
       "url": "https://abcnews.com/International/wireStory/drone-crashed-southeastern-poland-russian-polish-minister-139193389",
       "publishedAt": "2026-12-27T15:38:25.000Z",
-      "collectedAt": "2026-12-27T23:07:36.710Z",
+      "collectedAt": "2026-12-28T02:50:30.861Z",
       "translationStatus": "pending"
     },
     {
@@ -1813,7 +2518,7 @@
       "titleKo": "Helicopter crash on a Nepal mountain kills all 4 aboard",
       "url": "https://abcnews.com/International/wireStory/helicopter-crash-nepal-mountain-kills-4-aboard-139193193",
       "publishedAt": "2026-12-27T15:38:19.000Z",
-      "collectedAt": "2026-12-27T23:07:36.710Z",
+      "collectedAt": "2026-12-28T02:50:30.861Z",
       "translationStatus": "pending"
     },
     {
@@ -1828,52 +2533,7 @@
       "titleKo": "Snowfall brings life to a halt in Indian-controlled Kashmir",
       "url": "https://abcnews.com/International/wireStory/snowfall-brings-life-halt-indian-controlled-kashmir-139193720",
       "publishedAt": "2026-12-27T15:30:30.000Z",
-      "collectedAt": "2026-12-27T23:07:36.710Z",
-      "translationStatus": "pending"
-    },
-    {
-      "id": "5c352f0ac88ccfa3",
-      "sourceId": "cbsnews",
-      "source": "CBS News",
-      "sourceKo": "CBS뉴스",
-      "regions": [
-        "us"
-      ],
-      "titleOriginal": "Nature: Sunrise on the Texas Gulf Coast",
-      "titleKo": "Nature: Sunrise on the Texas Gulf Coast",
-      "url": "https://www.cbsnews.com/video/nature-sunrise-on-the-texas-gulf-coast",
-      "publishedAt": "2026-12-27T15:30:28.000Z",
-      "collectedAt": "2026-12-27T23:07:36.467Z",
-      "translationStatus": "pending"
-    },
-    {
-      "id": "75b43ae40bb6a25b",
-      "sourceId": "cbsnews",
-      "source": "CBS News",
-      "sourceKo": "CBS뉴스",
-      "regions": [
-        "us"
-      ],
-      "titleOriginal": "CBS News annual correspondents panel",
-      "titleKo": "CBS News annual correspondents panel",
-      "url": "https://www.cbsnews.com/video/cbs-news-annual-correspondents-panel-122126",
-      "publishedAt": "2026-12-27T15:30:24.000Z",
-      "collectedAt": "2026-12-27T23:07:36.467Z",
-      "translationStatus": "pending"
-    },
-    {
-      "id": "1e9da684b8d405a3",
-      "sourceId": "cbsnews",
-      "source": "CBS News",
-      "sourceKo": "CBS뉴스",
-      "regions": [
-        "us"
-      ],
-      "titleOriginal": "National security experts look ahead to 2027",
-      "titleKo": "National security experts look ahead to 2027",
-      "url": "https://www.cbsnews.com/video/national-security-experts-look-ahead-to-2027",
-      "publishedAt": "2026-12-27T15:30:18.000Z",
-      "collectedAt": "2026-12-27T23:07:36.467Z",
+      "collectedAt": "2026-12-28T02:50:30.861Z",
       "translationStatus": "pending"
     },
     {
@@ -1888,7 +2548,7 @@
       "titleKo": "12/27: Face The Nation",
       "url": "https://www.cbsnews.com/video/122726-face-the-nation",
       "publishedAt": "2026-12-27T15:30:00.000Z",
-      "collectedAt": "2026-12-27T23:07:36.451Z",
+      "collectedAt": "2026-12-28T02:50:30.898Z",
       "translationStatus": "pending"
     },
     {
@@ -1903,7 +2563,7 @@
       "titleKo": "Rail passengers urged to avoid Sunday travel across northern England and to Scotland",
       "url": "https://www.theguardian.com/uk-news/2026/dec/27/rail-passengers-avoid-travel-northern-england-scotland",
       "publishedAt": "2026-12-27T15:28:41.000Z",
-      "collectedAt": "2026-12-27T23:07:35.878Z",
+      "collectedAt": "2026-12-28T02:50:30.362Z",
       "translationStatus": "pending"
     },
     {
@@ -1918,7 +2578,7 @@
       "titleKo": "El Niño-linked heat leaves 13 dead in Bolivia as Paraguay town evacuates amid floods",
       "url": "https://www.euronews.com/2026/12/27/el-nino-linked-heat-leaves-13-dead-in-bolivia-as-paraguay-town-evacuates-amid-floods",
       "publishedAt": "2026-12-27T15:26:28.000Z",
-      "collectedAt": "2026-12-27T23:07:33.260Z",
+      "collectedAt": "2026-12-28T02:50:30.180Z",
       "translationStatus": "pending"
     },
     {
@@ -1933,7 +2593,7 @@
       "titleKo": "Look Back at 2026: Photos of the year",
       "url": "https://www.cbsnews.com/video/look-back-at-2026-photos-of-the-year",
       "publishedAt": "2026-12-27T15:26:00.000Z",
-      "collectedAt": "2026-12-27T23:07:36.451Z",
+      "collectedAt": "2026-12-28T02:50:30.898Z",
       "translationStatus": "pending"
     },
     {
@@ -1948,52 +2608,7 @@
       "titleKo": "‘No basis’ to suggest majority in Northern Ireland wish to leave union, says UK government",
       "url": "https://www.theguardian.com/uk-news/2026/dec/27/northern-ireland-leave-uk-nio-simon-harris-reunification",
       "publishedAt": "2026-12-27T15:25:24.000Z",
-      "collectedAt": "2026-12-27T23:07:35.830Z",
-      "translationStatus": "pending"
-    },
-    {
-      "id": "38f725f3a2a4affd",
-      "sourceId": "cbsnews",
-      "source": "CBS News",
-      "sourceKo": "CBS뉴스",
-      "regions": [
-        "us"
-      ],
-      "titleOriginal": "America&#039;s priorities: 2027",
-      "titleKo": "America&#039;s priorities: 2027",
-      "url": "https://www.cbsnews.com/video/americas-priorities-2027",
-      "publishedAt": "2026-12-27T15:22:18.000Z",
-      "collectedAt": "2026-12-27T23:07:36.467Z",
-      "translationStatus": "pending"
-    },
-    {
-      "id": "ac2890661badf529",
-      "sourceId": "cbsnews",
-      "source": "CBS News",
-      "sourceKo": "CBS뉴스",
-      "regions": [
-        "us"
-      ],
-      "titleOriginal": "2026: The year in slang",
-      "titleKo": "2026: The year in slang",
-      "url": "https://www.cbsnews.com/news/2026-the-year-in-slang",
-      "publishedAt": "2026-12-27T15:20:48.000Z",
-      "collectedAt": "2026-12-27T23:07:36.467Z",
-      "translationStatus": "pending"
-    },
-    {
-      "id": "076378cc02165651",
-      "sourceId": "cbsnews",
-      "source": "CBS News",
-      "sourceKo": "CBS뉴스",
-      "regions": [
-        "us"
-      ],
-      "titleOriginal": "2026: The year in slang",
-      "titleKo": "2026: The year in slang",
-      "url": "https://www.cbsnews.com/video/2026-the-year-in-slang",
-      "publishedAt": "2026-12-27T15:19:14.000Z",
-      "collectedAt": "2026-12-27T23:07:36.468Z",
+      "collectedAt": "2026-12-28T02:50:30.311Z",
       "translationStatus": "pending"
     },
     {
@@ -2008,7 +2623,7 @@
       "titleKo": "Vodafone says ‘limited information about some customers’ accessed in cyber-attack",
       "url": "https://www.theguardian.com/business/2026/dec/27/vodafone-says-limited-information-about-some-customers-affected-by-cyber-attack",
       "publishedAt": "2026-12-27T15:18:24.000Z",
-      "collectedAt": "2026-12-27T23:07:35.878Z",
+      "collectedAt": "2026-12-28T02:50:30.362Z",
       "translationStatus": "pending"
     },
     {
@@ -2023,22 +2638,7 @@
       "titleKo": "Díaz-Canel says Cuba will not surrender to possible US military aggression",
       "url": "https://www.euronews.com/2026/12/27/diaz-canel-says-cuba-will-not-surrender-to-possible-us-military-aggression",
       "publishedAt": "2026-12-27T15:10:04.000Z",
-      "collectedAt": "2026-12-27T23:07:33.260Z",
-      "translationStatus": "pending"
-    },
-    {
-      "id": "722bef632063c247",
-      "sourceId": "guardian",
-      "source": "The Guardian",
-      "sourceKo": "가디언",
-      "regions": [
-        "us"
-      ],
-      "titleOriginal": "Gavin Newsom brought liberal California politics to a national stage. Is he the Democrats’ next hope?",
-      "titleKo": "Gavin Newsom brought liberal California politics to a national stage. Is he the Democrats’ next hope?",
-      "url": "https://www.theguardian.com/us-news/2026/dec/28/gavin-newsom-california-politics-democrats",
-      "publishedAt": "2026-12-27T15:00:54.000Z",
-      "collectedAt": "2026-12-27T23:07:35.853Z",
+      "collectedAt": "2026-12-28T02:50:30.180Z",
       "translationStatus": "pending"
     },
     {
@@ -2053,7 +2653,7 @@
       "titleKo": "Global house prices falling - but Italy bucks EU trend over last 15 years",
       "url": "https://www.euronews.com/2026/12/27/global-house-prices-falling-but-italy-bucks-eu-trend-over-last-15-years",
       "publishedAt": "2026-12-27T14:58:07.000Z",
-      "collectedAt": "2026-12-27T23:07:33.393Z",
+      "collectedAt": "2026-12-28T02:50:30.367Z",
       "translationStatus": "pending"
     },
     {
@@ -2068,23 +2668,8 @@
       "titleKo": "Israel intensifies strikes on Hezbollah in Lebanon following killing of top military commander",
       "url": "https://www.jpost.com/israel-news/article-919503",
       "publishedAt": "2026-12-27T14:41:55.000Z",
-      "collectedAt": "2026-12-27T23:07:36.242Z",
+      "collectedAt": "2026-12-28T02:50:31.620Z",
       "translationStatus": "pending"
-    },
-    {
-      "id": "ea2b812cc85257fb",
-      "sourceId": "jpost",
-      "source": "The Jerusalem Post",
-      "sourceKo": "예루살렘포스트",
-      "regions": [
-        "middleeast"
-      ],
-      "titleOriginal": "Youngest MK in Israel’s history says his generation has earned a seat at the decision-making table",
-      "titleKo": "이스라엘 역사상 최연소 의원, 자신의 세대가 의사결정 테이블에 앉을 자격을 얻었다고 말해",
-      "url": "https://www.jpost.com/israel-news/politics-and-diplomacy/article-919502",
-      "publishedAt": "2026-12-27T14:32:09.000Z",
-      "collectedAt": "2026-12-27T23:07:36.243Z",
-      "translationStatus": "translated"
     },
     {
       "id": "c2d4cd0463cbec16",
@@ -2098,7 +2683,7 @@
       "titleKo": "2026년 주요 뉴스 헤드라인 월별 결산",
       "url": "https://www.cbsnews.com/news/top-news-headlines-of-2026-month-by-month",
       "publishedAt": "2026-12-27T14:24:43.000Z",
-      "collectedAt": "2026-12-27T23:07:36.451Z",
+      "collectedAt": "2026-12-28T02:50:30.898Z",
       "translationStatus": "translated"
     },
     {
@@ -2113,7 +2698,7 @@
       "titleKo": "이주의 사진: 스톤헨지의 동지, 겨울 슈퍼문, 그리고 마을에 찾아온 산타",
       "url": "https://www.france24.com/en/americas/20261227-the-week-in-pictures-solstice-at-stonehenge-a-winter-supermoon-and-santa-comes-to-town",
       "publishedAt": "2026-12-27T14:23:39.000Z",
-      "collectedAt": "2026-12-27T23:07:36.146Z",
+      "collectedAt": "2026-12-28T02:50:30.459Z",
       "translationStatus": "translated"
     },
     {
@@ -2128,7 +2713,7 @@
       "titleKo": "2026년 회고: 주요 헤드라인 월별 결산",
       "url": "https://www.cbsnews.com/video/look-back-at-2026-top-headlines-month-by-month",
       "publishedAt": "2026-12-27T14:23:17.000Z",
-      "collectedAt": "2026-12-27T23:07:36.451Z",
+      "collectedAt": "2026-12-28T02:50:30.898Z",
       "translationStatus": "translated"
     },
     {
@@ -2143,7 +2728,7 @@
       "titleKo": "France designates de Gaulle home a historic monument",
       "url": "https://www.france24.com/en/france/20261227-france-designates-de-gaulle-home-a-historic-monument",
       "publishedAt": "2026-12-27T14:21:48.000Z",
-      "collectedAt": "2026-12-27T23:07:36.146Z",
+      "collectedAt": "2026-12-28T02:50:30.459Z",
       "translationStatus": "pending"
     },
     {
@@ -2158,22 +2743,7 @@
       "titleKo": "연감: 12월 27일",
       "url": "https://www.cbsnews.com/video/almanac-december-27-2026",
       "publishedAt": "2026-12-27T14:18:03.000Z",
-      "collectedAt": "2026-12-27T23:07:36.451Z",
-      "translationStatus": "translated"
-    },
-    {
-      "id": "502ded9e5543d36c",
-      "sourceId": "jpost",
-      "source": "The Jerusalem Post",
-      "sourceKo": "예루살렘포스트",
-      "regions": [
-        "middleeast"
-      ],
-      "titleOriginal": "Petition challenges MK Yonatan Shalev's voting rights over failure to renounce US citizenship",
-      "titleKo": "미국 국적 포기 불발을 이유로 요나탄 샬레프 의원의 투표권을 문제 삼는 진정 제기",
-      "url": "https://www.jpost.com/israel-news/politics-and-diplomacy/article-919499",
-      "publishedAt": "2026-12-27T14:09:08.000Z",
-      "collectedAt": "2026-12-27T23:07:36.243Z",
+      "collectedAt": "2026-12-28T02:50:30.898Z",
       "translationStatus": "translated"
     },
     {
@@ -2188,7 +2758,7 @@
       "titleKo": "올해 호주 경제에 먹구름 꼈다… 2027년엔 마침내 해가 뜰까?",
       "url": "https://www.theguardian.com/business/2026/dec/28/dark-clouds-australian-economy-questions-2027-outlook",
       "publishedAt": "2026-12-27T14:00:56.000Z",
-      "collectedAt": "2026-12-27T23:07:35.830Z",
+      "collectedAt": "2026-12-28T02:50:30.311Z",
       "translationStatus": "translated"
     },
     {
@@ -2203,7 +2773,7 @@
       "titleKo": "그냥 안 하면 안 될까? 게으름으로 AI 종말을 타파하는 선언문",
       "url": "https://www.theguardian.com/technology/ng-interactive/2026/dec/27/artificial-intelligence-can-we-just-not",
       "publishedAt": "2026-12-27T14:00:53.000Z",
-      "collectedAt": "2026-12-27T23:07:36.037Z",
+      "collectedAt": "2026-12-28T02:50:30.382Z",
       "translationStatus": "translated"
     },
     {
@@ -2218,23 +2788,8 @@
       "titleKo": "12/27: Sunday Morning",
       "url": "https://www.cbsnews.com/video/122726-sunday-morning",
       "publishedAt": "2026-12-27T14:00:00.000Z",
-      "collectedAt": "2026-12-27T23:07:36.451Z",
+      "collectedAt": "2026-12-28T02:50:30.898Z",
       "translationStatus": "pending"
-    },
-    {
-      "id": "a51f7c83f69ef777",
-      "sourceId": "haaretz",
-      "source": "Haaretz",
-      "sourceKo": "하아레츠",
-      "regions": [
-        "middleeast"
-      ],
-      "titleOriginal": "Education ministry official charged with abducting, sexually assaulting 14-year-old girl",
-      "titleKo": "교육부 공무원, 14세 소녀 납치 및 성폭행 혐의로 기소",
-      "url": "https://www.haaretz.com/israel-news/israel-crime/2026-12-27/ty-article/.premium/government-official-indicted-for-abducting-sexually-assaulting-teen-girl/000001a2-b71a-dba8-a5f6-bfda520c0000",
-      "publishedAt": "2026-12-27T13:54:10.000Z",
-      "collectedAt": "2026-12-27T23:07:36.440Z",
-      "translationStatus": "translated"
     },
     {
       "id": "bc9bf6266f2669db",
@@ -2248,23 +2803,8 @@
       "titleKo": "Germany news: Police probe homophobic attack at Berlin bar",
       "url": "https://www.dw.com/en/germany-news-police-probe-homophobic-attack-at-berlin-bar/live-80300799?maca=en-rss-en-ger-1023-rdf",
       "publishedAt": "2026-12-27T13:53:00.000Z",
-      "collectedAt": "2026-12-27T23:07:36.259Z",
+      "collectedAt": "2026-12-28T02:50:30.709Z",
       "translationStatus": "pending"
-    },
-    {
-      "id": "bf29d2058778f957",
-      "sourceId": "haaretz",
-      "source": "Haaretz",
-      "sourceKo": "하아레츠",
-      "regions": [
-        "middleeast"
-      ],
-      "titleOriginal": "In Israel, court gossip still reigns supreme",
-      "titleKo": "이스라엘에서는 여전히 궁중 가시담화가 군림한다",
-      "url": "https://www.haaretz.com/opinion/2026-12-27/ty-article-opinion/.premium/in-israel-court-gossip-still-reigns-supreme/000001a2-2c8c-d839-a9bf-2eacf1700000",
-      "publishedAt": "2026-12-27T13:46:03.000Z",
-      "collectedAt": "2026-12-27T23:07:36.440Z",
-      "translationStatus": "translated"
     },
     {
       "id": "27f35d7fcca226d4",
@@ -2278,7 +2818,7 @@
       "titleKo": "베이루트 인근에서 헤즈볼라 지휘관 피살",
       "url": "https://www.france24.com/en/hezbollah-commander-killed-near-beirut",
       "publishedAt": "2026-12-27T13:36:18.000Z",
-      "collectedAt": "2026-12-27T23:07:36.146Z",
+      "collectedAt": "2026-12-28T02:50:30.459Z",
       "translationStatus": "translated"
     },
     {
@@ -2293,37 +2833,7 @@
       "titleKo": "볼리비아, 엘니뇨 연계 폭염으로 13명 사망… 대통령 밝혀",
       "url": "https://www.bbc.co.uk/news/articles/c3y0085rxvlko?at_medium=RSS&at_campaign=rss",
       "publishedAt": "2026-12-27T13:34:38.000Z",
-      "collectedAt": "2026-12-27T23:07:36.273Z",
-      "translationStatus": "translated"
-    },
-    {
-      "id": "500c3d1531165189",
-      "sourceId": "jpost",
-      "source": "The Jerusalem Post",
-      "sourceKo": "예루살렘포스트",
-      "regions": [
-        "middleeast"
-      ],
-      "titleOriginal": "Palestinian authors push back against union's accusations of normalization over Hebrew translation",
-      "titleKo": "팔레스타인 작가들, 히브리어 번역을 '정상화'로 규정한 노조 비판에 반발",
-      "url": "https://www.jpost.com/middle-east/article-919495",
-      "publishedAt": "2026-12-27T13:31:55.000Z",
-      "collectedAt": "2026-12-27T23:07:36.243Z",
-      "translationStatus": "translated"
-    },
-    {
-      "id": "d791c76eb29a543b",
-      "sourceId": "haaretz",
-      "source": "Haaretz",
-      "sourceKo": "하아레츠",
-      "regions": [
-        "middleeast"
-      ],
-      "titleOriginal": "They switched sides over the draft exemption crisis. Now they feel betrayed",
-      "titleKo": "징병 예외 위기로 진영을 바꿨던 그들, 이제 배신감을 느끼다",
-      "url": "https://www.haaretz.com/israel-news/israel-politics/2026-12-27/ty-article-magazine/.premium/they-switched-sides-over-the-draft-exemption-crisis-now-they-feel-betrayed/000001a2-b6c8-dd7b-a3aa-b7fb290c0000",
-      "publishedAt": "2026-12-27T13:30:12.000Z",
-      "collectedAt": "2026-12-27T23:07:36.440Z",
+      "collectedAt": "2026-12-28T02:50:30.734Z",
       "translationStatus": "translated"
     },
     {
@@ -2338,7 +2848,7 @@
       "titleKo": "Boxing Day shopper numbers down almost 10% in UK compared with 2025",
       "url": "https://www.theguardian.com/business/2026/dec/27/fewer-shoppers-uk-high-streets-boxing-day-budgets-weather",
       "publishedAt": "2026-12-27T13:21:26.000Z",
-      "collectedAt": "2026-12-27T23:07:35.878Z",
+      "collectedAt": "2026-12-28T02:50:30.362Z",
       "translationStatus": "pending"
     },
     {
@@ -2353,7 +2863,7 @@
       "titleKo": "Ex PM Hasina to return to Bangladesh",
       "url": "https://www.france24.com/en/ex-pm-hasina-to-return-to-bangladesh",
       "publishedAt": "2026-12-27T13:17:31.000Z",
-      "collectedAt": "2026-12-27T23:07:36.146Z",
+      "collectedAt": "2026-12-28T02:50:30.459Z",
       "translationStatus": "pending"
     },
     {
@@ -2368,7 +2878,7 @@
       "titleKo": "Voting underway in Serbia",
       "url": "https://www.france24.com/en/voting-underway-in-serbia",
       "publishedAt": "2026-12-27T13:16:36.000Z",
-      "collectedAt": "2026-12-27T23:07:36.146Z",
+      "collectedAt": "2026-12-28T02:50:30.459Z",
       "translationStatus": "pending"
     },
     {
@@ -2383,7 +2893,7 @@
       "titleKo": "US warship spotted off Cuba, Cuban president promises he will not surrender",
       "url": "https://www.france24.com/en/us-warship-spotted-off-cuba-cuban-president-promeses-he-will-not-surrender",
       "publishedAt": "2026-12-27T13:15:52.000Z",
-      "collectedAt": "2026-12-27T23:07:36.146Z",
+      "collectedAt": "2026-12-28T02:50:30.459Z",
       "translationStatus": "pending"
     },
     {
@@ -2398,22 +2908,7 @@
       "titleKo": "フーシ派がサウジアラビア首都を攻撃 迎撃で外国籍女性2人死亡",
       "url": "https://news.web.nhk/newsweb/na/nd-20261227de98665",
       "publishedAt": "2026-12-27T13:09:35.000Z",
-      "collectedAt": "2026-12-27T23:07:36.821Z",
-      "translationStatus": "pending"
-    },
-    {
-      "id": "5475d3d3eedeb234",
-      "sourceId": "haaretz",
-      "source": "Haaretz",
-      "sourceKo": "하아레츠",
-      "regions": [
-        "middleeast"
-      ],
-      "titleOriginal": "Bank of Israel governor announces early departure, two years before end of term",
-      "titleKo": "Bank of Israel governor announces early departure, two years before end of term",
-      "url": "https://www.haaretz.com/israel-news/2026-12-27/ty-article/.premium/bank-of-israel-governor-announces-retirement/000001a2-b790-da91-afeb-ff9fc6ce0000",
-      "publishedAt": "2026-12-27T13:00:08.000Z",
-      "collectedAt": "2026-12-27T23:07:36.440Z",
+      "collectedAt": "2026-12-28T02:50:31.429Z",
       "translationStatus": "pending"
     },
     {
@@ -2428,7 +2923,7 @@
       "titleKo": "Burnham vows to speed up efforts to hand frozen Russian assets to Kyiv",
       "url": "https://www.theguardian.com/world/2026/dec/27/andy-burnham-raise-efforts-to-hand-frozen-russian-assets-to-kyiv",
       "publishedAt": "2026-12-27T12:44:01.000Z",
-      "collectedAt": "2026-12-27T23:07:35.830Z",
+      "collectedAt": "2026-12-28T02:50:30.311Z",
       "translationStatus": "pending"
     },
     {
@@ -2443,7 +2938,7 @@
       "titleKo": "Houthi attack kills two and injures dozens in Riyadh",
       "url": "https://www.japantimes.co.jp/news/2026/12/27/world/houthi-riyadh-attack-kills-two",
       "publishedAt": "2026-12-27T12:38:00.000Z",
-      "collectedAt": "2026-12-27T23:07:37.395Z",
+      "collectedAt": "2026-12-28T02:50:31.617Z",
       "translationStatus": "pending"
     },
     {
@@ -2458,7 +2953,7 @@
       "titleKo": "私がオーバードーズする理由【20歳】ミサキさんの場合",
       "url": "https://news.web.nhk/newsweb/na/nd-20261226de98000",
       "publishedAt": "2026-12-27T12:10:03.000Z",
-      "collectedAt": "2026-12-27T23:07:36.775Z",
+      "collectedAt": "2026-12-28T02:50:31.442Z",
       "translationStatus": "pending"
     },
     {
@@ -2473,7 +2968,7 @@
       "titleKo": "Two women killed by intercepted Houthi missile debris in Riyadh, officials say",
       "url": "https://www.bbc.co.uk/news/articles/cmrllk3glgp1o?at_medium=RSS&at_campaign=rss",
       "publishedAt": "2026-12-27T12:01:12.000Z",
-      "collectedAt": "2026-12-27T23:07:36.274Z",
+      "collectedAt": "2026-12-28T02:50:30.734Z",
       "translationStatus": "pending"
     },
     {
@@ -2488,7 +2983,7 @@
       "titleKo": "How to stop New Year’s Eve from being the worst | Dave Schilling",
       "url": "https://www.theguardian.com/commentisfree/2026/dec/27/new-years-eve-expectations",
       "publishedAt": "2026-12-27T12:00:52.000Z",
-      "collectedAt": "2026-12-27T23:07:35.853Z",
+      "collectedAt": "2026-12-28T02:50:30.351Z",
       "translationStatus": "pending"
     },
     {
@@ -2503,7 +2998,7 @@
       "titleKo": "Five reasons to be cheerful about a UK economy defying the pessimists | Heather Stewart",
       "url": "https://www.theguardian.com/business/2026/dec/27/five-reasons-cheerful-about-uk-economy-defying-pessimists",
       "publishedAt": "2026-12-27T12:00:52.000Z",
-      "collectedAt": "2026-12-27T23:07:35.878Z",
+      "collectedAt": "2026-12-28T02:50:30.362Z",
       "translationStatus": "pending"
     },
     {
@@ -2518,7 +3013,7 @@
       "titleKo": "‘These jobs can’t be done by AI’: UK construction in crisis as sector hit by ageing workforce",
       "url": "https://www.theguardian.com/business/2026/dec/27/uk-construction-shortage-ageing-workforce",
       "publishedAt": "2026-12-27T12:00:51.000Z",
-      "collectedAt": "2026-12-27T23:07:35.878Z",
+      "collectedAt": "2026-12-28T02:50:30.362Z",
       "translationStatus": "pending"
     },
     {
@@ -2533,7 +3028,7 @@
       "titleKo": "北海道で火事 家族5人と連絡取れず 焼け跡から4人遺体 岩内町",
       "url": "https://news.web.nhk/newsweb/na/nd-20261227de98430",
       "publishedAt": "2026-12-27T12:00:26.000Z",
-      "collectedAt": "2026-12-27T23:07:36.775Z",
+      "collectedAt": "2026-12-28T02:50:31.442Z",
       "translationStatus": "pending"
     },
     {
@@ -2548,7 +3043,7 @@
       "titleKo": "NHK学園 システムに不正アクセス 生徒の名前など漏えいか",
       "url": "https://news.web.nhk/newsweb/na/nd-20261227de98586",
       "publishedAt": "2026-12-27T11:59:57.000Z",
-      "collectedAt": "2026-12-27T23:07:36.775Z",
+      "collectedAt": "2026-12-28T02:50:31.442Z",
       "translationStatus": "pending"
     },
     {
@@ -2563,7 +3058,7 @@
       "titleKo": "Eisenkot vows crackdown on violence as ministers blame Netanyahu, Ben-Gvir for Tel Aviv riots",
       "url": "https://www.jpost.com/israel-news/politics-and-diplomacy/article-919488",
       "publishedAt": "2026-12-27T11:53:18.000Z",
-      "collectedAt": "2026-12-27T23:07:36.243Z",
+      "collectedAt": "2026-12-28T02:50:31.620Z",
       "translationStatus": "pending"
     },
     {
@@ -2578,7 +3073,7 @@
       "titleKo": "宮崎県知事選挙 2026 出口調査の結果は",
       "url": "https://news.web.nhk/newsweb/na/nd-20261227de98490",
       "publishedAt": "2026-12-27T11:46:00.000Z",
-      "collectedAt": "2026-12-27T23:07:36.817Z",
+      "collectedAt": "2026-12-28T02:50:31.435Z",
       "translationStatus": "pending"
     },
     {
@@ -2593,7 +3088,7 @@
       "titleKo": "Belarusian Santa Claus takes a tank ride at the Stalin Line military complex",
       "url": "https://www.euronews.com/2026/12/27/belarusian-santa-claus-takes-a-tank-ride-at-the-stalin-line-military-complex",
       "publishedAt": "2026-12-27T11:36:20.000Z",
-      "collectedAt": "2026-12-27T23:07:33.260Z",
+      "collectedAt": "2026-12-28T02:50:30.180Z",
       "translationStatus": "pending"
     },
     {
@@ -2608,7 +3103,7 @@
       "titleKo": "'T-페인' 나이지리아 대통령 재선 도전에 경제난 가중",
       "url": "https://www.theguardian.com/world/2026/dec/26/nigera-election-economic-hardship-bola-tinubu",
       "publishedAt": "2026-12-27T11:27:19.000Z",
-      "collectedAt": "2026-12-27T23:07:35.830Z",
+      "collectedAt": "2026-12-28T02:50:30.311Z",
       "translationStatus": "translated"
     },
     {
@@ -2623,7 +3118,7 @@
       "titleKo": "Israel launches strikes on eastern Lebanon after killing Hezbollah commander",
       "url": "https://www.japantimes.co.jp/news/2026/12/27/world/israel-strikes-eastern-lebanon",
       "publishedAt": "2026-12-27T11:26:00.000Z",
-      "collectedAt": "2026-12-27T23:07:37.395Z",
+      "collectedAt": "2026-12-28T02:50:31.617Z",
       "translationStatus": "pending"
     },
     {
@@ -2638,7 +3133,7 @@
       "titleKo": "El Nino to persist well into 2027",
       "url": "https://www.france24.com/en/el-nino-to-persist-well-into-2027",
       "publishedAt": "2026-12-27T11:17:39.000Z",
-      "collectedAt": "2026-12-27T23:07:36.146Z",
+      "collectedAt": "2026-12-28T02:50:30.459Z",
       "translationStatus": "pending"
     },
     {
@@ -2653,7 +3148,7 @@
       "titleKo": "Serbia to choose a president",
       "url": "https://www.france24.com/en/serbia-to-choose-a-president",
       "publishedAt": "2026-12-27T11:16:30.000Z",
-      "collectedAt": "2026-12-27T23:07:36.146Z",
+      "collectedAt": "2026-12-28T02:50:30.459Z",
       "translationStatus": "pending"
     },
     {
@@ -2668,7 +3163,7 @@
       "titleKo": "Premier League: Manchester City put pressure on Arsenal in Boxing Day return",
       "url": "https://www.france24.com/en/tv-shows/sports/20261227-premier-league-manchester-city-put-pressure-on-arsenal-in-boxing-day-return",
       "publishedAt": "2026-12-27T11:11:36.000Z",
-      "collectedAt": "2026-12-27T23:07:36.146Z",
+      "collectedAt": "2026-12-28T02:50:30.459Z",
       "translationStatus": "pending"
     },
     {
@@ -2683,7 +3178,7 @@
       "titleKo": "LDP seeks to cut prime minister’s attendance in parliament",
       "url": "https://www.japantimes.co.jp/news/2026/12/27/japan/politics/cutting-pms-diet-attendance",
       "publishedAt": "2026-12-27T11:08:00.000Z",
-      "collectedAt": "2026-12-27T23:07:37.395Z",
+      "collectedAt": "2026-12-28T02:50:31.617Z",
       "translationStatus": "pending"
     },
     {
@@ -2698,7 +3193,7 @@
       "titleKo": "Latest news bulletin | December 27th, 2026 – Midday",
       "url": "https://www.euronews.com/video/2026/12/27/latest-news-bulletin-december-27th-2026-midday",
       "publishedAt": "2026-12-27T11:00:15.000Z",
-      "collectedAt": "2026-12-27T23:07:33.260Z",
+      "collectedAt": "2026-12-28T02:50:30.180Z",
       "translationStatus": "pending"
     },
     {
@@ -2713,7 +3208,7 @@
       "titleKo": "文化財280件救出も返却は18件 保管が課題 能登半島地震3年",
       "url": "https://news.web.nhk/newsweb/na/nd-20261227de98483",
       "publishedAt": "2026-12-27T10:58:21.000Z",
-      "collectedAt": "2026-12-27T23:07:36.775Z",
+      "collectedAt": "2026-12-28T02:50:31.442Z",
       "translationStatus": "pending"
     },
     {
@@ -2728,7 +3223,7 @@
       "titleKo": "Hezbollah says commander’s killing by Israel will have ‘dangerous consequences’ on region",
       "url": "https://www.france24.com/en/middle-east/20261227-hezbollah-says-commander-s-killing-by-israel-will-have-dangerous-consequences",
       "publishedAt": "2026-12-27T10:57:39.000Z",
-      "collectedAt": "2026-12-27T23:07:36.146Z",
+      "collectedAt": "2026-12-28T02:50:30.459Z",
       "translationStatus": "pending"
     },
     {
@@ -2743,7 +3238,7 @@
       "titleKo": "Bazar no more: Historic Paris department store BHV shuts for good",
       "url": "https://www.france24.com/en/france/20261227-bazar-no-more-historic-paris-department-store-bhv-shuts-for-good",
       "publishedAt": "2026-12-27T10:55:41.000Z",
-      "collectedAt": "2026-12-27T23:07:36.146Z",
+      "collectedAt": "2026-12-28T02:50:30.459Z",
       "translationStatus": "pending"
     },
     {
@@ -2758,7 +3253,7 @@
       "titleKo": "Israel hits east Lebanon after strike kills Hezbollah leader",
       "url": "https://www.dw.com/en/israel-hits-east-lebanon-after-strike-kills-hezbollah-leader/a-80300556?maca=en-rss-en-world-4025-rdf",
       "publishedAt": "2026-12-27T10:53:00.000Z",
-      "collectedAt": "2026-12-27T23:07:35.753Z",
+      "collectedAt": "2026-12-28T02:50:30.232Z",
       "translationStatus": "pending"
     },
     {
@@ -2773,23 +3268,8 @@
       "titleKo": "[동영상] 픽업 뉴스 (12월 27일)",
       "url": "https://news.web.nhk/newsweb/na/nd-20261226de98270",
       "publishedAt": "2026-12-27T10:39:46.000Z",
-      "collectedAt": "2026-12-27T23:07:36.775Z",
+      "collectedAt": "2026-12-28T02:50:31.442Z",
       "translationStatus": "translated"
-    },
-    {
-      "id": "05850f435acae89a",
-      "sourceId": "cbsnews",
-      "source": "CBS News",
-      "sourceKo": "CBS뉴스",
-      "regions": [
-        "world"
-      ],
-      "titleOriginal": "100 arrested, 74 injured in anti-government protests in Tel Aviv",
-      "titleKo": "100 arrested, 74 injured in anti-government protests in Tel Aviv",
-      "url": "https://www.cbsnews.com/news/tel-aviv-israel-protest-netanyahu-anti-government-eisenkot",
-      "publishedAt": "2026-12-27T10:20:13.000Z",
-      "collectedAt": "2026-12-27T23:07:36.451Z",
-      "translationStatus": "pending"
     },
     {
       "id": "b0deee8557cfb267",
@@ -2803,7 +3283,7 @@
       "titleKo": "イスラエル軍 ヒズボラの軍事部門トップを殺害と発表",
       "url": "https://news.web.nhk/newsweb/na/nd-20261227de98617",
       "publishedAt": "2026-12-27T10:13:00.000Z",
-      "collectedAt": "2026-12-27T23:07:36.821Z",
+      "collectedAt": "2026-12-28T02:50:31.429Z",
       "translationStatus": "pending"
     },
     {
@@ -2818,7 +3298,7 @@
       "titleKo": "ナイジェリア クリスマス食料配布に殺到し20人死亡 貧困深刻化",
       "url": "https://news.web.nhk/newsweb/na/nd-20261227de98618",
       "publishedAt": "2026-12-27T10:00:59.000Z",
-      "collectedAt": "2026-12-27T23:07:36.821Z",
+      "collectedAt": "2026-12-28T02:50:31.429Z",
       "translationStatus": "pending"
     },
     {
@@ -2833,7 +3313,7 @@
       "titleKo": "Outrageously good, ludicrously cheap: De’Longhi Stilosa EC230 coffee machine review",
       "url": "https://www.theguardian.com/thefilter/2026/dec/27/delonghi-stilosa-ec230-coffee-espresso-machine-review",
       "publishedAt": "2026-12-27T10:00:49.000Z",
-      "collectedAt": "2026-12-27T23:07:36.037Z",
+      "collectedAt": "2026-12-28T02:50:30.382Z",
       "translationStatus": "pending"
     },
     {
@@ -2848,22 +3328,7 @@
       "titleKo": "Sex, drugs and million-dollar deals: is this LGBTQ+ cinema’s biggest year yet?",
       "url": "https://www.theguardian.com/film/2026/dec/27/lgbtq-queer-cinema-film",
       "publishedAt": "2026-12-27T10:00:48.000Z",
-      "collectedAt": "2026-12-27T23:07:36.037Z",
-      "translationStatus": "pending"
-    },
-    {
-      "id": "b3221a9dea4266b0",
-      "sourceId": "france24",
-      "source": "France 24",
-      "sourceKo": "프랑스24",
-      "regions": [
-        "world"
-      ],
-      "titleOriginal": "Prague: Swimmers brave chilly Czech river for a traditional race",
-      "titleKo": "Prague: Swimmers brave chilly Czech river for a traditional race",
-      "url": "https://www.france24.com/en/prague-swimmers-brave-chilly-czech-river-for-a-traditional-race",
-      "publishedAt": "2026-12-27T09:55:05.000Z",
-      "collectedAt": "2026-12-27T23:07:36.146Z",
+      "collectedAt": "2026-12-28T02:50:30.382Z",
       "translationStatus": "pending"
     },
     {
@@ -2878,7 +3343,7 @@
       "titleKo": "OSCE reaches deal for future chairmanship after diplomatic deadlock",
       "url": "https://www.euronews.com/2026/12/27/osce-reaches-deal-for-future-chairmanship-after-diplomatic-deadlock",
       "publishedAt": "2026-12-27T09:49:15.000Z",
-      "collectedAt": "2026-12-27T23:07:33.260Z",
+      "collectedAt": "2026-12-28T02:50:30.180Z",
       "translationStatus": "pending"
     },
     {
@@ -2893,22 +3358,7 @@
       "titleKo": "韓国で中高生2000人以上がデモ 最高裁長官弾劾議案可決に抗議",
       "url": "https://news.web.nhk/newsweb/na/nd-20261227de98616",
       "publishedAt": "2026-12-27T09:43:00.000Z",
-      "collectedAt": "2026-12-27T23:07:36.821Z",
-      "translationStatus": "pending"
-    },
-    {
-      "id": "f3531980df53a1cf",
-      "sourceId": "jpost",
-      "source": "The Jerusalem Post",
-      "sourceKo": "예루살렘포스트",
-      "regions": [
-        "middleeast"
-      ],
-      "titleOriginal": "Iran to continue nuclear activities 'stronger than before,' nuclear chief says - report",
-      "titleKo": "Iran to continue nuclear activities 'stronger than before,' nuclear chief says - report",
-      "url": "https://www.jpost.com/middle-east/iran-news/article-919469",
-      "publishedAt": "2026-12-27T09:42:53.000Z",
-      "collectedAt": "2026-12-27T23:07:36.243Z",
+      "collectedAt": "2026-12-28T02:50:31.429Z",
       "translationStatus": "pending"
     },
     {
@@ -2923,7 +3373,7 @@
       "titleKo": "At least 31 police officers injured as anti-government protests continue in Israel",
       "url": "https://www.euronews.com/2026/12/27/at-least-31-police-officers-injured-as-anti-government-protests-continue-in-israel",
       "publishedAt": "2026-12-27T09:39:34.000Z",
-      "collectedAt": "2026-12-27T23:07:33.260Z",
+      "collectedAt": "2026-12-28T02:50:30.181Z",
       "translationStatus": "pending"
     },
     {
@@ -2938,7 +3388,7 @@
       "titleKo": "路線バスがマンションに突っ込む 15人けが 全員意識あり 神戸",
       "url": "https://news.web.nhk/newsweb/na/nd-20261227de98440",
       "publishedAt": "2026-12-27T09:39:01.000Z",
-      "collectedAt": "2026-12-27T23:07:36.775Z",
+      "collectedAt": "2026-12-28T02:50:31.442Z",
       "translationStatus": "pending"
     },
     {
@@ -2953,7 +3403,7 @@
       "titleKo": "【各地の表情】2026年も残りわずか 新年の準備 年末恒例の催し",
       "url": "https://news.web.nhk/newsweb/na/nd-20261227de98537",
       "publishedAt": "2026-12-27T09:26:31.000Z",
-      "collectedAt": "2026-12-27T23:07:36.775Z",
+      "collectedAt": "2026-12-28T02:50:31.442Z",
       "translationStatus": "pending"
     },
     {
@@ -2968,7 +3418,7 @@
       "titleKo": "Beirut flights to resume after street protests stopped air travel",
       "url": "https://www.bbc.co.uk/news/articles/c6y44ped40gzo?at_medium=RSS&at_campaign=rss",
       "publishedAt": "2026-12-27T09:18:03.000Z",
-      "collectedAt": "2026-12-27T23:07:36.274Z",
+      "collectedAt": "2026-12-28T02:50:30.734Z",
       "translationStatus": "pending"
     },
     {
@@ -2983,7 +3433,7 @@
       "titleKo": "Scores injured as pro-Netanyahu protesters clash with Israeli police",
       "url": "https://www.bbc.co.uk/news/articles/c50mmvep8xwzo?at_medium=RSS&at_campaign=rss",
       "publishedAt": "2026-12-27T09:13:58.000Z",
-      "collectedAt": "2026-12-27T23:07:36.274Z",
+      "collectedAt": "2026-12-28T02:50:30.734Z",
       "translationStatus": "pending"
     },
     {
@@ -2998,7 +3448,7 @@
       "titleKo": "シカが橋の柵に挟まりレスキュー隊が救助 けが人なし 静岡",
       "url": "https://news.web.nhk/newsweb/na/nd-20261227de98588",
       "publishedAt": "2026-12-27T08:46:00.000Z",
-      "collectedAt": "2026-12-27T23:07:36.775Z",
+      "collectedAt": "2026-12-28T02:50:31.442Z",
       "translationStatus": "pending"
     },
     {
@@ -3013,7 +3463,7 @@
       "titleKo": "Israel: Pro-Netanyahu protesters clash with police in Tel Aviv",
       "url": "https://www.dw.com/en/israel-pro-netanyahu-protesters-clash-with-police-in-tel-aviv/a-80299682?maca=en-rss-en-world-4025-rdf",
       "publishedAt": "2026-12-27T08:44:00.000Z",
-      "collectedAt": "2026-12-27T23:07:35.753Z",
+      "collectedAt": "2026-12-28T02:50:30.232Z",
       "translationStatus": "pending"
     },
     {
@@ -3028,7 +3478,7 @@
       "titleKo": "US ambassador says Cuba's regime is 'shaky' as military activity draws attention",
       "url": "https://www.bbc.co.uk/news/articles/cmn44xd9ndxzo?at_medium=RSS&at_campaign=rss",
       "publishedAt": "2026-12-27T08:33:11.000Z",
-      "collectedAt": "2026-12-27T23:07:36.273Z",
+      "collectedAt": "2026-12-28T02:50:30.734Z",
       "translationStatus": "pending"
     },
     {
@@ -3043,7 +3493,7 @@
       "titleKo": "Japan’s language schools: Educators or immigration enforcers?",
       "url": "https://www.japantimes.co.jp/commentary/2026/12/27/japan/japan-language-educators-immigration",
       "publishedAt": "2026-12-27T08:32:00.000Z",
-      "collectedAt": "2026-12-27T23:07:37.395Z",
+      "collectedAt": "2026-12-28T02:50:31.617Z",
       "translationStatus": "pending"
     },
     {
@@ -3058,7 +3508,7 @@
       "titleKo": "Visiting the jikka : Making the most of New Year’s holidays at your in-laws’",
       "url": "https://www.japantimes.co.jp/community/2026/12/27/how-tos/japan-holidays-visiting-jikka",
       "publishedAt": "2026-12-27T08:30:00.000Z",
-      "collectedAt": "2026-12-27T23:07:37.395Z",
+      "collectedAt": "2026-12-28T02:50:31.617Z",
       "translationStatus": "pending"
     },
     {
@@ -3073,22 +3523,7 @@
       "titleKo": "Zelenskyy warns of potential 'massive' Russian attack before New Year",
       "url": "https://www.euronews.com/2026/12/27/zelenskyy-warns-of-potential-massive-russian-attack-ahead-of-new-year",
       "publishedAt": "2026-12-27T08:14:37.000Z",
-      "collectedAt": "2026-12-27T23:07:33.260Z",
-      "translationStatus": "pending"
-    },
-    {
-      "id": "fbfcd8af142fa9d7",
-      "sourceId": "japantimes",
-      "source": "The Japan Times",
-      "sourceKo": "재팬타임스",
-      "regions": [
-        "asia"
-      ],
-      "titleOriginal": "Organ donations from brain-dead donors hit record high in Japan",
-      "titleKo": "Organ donations from brain-dead donors hit record high in Japan",
-      "url": "https://www.japantimes.co.jp/news/2026/12/27/japan/science-health/japan-organ-donations-record-high",
-      "publishedAt": "2026-12-27T08:02:00.000Z",
-      "collectedAt": "2026-12-27T23:07:37.395Z",
+      "collectedAt": "2026-12-28T02:50:30.181Z",
       "translationStatus": "pending"
     },
     {
@@ -3103,7 +3538,7 @@
       "titleKo": "Fast track: Eurostar gears up for new future with rival Virgin",
       "url": "https://www.theguardian.com/business/2026/dec/27/eurostar-virgin-share-london-depot",
       "publishedAt": "2026-12-27T08:00:45.000Z",
-      "collectedAt": "2026-12-27T23:07:35.878Z",
+      "collectedAt": "2026-12-28T02:50:30.362Z",
       "translationStatus": "pending"
     },
     {
@@ -3118,22 +3553,7 @@
       "titleKo": "Vinyl revival: UK record sales on track to have risen by up to 10% this year",
       "url": "https://www.theguardian.com/music/2026/dec/27/vinyl-revival-uk-record-sales-cds-music-format",
       "publishedAt": "2026-12-27T08:00:45.000Z",
-      "collectedAt": "2026-12-27T23:07:35.878Z",
-      "translationStatus": "pending"
-    },
-    {
-      "id": "e7bb1ffbe5702ff2",
-      "sourceId": "japantimes",
-      "source": "The Japan Times",
-      "sourceKo": "재팬타임스",
-      "regions": [
-        "asia"
-      ],
-      "titleOriginal": "As prices rise, Japanese households rethink how they spend",
-      "titleKo": "As prices rise, Japanese households rethink how they spend",
-      "url": "https://www.japantimes.co.jp/news/2026/12/27/japan/society/japan-household-spending-prices",
-      "publishedAt": "2026-12-27T08:00:00.000Z",
-      "collectedAt": "2026-12-27T23:07:37.395Z",
+      "collectedAt": "2026-12-28T02:50:30.362Z",
       "translationStatus": "pending"
     },
     {
@@ -3148,7 +3568,7 @@
       "titleKo": "能登半島地震3年 深刻な介護の人手不足 石川 奥能登地域",
       "url": "https://news.web.nhk/newsweb/na/nd-20261227de98478",
       "publishedAt": "2026-12-27T07:59:36.000Z",
-      "collectedAt": "2026-12-27T23:07:36.775Z",
+      "collectedAt": "2026-12-28T02:50:31.442Z",
       "translationStatus": "pending"
     },
     {
@@ -3163,7 +3583,7 @@
       "titleKo": "Police use stun grenades and water cannon on Tel Aviv protesters",
       "url": "https://www.bbc.co.uk/news/videos/cqvgge7yl0x4o?at_medium=RSS&at_campaign=rss",
       "publishedAt": "2026-12-27T07:58:57.000Z",
-      "collectedAt": "2026-12-27T23:07:36.274Z",
+      "collectedAt": "2026-12-28T02:50:30.734Z",
       "translationStatus": "pending"
     },
     {
@@ -3178,7 +3598,7 @@
       "titleKo": "동물 케톤 사육에 대한 반발 후 EU에서 임신틀 단계적으로 폐지 예정",
       "url": "https://www.theguardian.com/world/2026/dec/27/pig-farrowing-crates-phased-out-eu-legislation-animals-hens-cages",
       "publishedAt": "2026-12-27T07:00:46.000Z",
-      "collectedAt": "2026-12-27T23:07:35.830Z",
+      "collectedAt": "2026-12-28T02:50:30.311Z",
       "translationStatus": "translated"
     },
     {
@@ -3193,7 +3613,7 @@
       "titleKo": "영국 항공교통관제소장: '99.9%의 시간 동안 문제가 발생하지 않습니다'",
       "url": "https://www.theguardian.com/world/2026/dec/27/uk-air-traffic-control-nats-bosscalls-to-quit-martin-rolfe-caa",
       "publishedAt": "2026-12-27T07:00:44.000Z",
-      "collectedAt": "2026-12-27T23:07:35.878Z",
+      "collectedAt": "2026-12-28T02:50:30.362Z",
       "translationStatus": "translated"
     },
     {
@@ -3208,7 +3628,7 @@
       "titleKo": "Israel strikes civilian homes in Lebanon after senior Hezbollah commander killed in Israeli attack",
       "url": "https://www.euronews.com/2026/12/27/senior-hezbollah-commander-killed-in-israeli-strike-on-lebanon",
       "publishedAt": "2026-12-27T07:00:36.000Z",
-      "collectedAt": "2026-12-27T23:07:33.260Z",
+      "collectedAt": "2026-12-28T02:50:30.181Z",
       "translationStatus": "pending"
     },
     {
@@ -3223,23 +3643,8 @@
       "titleKo": "일본 홋카이도 한 마을에서 화재 발생... 최소 2명 사망",
       "url": "https://abcnews.com/International/wireStory/fire-town-japans-hokkaido-leaves-dead-missing-139192447",
       "publishedAt": "2026-12-27T06:26:33.000Z",
-      "collectedAt": "2026-12-27T23:07:36.710Z",
+      "collectedAt": "2026-12-28T02:50:30.861Z",
       "translationStatus": "translated"
-    },
-    {
-      "id": "048d8bd3f3c615b5",
-      "sourceId": "japantimes",
-      "source": "The Japan Times",
-      "sourceKo": "재팬타임스",
-      "regions": [
-        "asia"
-      ],
-      "titleOriginal": "The Dutertes face a reckoning. Will the Marcos clan be next?",
-      "titleKo": "The Dutertes face a reckoning. Will the Marcos clan be next?",
-      "url": "https://www.japantimes.co.jp/commentary/2026/12/27/world/dutertes-marcos-face-reckonings",
-      "publishedAt": "2026-12-27T06:26:00.000Z",
-      "collectedAt": "2026-12-27T23:07:37.395Z",
-      "translationStatus": "pending"
     },
     {
       "id": "3933171838d69890",
@@ -3253,7 +3658,7 @@
       "titleKo": "시즌 첫 사이클론 퀸즐랜드 향해 북상, 빅토리아와 SA는 파괴적 산불 위험 대비",
       "url": "https://www.theguardian.com/australia-news/2026/dec/27/first-cyclone-of-the-season-heads-for-queensland-as-victoria-and-sa-brace-for-catastrophic-bushfire-danger",
       "publishedAt": "2026-12-27T06:21:25.000Z",
-      "collectedAt": "2026-12-27T23:07:35.830Z",
+      "collectedAt": "2026-12-28T02:50:30.311Z",
       "translationStatus": "translated"
     },
     {
@@ -3268,7 +3673,7 @@
       "titleKo": "폭우와 지진으로 2년 연속 피해, 구마모토 야쓰시로 부흥 기원 떡메치기 대회",
       "url": "https://news.web.nhk/newsweb/na/nd-20261227de98542",
       "publishedAt": "2026-12-27T06:15:00.000Z",
-      "collectedAt": "2026-12-27T23:07:36.775Z",
+      "collectedAt": "2026-12-28T02:50:31.442Z",
       "translationStatus": "translated"
     },
     {
@@ -3283,7 +3688,7 @@
       "titleKo": "교착 상태, 부인, 전쟁 부인: 2026년 국제법이 훼손된 방식",
       "url": "https://www.theguardian.com/news/2026/dec/27/deadlock-denial-disowning-war-international-law-2026",
       "publishedAt": "2026-12-27T06:00:43.000Z",
-      "collectedAt": "2026-12-27T23:07:35.942Z",
+      "collectedAt": "2026-12-28T02:50:30.332Z",
       "translationStatus": "translated"
     },
     {
@@ -3298,7 +3703,7 @@
       "titleKo": "최신 뉴스 브리핑 | 2026년 12월 27일 - 오전",
       "url": "https://www.euronews.com/video/2026/12/27/latest-news-bulletin-december-27th-2026-morning",
       "publishedAt": "2026-12-27T06:00:32.000Z",
-      "collectedAt": "2026-12-27T23:07:33.260Z",
+      "collectedAt": "2026-12-28T02:50:30.181Z",
       "translationStatus": "translated"
     },
     {
@@ -3313,7 +3718,7 @@
       "titleKo": "헤즈볼라, 베이루트 인근 이스라엘 공습으로 최고 지휘관 사망했다고 밝혀",
       "url": "https://www.theguardian.com/world/2026/dec/26/israel-hits-military-target-near-beirut-in-worst-breach-of-june-ceasefire",
       "publishedAt": "2026-12-27T05:40:00.000Z",
-      "collectedAt": "2026-12-27T23:07:35.942Z",
+      "collectedAt": "2026-12-28T02:50:30.332Z",
       "translationStatus": "translated"
     },
     {
@@ -3328,53 +3733,8 @@
       "titleKo": "카자흐스탄 1GW 데이터센터 밸리 프로젝트, 에너지 및 환경 우려 속 추진",
       "url": "https://www.euronews.com/2026/12/27/kazakhstans-1-gw-data-center-valley-project-moves-forward-amid-energy-and-environmental-co",
       "publishedAt": "2026-12-27T05:15:30.000Z",
-      "collectedAt": "2026-12-27T23:07:33.260Z",
+      "collectedAt": "2026-12-28T02:50:30.181Z",
       "translationStatus": "translated"
-    },
-    {
-      "id": "d7559062e5af7354",
-      "sourceId": "guardian",
-      "source": "The Guardian",
-      "sourceKo": "가디언",
-      "regions": [
-        "world"
-      ],
-      "titleOriginal": "Up to $88 a swim: Victorian council latest to consider closing or scaling back public pools over cost",
-      "titleKo": "수영 한 번에 최대 88달러: 빅토리아주 지방의회, 비용 문제로 공공 수영장 폐쇄 또는 축소 검토",
-      "url": "https://www.theguardian.com/australia-news/2026/dec/27/up-to-88-per-swim-victorian-council-latest-to-consider-closing-or-scaling-back-public-pools-over-cost",
-      "publishedAt": "2026-12-27T05:12:28.000Z",
-      "collectedAt": "2026-12-27T23:07:35.830Z",
-      "translationStatus": "translated"
-    },
-    {
-      "id": "a1613944aec3f58f",
-      "sourceId": "japantimes",
-      "source": "The Japan Times",
-      "sourceKo": "재팬타임스",
-      "regions": [
-        "asia"
-      ],
-      "titleOriginal": "Japan automakers to roll out AI-powered driving systems",
-      "titleKo": "일본 완성차 업체들, AI 기반 주행 시스템 선보인다",
-      "url": "https://www.japantimes.co.jp/business/2026/12/27/companies/japan-carmakers-ai-driving-systems",
-      "publishedAt": "2026-12-27T05:10:00.000Z",
-      "collectedAt": "2026-12-27T23:07:37.395Z",
-      "translationStatus": "translated"
-    },
-    {
-      "id": "10dd5a5db21abdd3",
-      "sourceId": "japantimes",
-      "source": "The Japan Times",
-      "sourceKo": "재팬타임스",
-      "regions": [
-        "asia"
-      ],
-      "titleOriginal": "Japan to examine AI use in suicide prevention",
-      "titleKo": "Japan to examine AI use in suicide prevention",
-      "url": "https://www.japantimes.co.jp/news/2026/12/27/japan/japan-ai-use-suicide-prevention",
-      "publishedAt": "2026-12-27T05:09:00.000Z",
-      "collectedAt": "2026-12-27T23:07:37.395Z",
-      "translationStatus": "pending"
     },
     {
       "id": "8e32fab7cca8df67",
@@ -3388,83 +3748,8 @@
       "titleKo": "이스라엘, 공습으로 헤즈볼라 참모총장 겨냥했다고 밝혀",
       "url": "https://www.cbsnews.com/news/israel-strike-targets-hezbollah-chief-bilal-abu-issa",
       "publishedAt": "2026-12-27T04:50:12.000Z",
-      "collectedAt": "2026-12-27T23:07:36.451Z",
+      "collectedAt": "2026-12-28T02:50:30.898Z",
       "translationStatus": "translated"
-    },
-    {
-      "id": "8af847d37026a669",
-      "sourceId": "guardian",
-      "source": "The Guardian",
-      "sourceKo": "가디언",
-      "regions": [
-        "world"
-      ],
-      "titleOriginal": "Bunnings warns all online customers they may have been affected in cyber-attack",
-      "titleKo": "번닝스, 모든 온라인 고객에게 사이버 공격 피해 가능성 경고",
-      "url": "https://www.theguardian.com/australia-news/2026/dec/27/electrolux-online-payments-restored-on-australian-websites-after-malicious-script-discovered-in-cyber-attack",
-      "publishedAt": "2026-12-27T04:26:39.000Z",
-      "collectedAt": "2026-12-27T23:07:35.830Z",
-      "translationStatus": "translated"
-    },
-    {
-      "id": "094e2d14672ffba0",
-      "sourceId": "japantimes",
-      "source": "The Japan Times",
-      "sourceKo": "재팬타임스",
-      "regions": [
-        "asia"
-      ],
-      "titleOriginal": "Mizuho seeks to bring more U.S. stock deals to Japan households",
-      "titleKo": "Mizuho seeks to bring more U.S. stock deals to Japan households",
-      "url": "https://www.japantimes.co.jp/business/2026/12/27/companies/mizuho-securities-us-stock-deals-japan",
-      "publishedAt": "2026-12-27T04:14:00.000Z",
-      "collectedAt": "2026-12-27T23:07:37.395Z",
-      "translationStatus": "pending"
-    },
-    {
-      "id": "514c5b4e21823f6f",
-      "sourceId": "japantimes",
-      "source": "The Japan Times",
-      "sourceKo": "재팬타임스",
-      "regions": [
-        "asia"
-      ],
-      "titleOriginal": "The best year-end gifts for the world’s poorest children",
-      "titleKo": "The best year-end gifts for the world’s poorest children",
-      "url": "https://www.japantimes.co.jp/commentary/2026/12/27/world/gifts-worlds-poorest-children",
-      "publishedAt": "2026-12-27T03:11:00.000Z",
-      "collectedAt": "2026-12-27T23:07:37.395Z",
-      "translationStatus": "pending"
-    },
-    {
-      "id": "d376273fa463a8e4",
-      "sourceId": "japantimes",
-      "source": "The Japan Times",
-      "sourceKo": "재팬타임스",
-      "regions": [
-        "asia"
-      ],
-      "titleOriginal": "Trumpian turmoil will continue into 2027",
-      "titleKo": "Trumpian turmoil will continue into 2027",
-      "url": "https://www.japantimes.co.jp/commentary/2026/12/27/world/trump-turmoil-continue",
-      "publishedAt": "2026-12-27T03:06:00.000Z",
-      "collectedAt": "2026-12-27T23:07:37.395Z",
-      "translationStatus": "pending"
-    },
-    {
-      "id": "9dd8c38b788e4d4f",
-      "sourceId": "japantimes",
-      "source": "The Japan Times",
-      "sourceKo": "재팬타임스",
-      "regions": [
-        "asia"
-      ],
-      "titleOriginal": "Yayoi Kusama was in a league of her own. Who comes next?",
-      "titleKo": "Yayoi Kusama was in a league of her own. Who comes next?",
-      "url": "https://www.japantimes.co.jp/culture/2026/12/27/art/art-in-japan-2026-yayoi-kusama-mariko-mori",
-      "publishedAt": "2026-12-27T03:02:00.000Z",
-      "collectedAt": "2026-12-27T23:07:37.395Z",
-      "translationStatus": "pending"
     },
     {
       "id": "36ef00faa1f186e8",
@@ -3478,23 +3763,8 @@
       "titleKo": "휴전 종료 후 러시아가 미사일로 키이우를 공격했다고 시장이 밝혀",
       "url": "https://www.cbsnews.com/news/russia-ukraine-christmas-ceasefire-ends-attacks",
       "publishedAt": "2026-12-27T02:05:49.000Z",
-      "collectedAt": "2026-12-27T23:07:36.451Z",
+      "collectedAt": "2026-12-28T02:50:30.898Z",
       "translationStatus": "translated"
-    },
-    {
-      "id": "f6a085ff7044d0ec",
-      "sourceId": "japantimes",
-      "source": "The Japan Times",
-      "sourceKo": "재팬타임스",
-      "regions": [
-        "asia"
-      ],
-      "titleOriginal": "Japan agrees to 57% spending hike for hosting U.S. troops",
-      "titleKo": "Japan agrees to 57% spending hike for hosting U.S. troops",
-      "url": "https://www.japantimes.co.jp/news/2026/12/27/japan/politics/us-japan-host-nation-support-troops",
-      "publishedAt": "2026-12-27T01:55:00.000Z",
-      "collectedAt": "2026-12-27T23:07:37.395Z",
-      "translationStatus": "pending"
     },
     {
       "id": "ce7e4b2b13868ea1",
@@ -3508,68 +3778,8 @@
       "titleKo": "도미니카공화국, 쿠바행 선박에서 디젤 7만 갈론 압수",
       "url": "https://abcnews.com/International/wireStory/dominican-republic-seizes-70000-gallons-diesel-ship-headed-139190524",
       "publishedAt": "2026-12-27T01:54:14.000Z",
-      "collectedAt": "2026-12-27T23:07:36.709Z",
+      "collectedAt": "2026-12-28T02:50:30.861Z",
       "translationStatus": "translated"
-    },
-    {
-      "id": "2d9b0b337451a2af",
-      "sourceId": "japantimes",
-      "source": "The Japan Times",
-      "sourceKo": "재팬타임스",
-      "regions": [
-        "asia"
-      ],
-      "titleOriginal": "Japanese power and city gas companies to slash rates in January",
-      "titleKo": "Japanese power and city gas companies to slash rates in January",
-      "url": "https://www.japantimes.co.jp/business/2026/12/27/companies/japan-power-gas-rates-down-january",
-      "publishedAt": "2026-12-27T01:41:00.000Z",
-      "collectedAt": "2026-12-27T23:07:37.395Z",
-      "translationStatus": "pending"
-    },
-    {
-      "id": "49e0ed0e150657b3",
-      "sourceId": "japantimes",
-      "source": "The Japan Times",
-      "sourceKo": "재팬타임스",
-      "regions": [
-        "asia"
-      ],
-      "titleOriginal": "Takaichi sticks to ‘proactive’ fiscal policy ahead of LDP presidential race",
-      "titleKo": "Takaichi sticks to ‘proactive’ fiscal policy ahead of LDP presidential race",
-      "url": "https://www.japantimes.co.jp/business/2026/12/27/economy/japan-pm-takaichi-fiscal-policy",
-      "publishedAt": "2026-12-27T01:33:00.000Z",
-      "collectedAt": "2026-12-27T23:07:37.395Z",
-      "translationStatus": "pending"
-    },
-    {
-      "id": "8eddc554a03de774",
-      "sourceId": "japantimes",
-      "source": "The Japan Times",
-      "sourceKo": "재팬타임스",
-      "regions": [
-        "asia"
-      ],
-      "titleOriginal": "Illinois dominates North Carolina to win Duke’s Mayo Bowl",
-      "titleKo": "일리노이, 노스캐롤라이나 압도하며 듀크스 마요 볼 승리",
-      "url": "https://www.japantimes.co.jp/sports/2026/12/27/more-sports/dukes-mayo-bowl-illinois",
-      "publishedAt": "2026-12-27T01:21:00.000Z",
-      "collectedAt": "2026-12-27T23:07:37.395Z",
-      "translationStatus": "translated"
-    },
-    {
-      "id": "3ef5eb30b8d91a54",
-      "sourceId": "japantimes",
-      "source": "The Japan Times",
-      "sourceKo": "재팬타임스",
-      "regions": [
-        "asia"
-      ],
-      "titleOriginal": "Thousands rally against Israel’s new government, sparking clashes with police",
-      "titleKo": "Thousands rally against Israel’s new government, sparking clashes with police",
-      "url": "https://www.japantimes.co.jp/news/2026/12/27/world/politics/israel-government-rally-clashes",
-      "publishedAt": "2026-12-27T01:12:00.000Z",
-      "collectedAt": "2026-12-27T23:07:37.395Z",
-      "translationStatus": "pending"
     },
     {
       "id": "18cff2356fa4dc66",
@@ -3583,7 +3793,7 @@
       "titleKo": "Party people - Nigerians find ways to enjoy 'Detty December' despite economic woes",
       "url": "https://www.bbc.co.uk/news/articles/c98rrdk7p86yo?at_medium=RSS&at_campaign=rss",
       "publishedAt": "2026-12-27T00:03:03.000Z",
-      "collectedAt": "2026-12-27T23:07:36.274Z",
+      "collectedAt": "2026-12-28T02:50:30.734Z",
       "translationStatus": "pending"
     },
     {
@@ -3598,7 +3808,7 @@
       "titleKo": "약물 과다 복용 당사자를 장기적으로 지원하는 새로운 시도 시작돼",
       "url": "https://news.web.nhk/newsweb/na/nd-20261226de98304",
       "publishedAt": "2026-12-26T23:37:00.000Z",
-      "collectedAt": "2026-12-27T23:07:36.775Z",
+      "collectedAt": "2026-12-28T02:50:31.442Z",
       "translationStatus": "translated"
     },
     {
@@ -3613,23 +3823,8 @@
       "titleKo": "12/26: CBS Weekend News",
       "url": "https://www.cbsnews.com/video/122626-cbs-weekend-news",
       "publishedAt": "2026-12-26T23:30:00.000Z",
-      "collectedAt": "2026-12-27T23:07:36.451Z",
+      "collectedAt": "2026-12-28T02:50:30.898Z",
       "translationStatus": "pending"
-    },
-    {
-      "id": "a7781e59beac5a94",
-      "sourceId": "nhk",
-      "source": "NHK",
-      "sourceKo": "NHK",
-      "regions": [
-        "world"
-      ],
-      "titleOriginal": "JR横須賀線 運転再開 大船～逗子",
-      "titleKo": "JR 요코스카선 운행 재개… 오후나~즈시",
-      "url": "https://news.web.nhk/newsweb/na/nd-20261227de98389",
-      "publishedAt": "2026-12-26T23:17:42.000Z",
-      "collectedAt": "2026-12-27T23:07:36.775Z",
-      "translationStatus": "translated"
     },
     {
       "id": "dff1cb4fd61765e3",
@@ -3643,7 +3838,7 @@
       "titleKo": "이시카와 노토 관광객 지진 전의 60%… 와쿠라 온천은 온천가 매력 향상 모색",
       "url": "https://news.web.nhk/newsweb/na/nd-20261227de98371",
       "publishedAt": "2026-12-26T23:13:00.000Z",
-      "collectedAt": "2026-12-27T23:07:36.775Z",
+      "collectedAt": "2026-12-28T02:50:31.442Z",
       "translationStatus": "translated"
     },
     {
@@ -3658,7 +3853,7 @@
       "titleKo": "Watch: Korean food is disappearing across the country - the BBC cooks some to find out why",
       "url": "https://www.bbc.co.uk/news/videos/c62kkdd52l3go?at_medium=RSS&at_campaign=rss",
       "publishedAt": "2026-12-26T23:06:43.000Z",
-      "collectedAt": "2026-12-27T23:07:36.274Z",
+      "collectedAt": "2026-12-28T02:50:30.734Z",
       "translationStatus": "pending"
     },
     {
@@ -3673,7 +3868,7 @@
       "titleKo": "Three people die in ICE custody in December, marking grim record",
       "url": "https://www.theguardian.com/us-news/2026/dec/26/ice-custody-three-people-die-four-days",
       "publishedAt": "2026-12-26T22:44:23.000Z",
-      "collectedAt": "2026-12-27T23:07:35.853Z",
+      "collectedAt": "2026-12-28T02:50:30.351Z",
       "translationStatus": "pending"
     },
     {
@@ -3688,7 +3883,7 @@
       "titleKo": "WATCH: Countdown to 2027 begins in earnest",
       "url": "https://abcnews.com/video/139184752",
       "publishedAt": "2026-12-26T21:24:59.000Z",
-      "collectedAt": "2026-12-27T23:07:36.729Z",
+      "collectedAt": "2026-12-28T02:50:30.837Z",
       "translationStatus": "pending"
     },
     {
@@ -3703,23 +3898,8 @@
       "titleKo": "후쿠오카현 의회, 하라구치 의원과 마쓰모토 의원에 대한 사직 권고 결의안 제출 예정",
       "url": "https://news.web.nhk/newsweb/na/nd-20261227de98336",
       "publishedAt": "2026-12-26T21:06:00.000Z",
-      "collectedAt": "2026-12-27T23:07:36.817Z",
+      "collectedAt": "2026-12-28T02:50:31.435Z",
       "translationStatus": "translated"
-    },
-    {
-      "id": "15fd9118a29e328d",
-      "sourceId": "bbc",
-      "source": "BBC News",
-      "sourceKo": "BBC",
-      "regions": [
-        "world"
-      ],
-      "titleOriginal": "Crowd crush kills 21 people waiting for food and Christmas gifts in Nigeria",
-      "titleKo": "Crowd crush kills 21 people waiting for food and Christmas gifts in Nigeria",
-      "url": "https://www.bbc.co.uk/news/articles/cwp883p2qeg5o?at_medium=RSS&at_campaign=rss",
-      "publishedAt": "2026-12-26T20:45:16.000Z",
-      "collectedAt": "2026-12-27T23:07:36.274Z",
-      "translationStatus": "pending"
     },
     {
       "id": "cac55669528b800c",
@@ -3733,7 +3913,7 @@
       "titleKo": "Germany deports Syrian mother, child stuck at Munich Airport for weeks",
       "url": "https://www.dw.com/en/germany-deports-syrian-mother-child-stuck-at-munich-airport-for-weeks/a-80298655?maca=en-rss-en-ger-1023-rdf",
       "publishedAt": "2026-12-26T20:30:00.000Z",
-      "collectedAt": "2026-12-27T23:07:36.259Z",
+      "collectedAt": "2026-12-28T02:50:30.709Z",
       "translationStatus": "pending"
     },
     {
@@ -3748,7 +3928,7 @@
       "titleKo": "젤렌스키 대통령 \"러시아, 대규모 공격 준비 중\"",
       "url": "https://news.web.nhk/newsweb/na/nd-20261227de98359",
       "publishedAt": "2026-12-26T20:09:00.000Z",
-      "collectedAt": "2026-12-27T23:07:36.821Z",
+      "collectedAt": "2026-12-28T02:50:31.429Z",
       "translationStatus": "translated"
     },
     {
@@ -3763,7 +3943,7 @@
       "titleKo": "Cuba needs change, but not at \"too high\" a cost, Cuban journalist says",
       "url": "https://www.cbsnews.com/news/cubans-worry-food-healthcare-us-conflict",
       "publishedAt": "2026-12-26T20:01:47.000Z",
-      "collectedAt": "2026-12-27T23:07:36.451Z",
+      "collectedAt": "2026-12-28T02:50:30.898Z",
       "translationStatus": "pending"
     },
     {
@@ -3778,7 +3958,7 @@
       "titleKo": "French candidate Teddy Riner holds first major rally in Guadeloupe amid poll struggles",
       "url": "https://www.euronews.com/2026/12/26/french-candidate-teddy-riner-holds-first-major-rally-in-guadeloupe-amid-poll-struggles",
       "publishedAt": "2026-12-26T19:36:14.000Z",
-      "collectedAt": "2026-12-27T23:07:33.260Z",
+      "collectedAt": "2026-12-28T02:50:30.181Z",
       "translationStatus": "pending"
     },
     {
@@ -3793,7 +3973,7 @@
       "titleKo": "Turkey put Hamas chief under protection over Israel assassination fears, Palestinian official tells BBC",
       "url": "https://www.bbc.co.uk/news/articles/crz99gl7dpdzo?at_medium=RSS&at_campaign=rss",
       "publishedAt": "2026-12-26T19:03:59.000Z",
-      "collectedAt": "2026-12-27T23:07:36.274Z",
+      "collectedAt": "2026-12-28T02:50:30.734Z",
       "translationStatus": "pending"
     },
     {
@@ -3808,7 +3988,7 @@
       "titleKo": "Mada Masr case puts press freedom on trial in Egypt",
       "url": "https://www.dw.com/en/mada-masr-case-puts-press-freedom-on-trial-in-egypt/a-80285705?maca=en-rss-en-world-4025-rdf",
       "publishedAt": "2026-12-26T18:59:00.000Z",
-      "collectedAt": "2026-12-27T23:07:35.753Z",
+      "collectedAt": "2026-12-28T02:50:30.232Z",
       "translationStatus": "pending"
     },
     {
@@ -3823,7 +4003,7 @@
       "titleKo": "민주당, 법무부에 추가 엡스타인 문건 공개 압박 강화",
       "url": "https://www.theguardian.com/us-news/2026/dec/26/democrats-doj-epstein-documents",
       "publishedAt": "2026-12-26T17:24:42.000Z",
-      "collectedAt": "2026-12-27T23:07:35.853Z",
+      "collectedAt": "2026-12-28T02:50:30.351Z",
       "translationStatus": "translated"
     },
     {
@@ -3838,7 +4018,7 @@
       "titleKo": "영상: 2027년 최대 여행 트렌드",
       "url": "https://abcnews.com/video/139184755",
       "publishedAt": "2026-12-26T17:22:01.000Z",
-      "collectedAt": "2026-12-27T23:07:36.729Z",
+      "collectedAt": "2026-12-28T02:50:30.837Z",
       "translationStatus": "translated"
     },
     {
@@ -3853,7 +4033,7 @@
       "titleKo": "영상: 2026년 주요 대중문화 순간들 되돌아보기",
       "url": "https://abcnews.com/video/139184757",
       "publishedAt": "2026-12-26T17:20:03.000Z",
-      "collectedAt": "2026-12-27T23:07:36.729Z",
+      "collectedAt": "2026-12-28T02:50:30.837Z",
       "translationStatus": "translated"
     },
     {
@@ -3868,7 +4048,7 @@
       "titleKo": "영상: 루이빌과 올랜도의 장관을 이룬 홀리데이 조명 쇼",
       "url": "https://abcnews.com/video/139184759",
       "publishedAt": "2026-12-26T17:19:49.000Z",
-      "collectedAt": "2026-12-27T23:07:36.729Z",
+      "collectedAt": "2026-12-28T02:50:30.837Z",
       "translationStatus": "translated"
     },
     {
@@ -3883,7 +4063,7 @@
       "titleKo": "나이지리아 크리스마스 식량 배급 중 두 번째 압사 사고로 여성 20명 사망",
       "url": "https://abcnews.com/International/wireStory/20-women-killed-nigeria-stampede-christmas-food-distribution-139186059",
       "publishedAt": "2026-12-26T17:03:51.000Z",
-      "collectedAt": "2026-12-27T23:07:36.710Z",
+      "collectedAt": "2026-12-28T02:50:30.861Z",
       "translationStatus": "translated"
     },
     {
@@ -3898,7 +4078,7 @@
       "titleKo": "분주한 비버들이 홍수로부터 런던 지하철역을 구하다",
       "url": "https://www.cbsnews.com/video/busy-beavers-protect-a-london-tube-station-from-floodwaters",
       "publishedAt": "2026-12-26T17:03:24.000Z",
-      "collectedAt": "2026-12-27T23:07:36.451Z",
+      "collectedAt": "2026-12-28T02:50:30.898Z",
       "translationStatus": "translated"
     },
     {
@@ -3913,7 +4093,7 @@
       "titleKo": "브라질 요양원 화재로 14명 사망",
       "url": "https://abcnews.com/International/wireStory/fire-brazilian-retirement-home-kills-14-people-139186393",
       "publishedAt": "2026-12-26T17:02:36.000Z",
-      "collectedAt": "2026-12-27T23:07:36.710Z",
+      "collectedAt": "2026-12-28T02:50:30.861Z",
       "translationStatus": "translated"
     },
     {
@@ -3928,7 +4108,7 @@
       "titleKo": "최신 뉴스 브리핑 | 2026년 12월 26일 저녁",
       "url": "https://www.euronews.com/video/2026/12/26/latest-news-bulletin-december-26th-2026-evening",
       "publishedAt": "2026-12-26T17:00:26.000Z",
-      "collectedAt": "2026-12-27T23:07:33.260Z",
+      "collectedAt": "2026-12-28T02:50:30.181Z",
       "translationStatus": "translated"
     },
     {
@@ -3943,7 +4123,7 @@
       "titleKo": "여우 사냥은 영국의 논란이 되는 크리스마스 이후 전통이다",
       "url": "https://abcnews.com/International/wireStory/fox-hunts-contentious-post-christmas-tradition-britain-139187838",
       "publishedAt": "2026-12-26T16:50:29.000Z",
-      "collectedAt": "2026-12-27T23:07:36.710Z",
+      "collectedAt": "2026-12-28T02:50:30.861Z",
       "translationStatus": "translated"
     },
     {
@@ -3958,7 +4138,7 @@
       "titleKo": "Finland accuses Russia of new airspace violation, days after shooting down suspected missile",
       "url": "https://www.bbc.co.uk/news/articles/cmq55l7xl5qpo?at_medium=RSS&at_campaign=rss",
       "publishedAt": "2026-12-26T16:48:08.000Z",
-      "collectedAt": "2026-12-27T23:07:36.274Z",
+      "collectedAt": "2026-12-28T02:50:30.734Z",
       "translationStatus": "pending"
     },
     {
@@ -3973,7 +4153,7 @@
       "titleKo": "Houthi drone strike reportedly kills seven at school in Yemeni city of Taiz",
       "url": "https://www.theguardian.com/world/2026/dec/26/houthi-drone-strike-reportedly-kills-seven-at-school-in-yemeni-city-of-taiz",
       "publishedAt": "2026-12-26T16:23:08.000Z",
-      "collectedAt": "2026-12-27T23:07:35.942Z",
+      "collectedAt": "2026-12-28T02:50:30.332Z",
       "translationStatus": "pending"
     },
     {
@@ -3988,7 +4168,7 @@
       "titleKo": "20 women killed in Nigeria stampede during Christmas food distribution",
       "url": "https://www.cbsnews.com/news/women-killed-second-nigeria-stampede-christmas-food-distribution",
       "publishedAt": "2026-12-26T16:20:44.000Z",
-      "collectedAt": "2026-12-27T23:07:36.451Z",
+      "collectedAt": "2026-12-28T02:50:30.898Z",
       "translationStatus": "pending"
     },
     {
@@ -4003,7 +4183,7 @@
       "titleKo": "Unrest grows in Bangladesh border town ahead of Sheikh Hasina's planned return",
       "url": "https://www.bbc.co.uk/news/articles/cqrkk011ggjno?at_medium=RSS&at_campaign=rss",
       "publishedAt": "2026-12-26T16:14:23.000Z",
-      "collectedAt": "2026-12-27T23:07:36.274Z",
+      "collectedAt": "2026-12-28T02:50:30.734Z",
       "translationStatus": "pending"
     },
     {
@@ -4018,7 +4198,7 @@
       "titleKo": "The biggest headlines from 2026",
       "url": "https://www.cbsnews.com/video/the-biggest-headlines-from-2026",
       "publishedAt": "2026-12-26T16:07:13.000Z",
-      "collectedAt": "2026-12-27T23:07:36.451Z",
+      "collectedAt": "2026-12-28T02:50:30.898Z",
       "translationStatus": "pending"
     },
     {
@@ -4033,7 +4213,7 @@
       "titleKo": "Russians snap up new homes built on Ukraine 'graveyard'",
       "url": "https://www.dw.com/en/russians-snap-up-new-homes-built-on-ukraine-graveyard/a-78360176?maca=en-rss-en-world-4025-rdf",
       "publishedAt": "2026-12-26T16:03:00.000Z",
-      "collectedAt": "2026-12-27T23:07:35.753Z",
+      "collectedAt": "2026-12-28T02:50:30.232Z",
       "translationStatus": "pending"
     },
     {
@@ -4048,7 +4228,7 @@
       "titleKo": "Drugs are a drain on Britain’s economy. Politicians must tackle the issue head on",
       "url": "https://www.theguardian.com/business/2026/dec/26/drugs-britain-economy-burnham-10-year-plan",
       "publishedAt": "2026-12-26T16:00:26.000Z",
-      "collectedAt": "2026-12-27T23:07:35.878Z",
+      "collectedAt": "2026-12-28T02:50:30.362Z",
       "translationStatus": "pending"
     },
     {
@@ -4063,7 +4243,7 @@
       "titleKo": "The year the big tech backlash got real",
       "url": "https://www.theguardian.com/technology/2026/dec/26/the-year-the-big-tech-backlash-got-real",
       "publishedAt": "2026-12-26T16:00:26.000Z",
-      "collectedAt": "2026-12-27T23:07:36.037Z",
+      "collectedAt": "2026-12-28T02:50:30.382Z",
       "translationStatus": "pending"
     },
     {
@@ -4078,7 +4258,7 @@
       "titleKo": "Trump says he&#039;ll sign bill restricting chip exports to China; Pentagon weighs action in Cuba",
       "url": "https://www.cbsnews.com/video/trump-says-hell-sign-bill-restricting-chip-exports-to-china-pentagon-weighs-action-in-cuba",
       "publishedAt": "2026-12-26T15:50:00.000Z",
-      "collectedAt": "2026-12-27T23:07:36.451Z",
+      "collectedAt": "2026-12-28T02:50:30.898Z",
       "translationStatus": "pending"
     },
     {
@@ -4093,37 +4273,7 @@
       "titleKo": "Fact check: Did you fall for these viral fakes in 2026?",
       "url": "https://www.dw.com/en/fact-check-did-you-fall-for-these-viral-fakes-in-2026/a-80270048?maca=en-rss-en-world-4025-rdf",
       "publishedAt": "2026-12-26T15:50:00.000Z",
-      "collectedAt": "2026-12-27T23:07:35.753Z",
-      "translationStatus": "pending"
-    },
-    {
-      "id": "6ca0428b64206bac",
-      "sourceId": "cbsnews",
-      "source": "CBS News",
-      "sourceKo": "CBS뉴스",
-      "regions": [
-        "world"
-      ],
-      "titleOriginal": "Russia resumes strikes on Ukraine as holiday truce ends",
-      "titleKo": "Russia resumes strikes on Ukraine as holiday truce ends",
-      "url": "https://www.cbsnews.com/video/russia-resumes-strikes-on-ukraine-as-holiday-truce-ends",
-      "publishedAt": "2026-12-26T15:43:00.000Z",
-      "collectedAt": "2026-12-27T23:07:36.451Z",
-      "translationStatus": "pending"
-    },
-    {
-      "id": "86225eaa2d98c1ed",
-      "sourceId": "bbc",
-      "source": "BBC News",
-      "sourceKo": "BBC",
-      "regions": [
-        "world"
-      ],
-      "titleOriginal": "Boko Haram kills 56 Chad soldiers near Niger border, army says",
-      "titleKo": "Boko Haram kills 56 Chad soldiers near Niger border, army says",
-      "url": "https://www.bbc.co.uk/news/articles/cm700e9dg8xwo?at_medium=RSS&at_campaign=rss",
-      "publishedAt": "2026-12-26T15:19:58.000Z",
-      "collectedAt": "2026-12-27T23:07:36.274Z",
+      "collectedAt": "2026-12-28T02:50:30.232Z",
       "translationStatus": "pending"
     },
     {
@@ -4138,7 +4288,7 @@
       "titleKo": "상수도 개선 지연으로 잉글랜드와 웨일스의 신규 주택 6만 7천 가구 공급 차질, 조사 결과 나와",
       "url": "https://www.theguardian.com/society/2026/dec/26/water-infrastructure-upgrade-delays-holding-up-67000-new-homes-england-survey-finds",
       "publishedAt": "2026-12-26T15:15:50.000Z",
-      "collectedAt": "2026-12-27T23:07:35.878Z",
+      "collectedAt": "2026-12-28T02:50:30.362Z",
       "translationStatus": "translated"
     },
     {
@@ -4153,7 +4303,7 @@
       "titleKo": "Massive missions and family play-alongs: 15 great games to binge on into next year",
       "url": "https://www.theguardian.com/games/2026/dec/26/games-for-christmas-best-of-2026-for-family-massive-missions",
       "publishedAt": "2026-12-26T15:00:25.000Z",
-      "collectedAt": "2026-12-27T23:07:36.037Z",
+      "collectedAt": "2026-12-28T02:50:30.383Z",
       "translationStatus": "pending"
     },
     {
@@ -4168,22 +4318,7 @@
       "titleKo": "WATCH: Smart money moves for 2027",
       "url": "https://abcnews.com/video/139184760",
       "publishedAt": "2026-12-26T14:54:16.000Z",
-      "collectedAt": "2026-12-27T23:07:36.729Z",
-      "translationStatus": "pending"
-    },
-    {
-      "id": "7cab4a85bec31f99",
-      "sourceId": "cbsnews",
-      "source": "CBS News",
-      "sourceKo": "CBS뉴스",
-      "regions": [
-        "world"
-      ],
-      "titleOriginal": "12/26: CBS Saturday Morning",
-      "titleKo": "12/26: CBS Saturday Morning",
-      "url": "https://www.cbsnews.com/video/122626-cbs-saturday-morning",
-      "publishedAt": "2026-12-26T14:00:00.000Z",
-      "collectedAt": "2026-12-27T23:07:36.451Z",
+      "collectedAt": "2026-12-28T02:50:30.837Z",
       "translationStatus": "pending"
     },
     {
@@ -4198,7 +4333,7 @@
       "titleKo": "북한 김정은, 관광 드라이브 일환으로 스키장 개장",
       "url": "https://www.dw.com/en/north-korea-s-kim-opens-ski-resort-in-tourism-drive/a-80297900?maca=en-rss-en-world-4025-rdf",
       "publishedAt": "2026-12-26T13:47:00.000Z",
-      "collectedAt": "2026-12-27T23:07:35.753Z",
+      "collectedAt": "2026-12-28T02:50:30.232Z",
       "translationStatus": "translated"
     },
     {
@@ -4213,7 +4348,7 @@
       "titleKo": "일본, 미군 주둔 비용 분담금 57% 인상에 원칙적으로 합의",
       "url": "https://www.euronews.com/2026/12/26/japan-agrees-in-principle-to-raise-us-troop-hosting-payments-by-57",
       "publishedAt": "2026-12-26T13:34:44.000Z",
-      "collectedAt": "2026-12-27T23:07:33.260Z",
+      "collectedAt": "2026-12-28T02:50:30.181Z",
       "translationStatus": "translated"
     },
     {
@@ -4228,7 +4363,7 @@
       "titleKo": "보코하람의 공격으로 차드 군인 56명 사망, 145명 부상",
       "url": "https://www.euronews.com/2026/12/26/boko-haram-attack-killed-56-chadian-soldiers-145-wounded",
       "publishedAt": "2026-12-26T13:09:31.000Z",
-      "collectedAt": "2026-12-27T23:07:33.260Z",
+      "collectedAt": "2026-12-28T02:50:30.181Z",
       "translationStatus": "translated"
     },
     {
@@ -4243,7 +4378,7 @@
       "titleKo": "\"그들은 증오를 뿜어낸다\": 모스크 공격과 이슬람 혐오 협박에 불안에 떠는 텍사스 무슬림들",
       "url": "https://www.theguardian.com/us-news/2026/dec/26/texas-muslims-islamphobia",
       "publishedAt": "2026-12-26T13:00:24.000Z",
-      "collectedAt": "2026-12-27T23:07:35.853Z",
+      "collectedAt": "2026-12-28T02:50:30.351Z",
       "translationStatus": "translated"
     },
     {
@@ -4258,7 +4393,7 @@
       "titleKo": "AI가 그렇게 좋다면, 왜 아무도 쓰지 않을까? | 에두아르도 포터",
       "url": "https://www.theguardian.com/technology/2026/dec/26/artificial-intelligence-economy",
       "publishedAt": "2026-12-26T13:00:23.000Z",
-      "collectedAt": "2026-12-27T23:07:35.878Z",
+      "collectedAt": "2026-12-28T02:50:30.362Z",
       "translationStatus": "translated"
     },
     {
@@ -4273,7 +4408,7 @@
       "titleKo": "보코하람의 공격으로 차드 군인 56명 사망… 민병대원 약 200명도 숨져",
       "url": "https://abcnews.com/International/wireStory/attack-boko-haram-killed-56-chadian-soldiers-200-139184059",
       "publishedAt": "2026-12-26T12:22:02.000Z",
-      "collectedAt": "2026-12-27T23:07:36.710Z",
+      "collectedAt": "2026-12-28T02:50:30.861Z",
       "translationStatus": "translated"
     },
     {
@@ -4288,7 +4423,7 @@
       "titleKo": "휴전 종료 후 러시아, 키이우 타격… 핀란드, 러시아 영공 침범 의혹 조사",
       "url": "https://abcnews.com/International/wireStory/russia-hits-kyiv-after-christmas-truce-ends-finland-139184061",
       "publishedAt": "2026-12-26T12:11:00.000Z",
-      "collectedAt": "2026-12-27T23:07:36.710Z",
+      "collectedAt": "2026-12-28T02:50:30.861Z",
       "translationStatus": "translated"
     },
     {
@@ -4303,7 +4438,7 @@
       "titleKo": "콩고 에볼라 발병 사망자 7,000명 넘어",
       "url": "https://abcnews.com/International/wireStory/death-toll-congos-ebola-outbreak-surpasses-7000-people-139184347",
       "publishedAt": "2026-12-26T12:10:38.000Z",
-      "collectedAt": "2026-12-27T23:07:36.710Z",
+      "collectedAt": "2026-12-28T02:50:30.861Z",
       "translationStatus": "translated"
     },
     {
@@ -4318,7 +4453,7 @@
       "titleKo": "올해의 헛발질? 키어 – 우리의 2026 대안 정치 시상식 | 존 크레이스",
       "url": "https://www.theguardian.com/politics/2026/dec/26/john-crace-2026-alternative-politics-awards",
       "publishedAt": "2026-12-26T12:00:22.000Z",
-      "collectedAt": "2026-12-27T23:07:35.853Z",
+      "collectedAt": "2026-12-28T02:50:30.351Z",
       "translationStatus": "translated"
     },
     {
@@ -4333,7 +4468,7 @@
       "titleKo": "소금물을 건네세요! 이번 크리스마스에 피클 주스 음료가 인기",
       "url": "https://www.theguardian.com/business/2026/dec/26/pickle-juice-brine-soft-drinks-christmas",
       "publishedAt": "2026-12-26T12:00:20.000Z",
-      "collectedAt": "2026-12-27T23:07:35.878Z",
+      "collectedAt": "2026-12-28T02:50:30.362Z",
       "translationStatus": "translated"
     },
     {
@@ -4348,7 +4483,7 @@
       "titleKo": "여행사에 예약 시스템 제공 기업, 개인정보 약 235만 건 유출 가능성",
       "url": "https://news.web.nhk/newsweb/na/nd-20261226de98257",
       "publishedAt": "2026-12-26T11:41:45.000Z",
-      "collectedAt": "2026-12-27T23:07:36.786Z",
+      "collectedAt": "2026-12-28T02:50:31.485Z",
       "translationStatus": "translated"
     },
     {
@@ -4363,7 +4498,7 @@
       "titleKo": "Ecuador floods and landslides linked to El Niño leave at least 17 dead",
       "url": "https://www.euronews.com/2026/12/26/ecuador-floods-and-landslides-linked-to-el-nino-leave-at-least-17-dead",
       "publishedAt": "2026-12-26T11:16:16.000Z",
-      "collectedAt": "2026-12-27T23:07:33.260Z",
+      "collectedAt": "2026-12-28T02:50:30.181Z",
       "translationStatus": "pending"
     },
     {
@@ -4378,142 +4513,7 @@
       "titleKo": "Kazakhstan builds a new road link to strengthen China-Europe trade",
       "url": "https://www.euronews.com/2026/12/26/kazakhstan-builds-a-new-road-link-to-strengthen-china-europe-trade",
       "publishedAt": "2026-12-26T11:03:03.000Z",
-      "collectedAt": "2026-12-27T23:07:33.393Z",
-      "translationStatus": "pending"
-    },
-    {
-      "id": "51db32683a0c8232",
-      "sourceId": "guardian",
-      "source": "The Guardian",
-      "sourceKo": "가디언",
-      "regions": [
-        "aitech"
-      ],
-      "titleOriginal": "Cash for cachet: tech bros are buying their way into fashion and film",
-      "titleKo": "Cash for cachet: tech bros are buying their way into fashion and film",
-      "url": "https://www.theguardian.com/technology/2026/dec/26/tech-bros-buying-their-way-into-fashion-film-silicon-valley",
-      "publishedAt": "2026-12-26T11:00:22.000Z",
-      "collectedAt": "2026-12-27T23:07:36.037Z",
-      "translationStatus": "pending"
-    },
-    {
-      "id": "33504e1c20f006b7",
-      "sourceId": "guardian",
-      "source": "The Guardian",
-      "sourceKo": "가디언",
-      "regions": [
-        "world"
-      ],
-      "titleOriginal": "Miami’s Cuban exiles pin hopes on Marco Rubio as speculation grows over 2028 run",
-      "titleKo": "Miami’s Cuban exiles pin hopes on Marco Rubio as speculation grows over 2028 run",
-      "url": "https://www.theguardian.com/us-news/2026/dec/26/miami-cuban-exiles-marco-rubio",
-      "publishedAt": "2026-12-26T11:00:21.000Z",
-      "collectedAt": "2026-12-27T23:07:35.830Z",
-      "translationStatus": "pending"
-    },
-    {
-      "id": "c613d8cf1870223b",
-      "sourceId": "guardian",
-      "source": "The Guardian",
-      "sourceKo": "가디언",
-      "regions": [
-        "us"
-      ],
-      "titleOriginal": "Year in Patriarchy: Outrageous lobster salads, elusive Epstein files, and widespread misogynymaxxing | Arwa Mahdawi",
-      "titleKo": "Year in Patriarchy: Outrageous lobster salads, elusive Epstein files, and widespread misogynymaxxing | Arwa Mahdawi",
-      "url": "https://www.theguardian.com/commentisfree/2026/dec/26/2026-year-in-patriarchy",
-      "publishedAt": "2026-12-26T11:00:20.000Z",
-      "collectedAt": "2026-12-27T23:07:35.853Z",
-      "translationStatus": "pending"
-    },
-    {
-      "id": "7a337a259b7d458e",
-      "sourceId": "euronews",
-      "source": "Euronews",
-      "sourceKo": "유로뉴스",
-      "regions": [
-        "world"
-      ],
-      "titleOriginal": "Latest news bulletin | December 26th, 2026 – Midday",
-      "titleKo": "Latest news bulletin | December 26th, 2026 – Midday",
-      "url": "https://www.euronews.com/video/2026/12/26/latest-news-bulletin-december-26th-2026-midday",
-      "publishedAt": "2026-12-26T11:00:15.000Z",
-      "collectedAt": "2026-12-27T23:07:33.260Z",
-      "translationStatus": "pending"
-    },
-    {
-      "id": "c2e34882dfca6504",
-      "sourceId": "dw",
-      "source": "DW",
-      "sourceKo": "도이체벨레",
-      "regions": [
-        "world"
-      ],
-      "titleOriginal": "Far right in power: How Europe's parties compare to AfD",
-      "titleKo": "Far right in power: How Europe's parties compare to AfD",
-      "url": "https://www.dw.com/en/far-right-in-power-how-europe-s-parties-compare-to-afd/a-80272507?maca=en-rss-en-world-4025-rdf",
-      "publishedAt": "2026-12-26T10:58:00.000Z",
-      "collectedAt": "2026-12-27T23:07:35.753Z",
-      "translationStatus": "pending"
-    },
-    {
-      "id": "32a6ad96b82e8b01",
-      "sourceId": "dw",
-      "source": "DW",
-      "sourceKo": "도이체벨레",
-      "regions": [
-        "europe"
-      ],
-      "titleOriginal": "Far right in power: How Europe's parties compare to AfD",
-      "titleKo": "Far right in power: How Europe's parties compare to AfD",
-      "url": "https://www.dw.com/en/far-right-in-power-how-europe-s-parties-compare-to-afd/a-80272507?maca=en-rss-en-ger-1023-rdf",
-      "publishedAt": "2026-12-26T10:58:00.000Z",
-      "collectedAt": "2026-12-27T23:07:36.259Z",
-      "translationStatus": "pending"
-    },
-    {
-      "id": "7bb65c809399a6f8",
-      "sourceId": "cbsnews",
-      "source": "CBS News",
-      "sourceKo": "CBS뉴스",
-      "regions": [
-        "world"
-      ],
-      "titleOriginal": "Boko Haram attack kills 56 Chadian soldiers, army says",
-      "titleKo": "Boko Haram attack kills 56 Chadian soldiers, army says",
-      "url": "https://www.cbsnews.com/news/boko-haram-attack-chad",
-      "publishedAt": "2026-12-26T10:49:00.000Z",
-      "collectedAt": "2026-12-27T23:07:36.451Z",
-      "translationStatus": "pending"
-    },
-    {
-      "id": "766a2b8e6bc2e719",
-      "sourceId": "dw",
-      "source": "DW",
-      "sourceKo": "도이체벨레",
-      "regions": [
-        "world"
-      ],
-      "titleOriginal": "DR Congo: Ebola outbreak death toll tops 7,000",
-      "titleKo": "DR Congo: Ebola outbreak death toll tops 7,000",
-      "url": "https://www.dw.com/en/dr-congo-ebola-outbreak-death-toll-tops-7-000/a-80297642?maca=en-rss-en-world-4025-rdf",
-      "publishedAt": "2026-12-26T10:48:00.000Z",
-      "collectedAt": "2026-12-27T23:07:35.753Z",
-      "translationStatus": "pending"
-    },
-    {
-      "id": "53860b57f0d08abb",
-      "sourceId": "dw",
-      "source": "DW",
-      "sourceKo": "도이체벨레",
-      "regions": [
-        "europe"
-      ],
-      "titleOriginal": "Germany news: Avalanche warnings in place in Bavarian Alps",
-      "titleKo": "Germany news: Avalanche warnings in place in Bavarian Alps",
-      "url": "https://www.dw.com/en/germany-news-avalanche-warnings-in-place-in-bavarian-alps/live-80297313?maca=en-rss-en-ger-1023-rdf",
-      "publishedAt": "2026-12-26T10:47:00.000Z",
-      "collectedAt": "2026-12-27T23:07:36.259Z",
+      "collectedAt": "2026-12-28T02:50:30.367Z",
       "translationStatus": "pending"
     }
   ]
