@@ -1,14 +1,500 @@
 {
   "schemaVersion": 1,
   "entries": {
-    "721ba023b522504731e2123a91275c5bcfb9356dbf226bebbe88eb3ae444a378": {
-      "titleKo": "미 법무부, 윌머할의 전직 변호사가 지위 이용해 외교관들에게 해를 끼쳤는지 조사 중",
-      "model": "gemini-2.5-flash",
-      "translatedAt": "2027-01-02T06:06:12.838Z",
-      "updatedAt": "2027-01-02T06:06:12.838Z"
-    },
     "1e13491590889c132de74007a89eb90586fa044e68a107c579c59a56a4467614": {
       "titleKo": "다우 평균 주가, 연간 상승률 3%… AI 향한 기대와 우려 교차",
+      "model": "gemini-2.5-flash",
+      "translatedAt": "2027-01-02T13:36:00.870Z",
+      "updatedAt": "2027-01-02T13:36:00.870Z"
+    },
+    "4aab0ec1c70a857253ef7475446299abddc74558138fb27b572fd21ed44c3589": {
+      "titleKo": "전 세계에서 2027년을 맞이하는 새해 축제. 사진으로 보기.",
+      "model": "gemini-2.5-flash",
+      "translatedAt": "2027-01-02T13:36:00.870Z",
+      "updatedAt": "2027-01-02T13:36:00.870Z"
+    },
+    "15c56f6f09526c28e06bdcf7944e653798db34c14d7566039d9ea70784cde255": {
+      "titleKo": "미국의 아바나 공습 며칠 뒤, 불안감 속에 2027년 맞이하는 쿠바인들",
+      "model": "gemini-2.5-flash",
+      "translatedAt": "2027-01-02T13:36:00.870Z",
+      "updatedAt": "2027-01-02T13:36:00.870Z"
+    },
+    "444fcb7cfa21c460e5a016a1326a1fb0e70515c5b6e98624a0a6320018302671": {
+      "titleKo": "우크라이나·이란·쿠바 사이에서... 트럼프, 복합적 외교 정책 난제로 2026년 마감",
+      "model": "gemini-2.5-flash",
+      "translatedAt": "2027-01-02T13:36:00.870Z",
+      "updatedAt": "2027-01-02T13:36:00.870Z"
+    },
+    "ca886fa2a28388037b91a6e0a64f4e13dafea215cb3d463e63c345a503bab20c": {
+      "titleKo": "교황, 신년 메시지에서 '권력 숭배' 지배된 세계에 평화 촉구",
+      "model": "gemini-2.5-flash",
+      "translatedAt": "2027-01-02T13:36:00.870Z",
+      "updatedAt": "2027-01-02T13:36:00.870Z"
+    },
+    "a97d90bbe6235b45a1655bb365eb2fb0f44ceaf3abc3cc923bde912f35242ace": {
+      "titleKo": "[올해의 정국] 다카이치 총리, 총재선 재선이 초점… 야당은 연대가 과제",
+      "model": "gemini-2.5-flash",
+      "translatedAt": "2027-01-02T13:36:00.870Z",
+      "updatedAt": "2027-01-02T13:36:00.870Z"
+    },
+    "a74b2b6d27bdf34f86d9db5e0b519ab1a0fff4ffcaf7bc2600d1d20b16436c3d": {
+      "titleKo": "새해를 맞이한 런던, '연대의 메시지' 전해",
+      "model": "gemini-2.5-flash",
+      "translatedAt": "2027-01-02T13:36:00.870Z",
+      "updatedAt": "2027-01-02T13:36:00.870Z"
+    },
+    "907e92a5f1299994b25afc233574c111f382beb379fe2c7bf874d563f933bf81": {
+      "titleKo": "카슈미르 마을 덮친 눈사태로 사망자 수 엇갈린 가운데 수색 작업 진행 중",
+      "model": "gemini-2.5-flash",
+      "translatedAt": "2027-01-02T13:36:00.870Z",
+      "updatedAt": "2027-01-02T13:36:00.870Z"
+    },
+    "0250aee70427263bb77234dfaa91169e139a062e844292410a7cd6107ed3832a": {
+      "titleKo": "영상: 볼 드롭과 불꽃놀이로 새해를 맞이하는 뉴욕",
+      "model": "gemini-2.5-flash",
+      "translatedAt": "2027-01-02T13:36:00.870Z",
+      "updatedAt": "2027-01-02T13:36:00.870Z"
+    },
+    "db538528b28039e94640cba2f9b0fdfabcb4ebc39e006fcce1d22c3ad084b433": {
+      "titleKo": "메이지 신궁에서 나무 쓰러져… 강풍 영향 듯, 마바시에서는 날아오는 물체도",
+      "model": "gemini-2.5-flash",
+      "translatedAt": "2027-01-02T13:36:00.870Z",
+      "updatedAt": "2027-01-02T13:36:00.870Z"
+    },
+    "cff2b7254964b542d4ee72e40a6b1447ee74d37c14b02d6215d32b5bc88a94b9": {
+      "titleKo": "러시아와 우크라이나, 신년 휴전 중 포로 700명 교환",
+      "model": "gemini-2.5-flash",
+      "translatedAt": "2027-01-02T13:36:00.870Z",
+      "updatedAt": "2027-01-02T13:36:00.870Z"
+    },
+    "2a6dd9dce9b5d49a4161cc527cfcb8620b3d093abc00686d1ad45475a988d622": {
+      "titleKo": "인도네시아 술라웨시섬 강타한 돌발 홍수, 최소 4명 사망·13명 실종",
+      "model": "gemini-2.5-flash",
+      "translatedAt": "2027-01-02T13:36:00.870Z",
+      "updatedAt": "2027-01-02T13:36:00.870Z"
+    },
+    "6735d78ef1658baea893b4ba4848f3ee7d9a2996b4350e20deb75cebb78c5249": {
+      "titleKo": "새해 첫날에도 공습 계속… 가자지구 전역의 이스라엘 공습으로 어린이 포함 팔레스타인인 18명 사망",
+      "model": "gemini-2.5-flash",
+      "translatedAt": "2027-01-02T13:36:00.870Z",
+      "updatedAt": "2027-01-02T13:36:00.870Z"
+    },
+    "740ddc18823608cd758d1a2436cd37cccca5eff233b65b858bd10670eb8a0819": {
+      "titleKo": "쿠바, 미군이 폭격한 군사시설 내 드론들은 방어용이었다고 밝혀",
+      "model": "gemini-2.5-flash",
+      "translatedAt": "2027-01-02T13:36:00.870Z",
+      "updatedAt": "2027-01-02T13:36:00.870Z"
+    },
+    "38c9d9caed9387631890ef782eaee96be22de4e74872e6566b98eb7c3ec0fc46": {
+      "titleKo": "남부 캘리포니아에서 거센 폭풍 위력 키워",
+      "model": "gemini-2.5-flash",
+      "translatedAt": "2027-01-02T13:36:00.870Z",
+      "updatedAt": "2027-01-02T13:36:00.870Z"
+    },
+    "60260f923a7098adfc5e78a74c2972df7ae98af017e67e4c940144ec972a0675": {
+      "titleKo": "이스라엘 국방 당국자: 대(對)이란 전쟁 결정은 온전히 트럼프에게 달려 있어",
+      "model": "gemini-2.5-flash",
+      "translatedAt": "2027-01-02T13:36:00.870Z",
+      "updatedAt": "2027-01-02T13:36:00.870Z"
+    },
+    "78af343d9923017b066b6d7ebbf2c929e1bc249afeb29a01c586124a0d9e3d8b": {
+      "titleKo": "41명 사망한 스위스 나이트클럽 참사 1주기 맞아 추모 이어져",
+      "model": "gemini-2.5-flash",
+      "translatedAt": "2027-01-02T13:36:00.870Z",
+      "updatedAt": "2027-01-02T13:36:00.870Z"
+    },
+    "f9bdb55dc68a7b3a6349791561aba54fd33613bdc0c8aca6fc1981033103a3d4": {
+      "titleKo": "우크라이나, 양측이 휴전 위반 공방 벌이는 사이 러시아 공격으로 6명 사망했다고 밝혀",
+      "model": "gemini-2.5-flash",
+      "translatedAt": "2027-01-02T13:36:00.870Z",
+      "updatedAt": "2027-01-02T13:36:00.870Z"
+    },
+    "57012585f0871641665253cf171264560f668631d1b9b98a5cf308100e4655ed": {
+      "titleKo": "네덜란드, 폭죽 금지 덕분에 올해 새해는 더 차분한 분위기로 시작돼",
+      "model": "gemini-2.5-flash",
+      "translatedAt": "2027-01-02T13:36:00.870Z",
+      "updatedAt": "2027-01-02T13:36:00.870Z"
+    },
+    "7601a9fe2cd86fa3c80c4cce8ee740822bbf1c100397c00cdfc03febf961c05c": {
+      "titleKo": "폭풍 에릭, 프랑스 강타하며 바람·비·눈으로 연휴 여행길 마비시켜",
+      "model": "gemini-2.5-flash",
+      "translatedAt": "2027-01-02T13:36:00.870Z",
+      "updatedAt": "2027-01-02T13:36:00.870Z"
+    },
+    "a55d46dfd75b616b0b7b0286d4f3de6720306ab07e3ac57dbf4d89a7879b784b": {
+      "titleKo": "최신 뉴스 브리핑 | 2027년 1월 1일 - 저녁",
+      "model": "gemini-2.5-flash",
+      "translatedAt": "2027-01-02T13:36:00.870Z",
+      "updatedAt": "2027-01-02T13:36:00.870Z"
+    },
+    "f94e6b1ed28230ffdf99cef995f42a797c06a98e0958fde8b0afe563963a7782": {
+      "titleKo": "교육·교통·세제: 재무장관, 대규모 금융 개혁안 발표",
+      "model": "gemini-2.5-flash",
+      "translatedAt": "2027-01-02T13:36:00.870Z",
+      "updatedAt": "2027-01-02T13:36:00.870Z"
+    },
+    "69e634c70dac24a8a01c90ffc2476ce9e3ea91e788606259345cfc016dede5d8": {
+      "titleKo": "시부야 귀금속점서 강도… 매장 내 방범 카메라에 전말 고스란히 담겨, 2인조 도주",
+      "model": "gemini-2.5-flash",
+      "translatedAt": "2027-01-02T13:36:00.870Z",
+      "updatedAt": "2027-01-02T13:36:00.870Z"
+    },
+    "0d87e82fc0309c7f03a5693129aabadc165f5a2f6555291af5bee1f6c25b05ab": {
+      "titleKo": "카슈미르 눈사태 사망자 72명으로 증가; 두 번째 눈사태로 13명 사망",
+      "model": "gemini-2.5-flash",
+      "translatedAt": "2027-01-02T13:36:00.870Z",
+      "updatedAt": "2027-01-02T13:36:00.870Z"
+    },
+    "ebdf2ca60b1e5b130b648482df931fd95407462015f7efd8ce9c71cde72cc1a0": {
+      "titleKo": "2026년 '퇴출 금지어' 목록: '슬로파간다', '맥싱', '로우키' 퇴출",
+      "model": "gemini-2.5-flash",
+      "translatedAt": "2027-01-02T13:36:00.870Z",
+      "updatedAt": "2027-01-02T13:36:00.870Z"
+    },
+    "319f8328688a0b041de9df8291f7ae92fa4b69afc1d1ca4e2a3d5790fc39b5eb": {
+      "titleKo": "트럼프 대통령, 미국과 이스라엘이 이란을 상대로 공동 작전에 착수했다고 밝혀",
+      "model": "gemini-2.5-flash",
+      "translatedAt": "2027-01-02T13:36:00.870Z",
+      "updatedAt": "2027-01-02T13:36:00.870Z"
+    },
+    "914e59cefa1ecd1a74555d8f59a29d734d7e397cce8d938b2977da1531df0c02": {
+      "titleKo": "젯블루 여객기, 유압 장치 문제로 FLL에 비상 착륙",
+      "model": "gemini-2.5-flash",
+      "translatedAt": "2027-01-02T13:36:00.870Z",
+      "updatedAt": "2027-01-02T13:36:00.870Z"
+    },
+    "f5626c7e293d1f7d33de7ffc19137b018c3828522f441eed1007c52ada58395c": {
+      "titleKo": "트럼프의 높아진 자동차 관세가 캐나다 카니에게 새로운 통상 딜레마를 만들어내",
+      "model": "gemini-2.5-flash",
+      "translatedAt": "2027-01-02T13:36:00.870Z",
+      "updatedAt": "2027-01-02T13:36:00.870Z"
+    },
+    "969c9defd13d5440b19b0b6c7fe4da5e754cb60b19c74d9d24bdb3dd91abc304": {
+      "titleKo": "로즈볼 경기, 남칼로리포니아 폭풍 속 토요일로 연기",
+      "model": "gemini-2.5-flash",
+      "translatedAt": "2027-01-02T13:36:00.870Z",
+      "updatedAt": "2027-01-02T13:36:00.870Z"
+    },
+    "a27f23d1539939ca09717d022dcaa894323cd0ac362f40be5a5527c94dba6630": {
+      "titleKo": "이란 공습 속 전국에 공습 경보 울리며 이스라엘 영공 폐쇄 및 항공편 운항 중단",
+      "model": "gemini-2.5-flash",
+      "translatedAt": "2027-01-02T13:36:00.870Z",
+      "updatedAt": "2027-01-02T13:36:00.870Z"
+    },
+    "584870f4f01ebdd54a64d401d23f0f4484648bb4432dee1fe90361f3a0938fda": {
+      "titleKo": "기회의 바다: MEXT 장학금이 글로벌 인재와 일본을 연결하는 법",
+      "model": "gemini-2.5-flash",
+      "translatedAt": "2027-01-02T13:36:00.870Z",
+      "updatedAt": "2027-01-02T13:36:00.870Z"
+    },
+    "8c22c4575e762a355e8577487837b58d3ca3e09afa082c35a696143a056478e3": {
+      "titleKo": "미국, 이란의 \"미국 관료 표적화 노력\"에 대한 보고서 발표",
+      "model": "gemini-2.5-flash",
+      "translatedAt": "2027-01-02T13:36:00.870Z",
+      "updatedAt": "2027-01-02T13:36:00.870Z"
+    },
+    "25ccc18d5e5cb7b352385f0233f269e780c9288b80f94f56736cdf490bb6060f": {
+      "titleKo": "[데스크 해설] 미국과 이스라엘, 이란에 대규모 공격",
+      "model": "gemini-2.5-flash",
+      "translatedAt": "2027-01-02T13:36:00.870Z",
+      "updatedAt": "2027-01-02T13:36:00.870Z"
+    },
+    "a2140213ecb2a4d4fa6fe6a59223f57656446137df7b381aab306736df38768b": {
+      "titleKo": "[영상] 픽업 뉴스 (1월 2일)",
+      "model": "gemini-2.5-flash",
+      "translatedAt": "2027-01-02T13:36:00.870Z",
+      "updatedAt": "2027-01-02T13:36:00.870Z"
+    },
+    "c04b4d8ac4e5dbde655adfdbfe39428f2615b44039c58885a8c5357343458e1a": {
+      "titleKo": "성지에서 십자군이 설탕을 산업으로 만들다, 세계는 결코 이전과 같지 않을 것",
+      "model": "gemini-2.5-flash",
+      "translatedAt": "2027-01-02T13:36:00.870Z",
+      "updatedAt": "2027-01-02T13:36:00.870Z"
+    },
+    "17297f27b1d13d5de2c091fb35b4dd12a385e17bfab004a99d3f90aa4c42d300": {
+      "titleKo": "냉소적인 태도가 당신의 삶을 망치고 있다. 하지만 벗어날 방법은 있다",
+      "model": "gemini-2.5-flash",
+      "translatedAt": "2027-01-02T13:36:00.870Z",
+      "updatedAt": "2027-01-02T13:36:00.870Z"
+    },
+    "ced9529d415befdaee7b574bf8a5f370e9a4d2bfe8115d9ebfef8bbe4f687c64": {
+      "titleKo": "미 중부사령부, 이란 공격에 '모든 폭탄의 어머니' 사용했다고 발표",
+      "model": "gemini-2.5-flash",
+      "translatedAt": "2027-01-02T13:36:00.870Z",
+      "updatedAt": "2027-01-02T13:36:00.870Z"
+    },
+    "323bb79e246a0640bc8a186620f22244015b8b6e5a38ac6cf305d9fd66e7be6c": {
+      "titleKo": "공명당 오카모토 대표, 소비세 감세 두고 \"2년 후 대비해 대책 신속히\"",
+      "model": "gemini-2.5-flash",
+      "translatedAt": "2027-01-02T13:36:00.870Z",
+      "updatedAt": "2027-01-02T13:36:00.870Z"
+    },
+    "bc2163f5af870e5cf2a7f625cd235fe85f5b3e0c11cb61dfe2c82ff7f8db896e": {
+      "titleKo": "트럼프 대통령, 모지타바 살해는 \"반반 또는 7대 3\"",
+      "model": "gemini-2.5-flash",
+      "translatedAt": "2027-01-02T13:36:00.870Z",
+      "updatedAt": "2027-01-02T13:36:00.870Z"
+    },
+    "fd8fa15f4310ee14d10492cb1d5a7d2d992ac74e194863be599b5ee60a53dfb2": {
+      "titleKo": "백화점서 첫 세일 시작… 물가 고등 이어지는 가운데 식품福주머니 늘려",
+      "model": "gemini-2.5-flash",
+      "translatedAt": "2027-01-02T13:36:00.870Z",
+      "updatedAt": "2027-01-02T13:36:00.870Z"
+    },
+    "46f26d61e899886d57e9f640c4ad8cbc6e16ce0499606eac72e17085f05e26ea": {
+      "titleKo": "알바니지, 중동 분쟁 재개 '매우 우려스럽다'며 이란에 공격 중단 촉구",
+      "model": "gemini-2.5-flash",
+      "translatedAt": "2027-01-02T13:36:00.870Z",
+      "updatedAt": "2027-01-02T13:36:00.870Z"
+    },
+    "b11612e4721684428b16831e027d3478f15ef60eb357dbe5246dc93372db05ab": {
+      "titleKo": "6개월간의 외교 후 트럼프는 왜 이란과의 전쟁으로 돌아갔나 - 분석",
+      "model": "gemini-2.5-flash",
+      "translatedAt": "2027-01-02T13:36:00.870Z",
+      "updatedAt": "2027-01-02T13:36:00.870Z"
+    },
+    "563ed07ac0e591ef455b622fb3ee17f8b4c1731b4c0857cbd24f0f8d50dc3a48": {
+      "titleKo": "미국과 이스라엘, 10개월간의 전쟁 끝에 이란에 대한 대규모 공격 재개",
+      "model": "gemini-2.5-flash",
+      "translatedAt": "2027-01-02T13:36:00.870Z",
+      "updatedAt": "2027-01-02T13:36:00.870Z"
+    },
+    "a92eefc3b379d7929d5d70a444f074afb4cddd932028b61b1e0b7dd23b31b037": {
+      "titleKo": "테헤란이 미·이스라엘 공격에 보복하는 가운데 이란 최고지도자의 운명은 여전히 불투명 - 라이브",
+      "model": "gemini-2.5-flash",
+      "translatedAt": "2027-01-02T13:36:00.870Z",
+      "updatedAt": "2027-01-02T13:36:00.870Z"
+    },
+    "5bf8718ea2b3f065fb94d5709b159732f6ba18de17d1e7cf9c236bde04901d4f": {
+      "titleKo": "유럽 지도자들, 미·이스라엘의 대이란 전쟁 재개에 긴장 완화 촉구",
+      "model": "gemini-2.5-flash",
+      "translatedAt": "2027-01-02T13:36:00.870Z",
+      "updatedAt": "2027-01-02T13:36:00.870Z"
+    },
+    "e76a8967e76ac9330a011ff474e34c26e75ac3aaa2efa7f0a4cad3478447c610": {
+      "titleKo": "이스라엘 공군, 현재 이란 갈등 속에서 미국과 직접 함께 연합 타격 수행; 이스라엘은 이라크 내 목표물도 타격",
+      "model": "gemini-2.5-flash",
+      "translatedAt": "2027-01-02T13:36:00.870Z",
+      "updatedAt": "2027-01-02T13:36:00.870Z"
+    },
+    "768e81837f08cb36d900a0d14401258782b47688102242aab6ed59555001b68c": {
+      "titleKo": "나탄즈 공습은 이곳에 보관된 이란의 농축우라늄을 매몰하려는 의도였다고 군 고위 관계자가 밝혀",
+      "model": "gemini-2.5-flash",
+      "translatedAt": "2027-01-02T13:36:00.870Z",
+      "updatedAt": "2027-01-02T13:36:00.870Z"
+    },
+    "d184f8be908ea75858a1b775a675b1a92f1ea30baacc6961adeb492876ecebef": {
+      "titleKo": "[속보중] 미·이스라엘, 이란 공격 재개… 최고指導자의 안부는",
+      "model": "gemini-2.5-flash",
+      "translatedAt": "2027-01-02T13:36:00.870Z",
+      "updatedAt": "2027-01-02T13:36:00.870Z"
+    },
+    "cb9bce7d81688000325cf935fd0f80cc49c6f48156347cb4fbf27065c68c9bdf": {
+      "titleKo": "백악관의 정보 공개, 트럼프의 이란 공격 정당화를 뒷받침할 근거 거의 제공하지 못해",
+      "model": "gemini-2.5-flash",
+      "translatedAt": "2027-01-02T13:36:00.870Z",
+      "updatedAt": "2027-01-02T13:36:00.870Z"
+    },
+    "1972e813cdcc21e5421f5b9d89f67de02951ea055a71a21b44ee9bbb1d828e15": {
+      "titleKo": "한 정교회 랍비, 뉴욕 시민들에게 저녁 식사가 아닌 랍스터를 고려해 달라고 요청",
+      "model": "gemini-2.5-flash",
+      "translatedAt": "2027-01-02T13:36:00.870Z",
+      "updatedAt": "2027-01-02T13:36:00.870Z"
+    },
+    "8b3683053e399e3d39fb432efb918d1ea87b926ae5185eb352a89b43d3aa1463": {
+      "titleKo": "미군이 이란에 투하한 '모든 폭탄의 어머니'란 무엇인가?",
+      "model": "gemini-2.5-flash",
+      "translatedAt": "2027-01-02T13:36:00.870Z",
+      "updatedAt": "2027-01-02T13:36:00.870Z"
+    },
+    "3f5eeda6ec7a1ed4238bc071c5a35741a666195c8544111e27f713d379f7f697": {
+      "titleKo": "이란, 미·이스라엘 공습으로 자동차 공장 피격되어 27명 사망했다고 밝혀",
+      "model": "gemini-2.5-flash",
+      "translatedAt": "2027-01-02T13:36:00.870Z",
+      "updatedAt": "2027-01-02T13:36:00.870Z"
+    },
+    "d446a11f01d1e785a5ad41153d819c20f7a0622e4f9416d89573e8f63d7c470e": {
+      "titleKo": "이란 실시간 소식: 테헤란, 이란에서 다수 사망·부상 발생했다고 전하며 '압도적' 대응 다짐",
+      "model": "gemini-2.5-flash",
+      "translatedAt": "2027-01-02T13:36:00.870Z",
+      "updatedAt": "2027-01-02T13:36:00.870Z"
+    },
+    "fe0c1d1a0b13d1bada656cd9311a1a75e95291ef9dcb64cad4ba600cb69be78d": {
+      "titleKo": "하가리, 이란 전쟁 목표 설명하며 하메네이의 운명 단정하기엔 이르다고 밝혀",
+      "model": "gemini-2.5-flash",
+      "translatedAt": "2027-01-02T13:36:00.870Z",
+      "updatedAt": "2027-01-02T13:36:00.870Z"
+    },
+    "5218857c048da5ab7af62981d7de9a66eb758af0c1071c8f38797eac0e0eb2fa": {
+      "titleKo": "정부, 이란 인근 걸프 국가 등에 신규 여행중지 권고",
+      "model": "gemini-2.5-flash",
+      "translatedAt": "2027-01-02T13:36:00.870Z",
+      "updatedAt": "2027-01-02T13:36:00.870Z"
+    },
+    "ac4f91c04892cb71f40f5ab14d03949c94648df20d43166649a7a642b08d0dd3": {
+      "titleKo": "이스라엘, 이집트로의 가스 수출 중단 — 보도",
+      "model": "gemini-2.5-flash",
+      "translatedAt": "2027-01-02T13:36:00.870Z",
+      "updatedAt": "2027-01-02T13:36:00.870Z"
+    },
+    "a1a3f15a239607e498940a974bfe4c884a11276037b360cbbd1f5826b9375044": {
+      "titleKo": "신베트, 재개된 공습 속 이란의 이스라엘 스파이 포섭 시도 강화 경고",
+      "model": "gemini-2.5-flash",
+      "translatedAt": "2027-01-02T13:36:00.870Z",
+      "updatedAt": "2027-01-02T13:36:00.870Z"
+    },
+    "e7d461603373381a878d200738bc8ce3a491448dbc139915fe8e511c61f4d97a": {
+      "titleKo": "하가리: 이란으로부터의 즉각적인 화학 위협은 없어, 일요일 전국 학교 휴교",
+      "model": "gemini-2.5-flash",
+      "translatedAt": "2027-01-02T13:36:00.870Z",
+      "updatedAt": "2027-01-02T13:36:00.870Z"
+    },
+    "e93d41d2c08b4f637f06c7b0b78a9ca2fa3196aa25c265939714643730085360": {
+      "titleKo": "임신부의 임신 후기 뇌졸중으로 희귀 뇌 질환 드러나",
+      "model": "gemini-2.5-flash",
+      "translatedAt": "2027-01-02T13:36:00.870Z",
+      "updatedAt": "2027-01-02T13:36:00.870Z"
+    },
+    "8d52d02fd27b08013c5eaec55d7102695f53992212023ac629ee45fc97956031": {
+      "titleKo": "비어 있는 학교 책상과 '집단적 트라우마': 미니애폴리스 ICE 단속의 가늠할 수 없는 대가",
+      "model": "gemini-2.5-flash",
+      "translatedAt": "2027-01-02T13:36:00.870Z",
+      "updatedAt": "2027-01-02T13:36:00.870Z"
+    },
+    "ecb7adbbe2d2ed8d6b712a486d52f436d10f8c5da8eea222d685e7b6bb1cd9d4": {
+      "titleKo": "인간적인 손길: AI 반발이 불러온 수제 '손때 묻은' 스타일 트렌드",
+      "model": "gemini-2.5-flash",
+      "translatedAt": "2027-01-02T13:36:00.870Z",
+      "updatedAt": "2027-01-02T13:36:00.870Z"
+    },
+    "44706d47607b3f07feb629a11479283b2cc6a09eaaa9845ab43b222c0813a7c6": {
+      "titleKo": "영국 중앙은행, G7 중앙은행 중 가장 큰 신뢰성 시험대에 직면했다고 전직 관료들 경고",
+      "model": "gemini-2.5-flash",
+      "translatedAt": "2027-01-02T13:36:00.870Z",
+      "updatedAt": "2027-01-02T13:36:00.870Z"
+    },
+    "f5c44ba2b5dc9b805153d1ec00342025871897a9001b8c4b8bffddaa9b5cce14": {
+      "titleKo": "또 다른 진정한 동맹: 전시 이스라엘 병원 내부",
+      "model": "gemini-2.5-flash",
+      "translatedAt": "2027-01-02T13:36:00.870Z",
+      "updatedAt": "2027-01-02T13:36:00.870Z"
+    },
+    "3655d2c70d33585e375037d4900929a23733e8e298a41463cc67e0bfa7dc47a4": {
+      "titleKo": "마이크 존슨, 역사(歷史)가 트럼프에게 우호적일 것이라고 생각한다고 밝혀",
+      "model": "gemini-2.5-flash",
+      "translatedAt": "2027-01-02T13:36:00.870Z",
+      "updatedAt": "2027-01-02T13:36:00.870Z"
+    },
+    "49c8fdf878f98beadc1c59c6d8fd0a1c183a08959c3a6c2dcf733e746942d82f": {
+      "titleKo": "하가리, 홈프런트 전시 조치 설명하며 다가올 '도전적인 날들' 경고",
+      "model": "gemini-2.5-flash",
+      "translatedAt": "2027-01-02T13:36:00.870Z",
+      "updatedAt": "2027-01-02T13:36:00.870Z"
+    },
+    "cf891a1179ac8a2ac11861aed7841113bbdccb865e1e2a2b4a6e069513a95dfa": {
+      "titleKo": "하네다 공항 일본항공 수하물 시스템에 결함, 49편 결항 및 지연 발생",
+      "model": "gemini-2.5-flash",
+      "translatedAt": "2027-01-02T13:36:00.870Z",
+      "updatedAt": "2027-01-02T13:36:00.870Z"
+    },
+    "37c38d1a02f6577de19538a8ffe11f6a2b3d8188e88e63c00c6b81da4cfcbc03": {
+      "titleKo": "이란: 미국과 이스라엘, 대규모 신규 공습으로 전쟁 격화",
+      "model": "gemini-2.5-flash",
+      "translatedAt": "2027-01-02T13:36:00.870Z",
+      "updatedAt": "2027-01-02T13:36:00.870Z"
+    },
+    "95a1bafd4af70089feb8a68defadba189b87580886a29197433dc6a5a5d97408": {
+      "titleKo": "라피드, 고립된 자국민 지원 위해 '모든 노력' 다할 것… 항공사들은 본국 송환 항공편 계획",
+      "model": "gemini-2.5-flash",
+      "translatedAt": "2027-01-02T13:36:00.870Z",
+      "updatedAt": "2027-01-02T13:36:00.870Z"
+    },
+    "6f5add973a5831ebcc5a2ee59173e7376266a6d84dd51f480f9610059003b704": {
+      "titleKo": "[라이브 방송 예정] 트럼프 대통령, 기자회견 개최… 이란 공격 재개",
+      "model": "gemini-2.5-flash",
+      "translatedAt": "2027-01-02T13:36:00.870Z",
+      "updatedAt": "2027-01-02T13:36:00.870Z"
+    },
+    "9c12164fea7407833306e089b888fad5842498cc4641c5747a69421dba26b49a": {
+      "titleKo": "이슬람혁명수비대(IRGC) 사령관, 이란 매체와 인터뷰… 이스라엘 소식통의 사망 주장 몇 시간 만에 모즈타바 하메네이도 살아있다고 밝혀",
+      "model": "gemini-2.5-flash",
+      "translatedAt": "2027-01-02T13:36:00.870Z",
+      "updatedAt": "2027-01-02T13:36:00.870Z"
+    },
+    "dcbfc3ea9a3038b8736a0f7430ce8d13f17c3f950c53b202a6d9ece475ac1196": {
+      "titleKo": "번호엄, 통화에서 트럼프에게 이란 공격의 '대안' 고려 촉구",
+      "model": "gemini-2.5-flash",
+      "translatedAt": "2027-01-02T13:36:00.870Z",
+      "updatedAt": "2027-01-02T13:36:00.870Z"
+    },
+    "3dfcf27d9ee1d96ee9d1b3a957fc109a79d49d55fc8c8f1b49d74a5cac587f5c": {
+      "titleKo": "헤즈볼라, 이란 공습 규탄했으나 재개된 전쟁 참전 여부는 밝히지 않아",
+      "model": "gemini-2.5-flash",
+      "translatedAt": "2027-01-02T13:36:00.870Z",
+      "updatedAt": "2027-01-02T13:36:00.870Z"
+    },
+    "fadf47825b600a6c3258bf8f11ebb96c57cef8b0619542ffa50285ca3761f570": {
+      "titleKo": "이는 트럼프의 이란 전쟁이며, 이스라엘은 그 어느 때보다 치열한 싸움에 직면해 있다",
+      "model": "gemini-2.5-flash",
+      "translatedAt": "2027-01-02T13:36:00.870Z",
+      "updatedAt": "2027-01-02T13:36:00.870Z"
+    },
+    "8cfe169b1851bafbcf6da472491b70f010b9ab95c4f3231bb95cf2de066f2773": {
+      "titleKo": "세계 내향인의 날을 축하합시다! (조용히)",
+      "model": "gemini-2.5-flash",
+      "translatedAt": "2027-01-02T13:36:00.870Z",
+      "updatedAt": "2027-01-02T13:36:00.870Z"
+    },
+    "7c27a356ac53f4613d220aa46d8993aa14fdebd93ef1cfe9dc390157f13b11c7": {
+      "titleKo": "이란 보건부 \"미·이스라엘 공습으로 97명 사망·수백 명 부상\"",
+      "model": "gemini-2.5-flash",
+      "translatedAt": "2027-01-02T13:36:00.870Z",
+      "updatedAt": "2027-01-02T13:36:00.870Z"
+    },
+    "12d0a471be0d603f2074f9a95bb5e0efd1126aadd26261090be978e3560851f5": {
+      "titleKo": "토요일 이란 내 미·이스라엘 공습으로 100명 가까이 사망",
+      "model": "gemini-2.5-flash",
+      "translatedAt": "2027-01-02T13:36:00.870Z",
+      "updatedAt": "2027-01-02T13:36:00.870Z"
+    },
+    "95464756d7d7e5456e0d85d4537694c3bb3f9259536d70ced67dec95172f96e4": {
+      "titleKo": "미국과 이스라엘의 최신 이란 공습에 대해 알려진 사실",
+      "model": "gemini-2.5-flash",
+      "translatedAt": "2027-01-02T13:36:00.870Z",
+      "updatedAt": "2027-01-02T13:36:00.870Z"
+    },
+    "207f9e726ed2f0e87f6bf89469c18d3725c65be9bddc117564e1ca7b7c84eb28": {
+      "titleKo": "사우디 민방위 \"리야드서 이란의 공격으로 12명 사망·13명 부상\"",
+      "model": "gemini-2.5-flash",
+      "translatedAt": "2027-01-02T13:36:00.870Z",
+      "updatedAt": "2027-01-02T13:36:00.870Z"
+    },
+    "c4e73c562a0018733ec85e118bf3550da4bc1d0f2ef101e17aac1f10a44c8de7": {
+      "titleKo": "헤즈볼라, 이란에 대한 미·이스라엘 공습 규탄했으나 군사 행동 위협은 자제",
+      "model": "gemini-2.5-flash",
+      "translatedAt": "2027-01-02T13:36:00.870Z",
+      "updatedAt": "2027-01-02T13:36:00.870Z"
+    },
+    "c33ddca17d98cf5b0418bb44937e96fa1f49a6852ec5c2cb9f201188ac366f3d": {
+      "titleKo": "미·이스라엘 공습으로 이란의 다수 목표물에 대한 미사일 공격 촉발",
+      "model": "gemini-2.5-flash",
+      "translatedAt": "2027-01-02T13:36:00.870Z",
+      "updatedAt": "2027-01-02T13:36:00.870Z"
+    },
+    "750ead3a17039683af1379361788b6ecb2a1b27111192e96e80f842410a613f4": {
+      "titleKo": "마크롱 \"이란에 대한 미·이스라엘 공습 즉각 중단되어야\"",
+      "model": "gemini-2.5-flash",
+      "translatedAt": "2027-01-02T13:36:00.870Z",
+      "updatedAt": "2027-01-02T13:36:00.870Z"
+    },
+    "7bdf8580f0a10ee823540c558b436fbfb7c28724ee94a18dc4ec1a9c65f8264f": {
+      "titleKo": "목격자들 \"바레인 주재 미국 대사관 피격\"",
+      "model": "gemini-2.5-flash",
+      "translatedAt": "2027-01-02T13:36:00.870Z",
+      "updatedAt": "2027-01-02T13:36:00.870Z"
+    },
+    "721ba023b522504731e2123a91275c5bcfb9356dbf226bebbe88eb3ae444a378": {
+      "titleKo": "미 법무부, 윌머할의 전직 변호사가 지위 이용해 외교관들에게 해를 끼쳤는지 조사 중",
       "model": "gemini-2.5-flash",
       "translatedAt": "2027-01-02T06:06:12.838Z",
       "updatedAt": "2027-01-02T06:06:12.838Z"
@@ -49,12 +535,6 @@
       "translatedAt": "2027-01-02T06:06:12.838Z",
       "updatedAt": "2027-01-02T06:06:12.838Z"
     },
-    "4aab0ec1c70a857253ef7475446299abddc74558138fb27b572fd21ed44c3589": {
-      "titleKo": "전 세계에서 2027년을 맞이하는 새해 축제. 사진으로 보기.",
-      "model": "gemini-2.5-flash",
-      "translatedAt": "2027-01-02T06:06:12.838Z",
-      "updatedAt": "2027-01-02T06:06:12.838Z"
-    },
     "e02ca394c9d2dc0bfee0f9069cd778b5c00e021d7d631b916fe942918ca82c07": {
       "titleKo": "푸틴 대통령과 젤렌스키 대통령, 군사 침공 두고 신년 연설",
       "model": "gemini-2.5-flash",
@@ -85,38 +565,8 @@
       "translatedAt": "2027-01-02T06:06:12.838Z",
       "updatedAt": "2027-01-02T06:06:12.838Z"
     },
-    "15c56f6f09526c28e06bdcf7944e653798db34c14d7566039d9ea70784cde255": {
-      "titleKo": "미국의 아바나 공습 며칠 뒤, 불안감 속에 2027년 맞이하는 쿠바인들",
-      "model": "gemini-2.5-flash",
-      "translatedAt": "2027-01-02T06:06:12.838Z",
-      "updatedAt": "2027-01-02T06:06:12.838Z"
-    },
-    "444fcb7cfa21c460e5a016a1326a1fb0e70515c5b6e98624a0a6320018302671": {
-      "titleKo": "우크라이나·이란·쿠바 사이에서... 트럼프, 복합적 외교 정책 난제로 2026년 마감",
-      "model": "gemini-2.5-flash",
-      "translatedAt": "2027-01-02T06:06:12.838Z",
-      "updatedAt": "2027-01-02T06:06:12.838Z"
-    },
-    "ca886fa2a28388037b91a6e0a64f4e13dafea215cb3d463e63c345a503bab20c": {
-      "titleKo": "교황, 신년 메시지에서 '권력 숭배' 지배된 세계에 평화 촉구",
-      "model": "gemini-2.5-flash",
-      "translatedAt": "2027-01-02T06:06:12.838Z",
-      "updatedAt": "2027-01-02T06:06:12.838Z"
-    },
-    "a97d90bbe6235b45a1655bb365eb2fb0f44ceaf3abc3cc923bde912f35242ace": {
-      "titleKo": "[올해의 정국] 다카이치 총리, 총재선 재선이 초점… 야당은 연대가 과제",
-      "model": "gemini-2.5-flash",
-      "translatedAt": "2027-01-02T06:06:12.838Z",
-      "updatedAt": "2027-01-02T06:06:12.838Z"
-    },
     "79ab38a6c3d674987310a1cba055cba1f4f226e0fa9928ebcce2ebfe26211b5f": {
       "titleKo": "이스라엘군, 2026년 군인 113명 사망 보고… 자살은 16년 만에 최고치",
-      "model": "gemini-2.5-flash",
-      "translatedAt": "2027-01-02T06:06:12.838Z",
-      "updatedAt": "2027-01-02T06:06:12.838Z"
-    },
-    "a74b2b6d27bdf34f86d9db5e0b519ab1a0fff4ffcaf7bc2600d1d20b16436c3d": {
-      "titleKo": "새해를 맞이한 런던, '연대의 메시지' 전해",
       "model": "gemini-2.5-flash",
       "translatedAt": "2027-01-02T06:06:12.838Z",
       "updatedAt": "2027-01-02T06:06:12.838Z"
@@ -133,24 +583,6 @@
       "translatedAt": "2027-01-02T06:06:12.838Z",
       "updatedAt": "2027-01-02T06:06:12.838Z"
     },
-    "907e92a5f1299994b25afc233574c111f382beb379fe2c7bf874d563f933bf81": {
-      "titleKo": "카슈미르 마을 덮친 눈사태로 사망자 수 엇갈린 가운데 수색 작업 진행 중",
-      "model": "gemini-2.5-flash",
-      "translatedAt": "2027-01-02T06:06:12.838Z",
-      "updatedAt": "2027-01-02T06:06:12.838Z"
-    },
-    "0250aee70427263bb77234dfaa91169e139a062e844292410a7cd6107ed3832a": {
-      "titleKo": "영상: 볼 드롭과 불꽃놀이로 새해를 맞이하는 뉴욕",
-      "model": "gemini-2.5-flash",
-      "translatedAt": "2027-01-02T06:06:12.838Z",
-      "updatedAt": "2027-01-02T06:06:12.838Z"
-    },
-    "db538528b28039e94640cba2f9b0fdfabcb4ebc39e006fcce1d22c3ad084b433": {
-      "titleKo": "메이지 신궁에서 나무 쓰러져… 강풍 영향 듯, 마바시에서는 날아오는 물체도",
-      "model": "gemini-2.5-flash",
-      "translatedAt": "2027-01-02T06:06:12.838Z",
-      "updatedAt": "2027-01-02T06:06:12.838Z"
-    },
     "25ef0e50dc17878827b95874f9abb641692f634a5f154cc0ab6a9c23a475689d": {
       "titleKo": "바르네아: 더 많은 인질이 살아서 돌아올 수 있었다, 네타냐후는 카타르 자금 지원 유지를 지시했다",
       "model": "gemini-2.5-flash",
@@ -163,44 +595,14 @@
       "translatedAt": "2027-01-02T06:06:12.838Z",
       "updatedAt": "2027-01-02T06:06:12.838Z"
     },
-    "cff2b7254964b542d4ee72e40a6b1447ee74d37c14b02d6215d32b5bc88a94b9": {
-      "titleKo": "러시아와 우크라이나, 신년 휴전 중 포로 700명 교환",
-      "model": "gemini-2.5-flash",
-      "translatedAt": "2027-01-02T06:06:12.838Z",
-      "updatedAt": "2027-01-02T06:06:12.838Z"
-    },
-    "2a6dd9dce9b5d49a4161cc527cfcb8620b3d093abc00686d1ad45475a988d622": {
-      "titleKo": "인도네시아 술라웨시섬 강타한 돌발 홍수, 최소 4명 사망·13명 실종",
-      "model": "gemini-2.5-flash",
-      "translatedAt": "2027-01-02T06:06:12.838Z",
-      "updatedAt": "2027-01-02T06:06:12.838Z"
-    },
     "ee2e5eec87aa8080b1bfea5d781cef48612064a7637fde27f7d57b9aef785f5a": {
       "titleKo": "예루살렘시, 좌파 성향 NGO는 거부하고 우파 단체들에는 세금 감면 혜택 부여",
       "model": "gemini-2.5-flash",
       "translatedAt": "2027-01-02T06:06:12.838Z",
       "updatedAt": "2027-01-02T06:06:12.838Z"
     },
-    "6735d78ef1658baea893b4ba4848f3ee7d9a2996b4350e20deb75cebb78c5249": {
-      "titleKo": "새해 첫날에도 공습 계속… 가자지구 전역의 이스라엘 공습으로 어린이 포함 팔레스타인인 18명 사망",
-      "model": "gemini-2.5-flash",
-      "translatedAt": "2027-01-02T06:06:12.838Z",
-      "updatedAt": "2027-01-02T06:06:12.838Z"
-    },
     "c7b1e14433ba8344e7dc4b265c93bfbc6b8a12fac793081c08f76519d6eff88d": {
       "titleKo": "캘리포니아주, 강력한 겨울 폭풍에 흠뻑 젖으며 새해 시작",
-      "model": "gemini-2.5-flash",
-      "translatedAt": "2027-01-02T06:06:12.838Z",
-      "updatedAt": "2027-01-02T06:06:12.838Z"
-    },
-    "740ddc18823608cd758d1a2436cd37cccca5eff233b65b858bd10670eb8a0819": {
-      "titleKo": "쿠바, 미군이 폭격한 군사시설 내 드론들은 방어용이었다고 밝혀",
-      "model": "gemini-2.5-flash",
-      "translatedAt": "2027-01-02T06:06:12.838Z",
-      "updatedAt": "2027-01-02T06:06:12.838Z"
-    },
-    "38c9d9caed9387631890ef782eaee96be22de4e74872e6566b98eb7c3ec0fc46": {
-      "titleKo": "남부 캘리포니아에서 거센 폭풍 위력 키워",
       "model": "gemini-2.5-flash",
       "translatedAt": "2027-01-02T06:06:12.838Z",
       "updatedAt": "2027-01-02T06:06:12.838Z"
@@ -223,56 +625,8 @@
       "translatedAt": "2027-01-02T06:06:12.838Z",
       "updatedAt": "2027-01-02T06:06:12.838Z"
     },
-    "60260f923a7098adfc5e78a74c2972df7ae98af017e67e4c940144ec972a0675": {
-      "titleKo": "이스라엘 국방 당국자: 대(對)이란 전쟁 결정은 온전히 트럼프에게 달려 있어",
-      "model": "gemini-2.5-flash",
-      "translatedAt": "2027-01-02T06:06:12.838Z",
-      "updatedAt": "2027-01-02T06:06:12.838Z"
-    },
-    "78af343d9923017b066b6d7ebbf2c929e1bc249afeb29a01c586124a0d9e3d8b": {
-      "titleKo": "41명 사망한 스위스 나이트클럽 참사 1주기 맞아 추모 이어져",
-      "model": "gemini-2.5-flash",
-      "translatedAt": "2027-01-02T06:06:12.838Z",
-      "updatedAt": "2027-01-02T06:06:12.838Z"
-    },
-    "f9bdb55dc68a7b3a6349791561aba54fd33613bdc0c8aca6fc1981033103a3d4": {
-      "titleKo": "우크라이나, 양측이 휴전 위반 공방 벌이는 사이 러시아 공격으로 6명 사망했다고 밝혀",
-      "model": "gemini-2.5-flash",
-      "translatedAt": "2027-01-02T06:06:12.838Z",
-      "updatedAt": "2027-01-02T06:06:12.838Z"
-    },
-    "57012585f0871641665253cf171264560f668631d1b9b98a5cf308100e4655ed": {
-      "titleKo": "네덜란드, 폭죽 금지 덕분에 올해 새해는 더 차분한 분위기로 시작돼",
-      "model": "gemini-2.5-flash",
-      "translatedAt": "2027-01-02T06:06:12.838Z",
-      "updatedAt": "2027-01-02T06:06:12.838Z"
-    },
-    "7601a9fe2cd86fa3c80c4cce8ee740822bbf1c100397c00cdfc03febf961c05c": {
-      "titleKo": "폭풍 에릭, 프랑스 강타하며 바람·비·눈으로 연휴 여행길 마비시켜",
-      "model": "gemini-2.5-flash",
-      "translatedAt": "2027-01-02T06:06:12.838Z",
-      "updatedAt": "2027-01-02T06:06:12.838Z"
-    },
     "4b947b330e1fba65e864cd8d58d8aad9ee3df189645bd223c00d1c166c7c417c": {
       "titleKo": "이스라엘 여성 지도자들, 뉴욕 방문 중 미국 유대인 카운터파트와 회동",
-      "model": "gemini-2.5-flash",
-      "translatedAt": "2027-01-02T06:06:12.838Z",
-      "updatedAt": "2027-01-02T06:06:12.838Z"
-    },
-    "a55d46dfd75b616b0b7b0286d4f3de6720306ab07e3ac57dbf4d89a7879b784b": {
-      "titleKo": "최신 뉴스 브리핑 | 2027년 1월 1일 - 저녁",
-      "model": "gemini-2.5-flash",
-      "translatedAt": "2027-01-02T06:06:12.838Z",
-      "updatedAt": "2027-01-02T06:06:12.838Z"
-    },
-    "f94e6b1ed28230ffdf99cef995f42a797c06a98e0958fde8b0afe563963a7782": {
-      "titleKo": "교육·교통·세제: 재무장관, 대규모 금융 개혁안 발표",
-      "model": "gemini-2.5-flash",
-      "translatedAt": "2027-01-02T06:06:12.838Z",
-      "updatedAt": "2027-01-02T06:06:12.838Z"
-    },
-    "69e634c70dac24a8a01c90ffc2476ce9e3ea91e788606259345cfc016dede5d8": {
-      "titleKo": "시부야 귀금속점서 강도… 매장 내 방범 카메라에 전말 고스란히 담겨, 2인조 도주",
       "model": "gemini-2.5-flash",
       "translatedAt": "2027-01-02T06:06:12.838Z",
       "updatedAt": "2027-01-02T06:06:12.838Z"
@@ -289,44 +643,14 @@
       "translatedAt": "2027-01-02T06:06:12.838Z",
       "updatedAt": "2027-01-02T06:06:12.838Z"
     },
-    "0d87e82fc0309c7f03a5693129aabadc165f5a2f6555291af5bee1f6c25b05ab": {
-      "titleKo": "카슈미르 눈사태 사망자 72명으로 증가; 두 번째 눈사태로 13명 사망",
-      "model": "gemini-2.5-flash",
-      "translatedAt": "2027-01-02T06:06:12.838Z",
-      "updatedAt": "2027-01-02T06:06:12.838Z"
-    },
     "b45edc6060159fc0645b4cfec1ad1ab058fd27d1e99036decaea4cf66863a5a3": {
       "titleKo": "민주당의 의회 장악 앞두고 대법원장 '상호 존중' 촉구",
       "model": "gemini-2.5-flash",
       "translatedAt": "2027-01-02T06:06:12.838Z",
       "updatedAt": "2027-01-02T06:06:12.838Z"
     },
-    "ebdf2ca60b1e5b130b648482df931fd95407462015f7efd8ce9c71cde72cc1a0": {
-      "titleKo": "2026년 '퇴출 금지어' 목록: '슬로파간다', '맥싱', '로우키' 퇴출",
-      "model": "gemini-2.5-flash",
-      "translatedAt": "2027-01-02T06:06:12.838Z",
-      "updatedAt": "2027-01-02T06:06:12.838Z"
-    },
-    "319f8328688a0b041de9df8291f7ae92fa4b69afc1d1ca4e2a3d5790fc39b5eb": {
-      "titleKo": "트럼프 대통령, 미국과 이스라엘이 이란을 상대로 공동 작전에 착수했다고 밝혀",
-      "model": "gemini-2.5-flash",
-      "translatedAt": "2027-01-02T06:06:12.838Z",
-      "updatedAt": "2027-01-02T06:06:12.838Z"
-    },
     "61160435a91a88c20a878f8504b17fe6eb7e38c943bcb8e96ec61b123ee3e24b": {
       "titleKo": "미국과 이스라엘, 이란 최고지도자를 겨냥해 이란에 공습 감행",
-      "model": "gemini-2.5-flash",
-      "translatedAt": "2027-01-02T06:06:12.838Z",
-      "updatedAt": "2027-01-02T06:06:12.838Z"
-    },
-    "914e59cefa1ecd1a74555d8f59a29d734d7e397cce8d938b2977da1531df0c02": {
-      "titleKo": "젯블루 여객기, 유압 장치 문제로 FLL에 비상 착륙",
-      "model": "gemini-2.5-flash",
-      "translatedAt": "2027-01-02T06:06:12.838Z",
-      "updatedAt": "2027-01-02T06:06:12.838Z"
-    },
-    "f5626c7e293d1f7d33de7ffc19137b018c3828522f441eed1007c52ada58395c": {
-      "titleKo": "트럼프의 높아진 자동차 관세가 캐나다 카니에게 새로운 통상 딜레마를 만들어내",
       "model": "gemini-2.5-flash",
       "translatedAt": "2027-01-02T06:06:12.838Z",
       "updatedAt": "2027-01-02T06:06:12.838Z"
@@ -355,18 +679,6 @@
       "translatedAt": "2027-01-02T06:06:12.838Z",
       "updatedAt": "2027-01-02T06:06:12.838Z"
     },
-    "969c9defd13d5440b19b0b6c7fe4da5e754cb60b19c74d9d24bdb3dd91abc304": {
-      "titleKo": "로즈볼 경기, 남칼로리포니아 폭풍 속 토요일로 연기",
-      "model": "gemini-2.5-flash",
-      "translatedAt": "2027-01-02T06:06:12.838Z",
-      "updatedAt": "2027-01-02T06:06:12.838Z"
-    },
-    "a27f23d1539939ca09717d022dcaa894323cd0ac362f40be5a5527c94dba6630": {
-      "titleKo": "이란 공습 속 전국에 공습 경보 울리며 이스라엘 영공 폐쇄 및 항공편 운항 중단",
-      "model": "gemini-2.5-flash",
-      "translatedAt": "2027-01-02T06:06:12.838Z",
-      "updatedAt": "2027-01-02T06:06:12.838Z"
-    },
     "2d91e72a36ea25e39fc76b896a21786c1acb948ae7bcfdc5e930b8d5c97ba277": {
       "titleKo": "하마 피오나부터 원숭이 펀치까지: 2026년의 동물들을 기억하며",
       "model": "gemini-2.5-flash",
@@ -375,12 +687,6 @@
     },
     "826966eee831868bb542f17796a4943dedde0ca9dc17238ff36191e27cf69efd": {
       "titleKo": "수개월 간의 소강상태 끝에 미국과 이스라엘, 대이란 신규 공습 단행",
-      "model": "gemini-2.5-flash",
-      "translatedAt": "2027-01-02T06:06:12.838Z",
-      "updatedAt": "2027-01-02T06:06:12.838Z"
-    },
-    "584870f4f01ebdd54a64d401d23f0f4484648bb4432dee1fe90361f3a0938fda": {
-      "titleKo": "기회의 바다: MEXT 장학금이 글로벌 인재와 일본을 연결하는 법",
       "model": "gemini-2.5-flash",
       "translatedAt": "2027-01-02T06:06:12.838Z",
       "updatedAt": "2027-01-02T06:06:12.838Z"
@@ -433,12 +739,6 @@
       "translatedAt": "2027-01-02T06:06:12.838Z",
       "updatedAt": "2027-01-02T06:06:12.838Z"
     },
-    "8c22c4575e762a355e8577487837b58d3ca3e09afa082c35a696143a056478e3": {
-      "titleKo": "미국, 이란의 \"미국 관료 표적화 노력\"에 대한 보고서 발표",
-      "model": "gemini-2.5-flash",
-      "translatedAt": "2027-01-02T06:06:12.838Z",
-      "updatedAt": "2027-01-02T06:06:12.838Z"
-    },
     "062b5d31f9e2267c9ca3f82e8cd2c87252eaec704f8c56decb2f9e75e763584a": {
       "titleKo": "이란과의 분쟁 속 이스라엘 남부에 처음으로 경보 발령",
       "model": "gemini-2.5-flash",
@@ -475,26 +775,8 @@
       "translatedAt": "2027-01-02T06:06:12.838Z",
       "updatedAt": "2027-01-02T06:06:12.838Z"
     },
-    "25ccc18d5e5cb7b352385f0233f269e780c9288b80f94f56736cdf490bb6060f": {
-      "titleKo": "[데스크 해설] 미국과 이스라엘, 이란에 대규모 공격",
-      "model": "gemini-2.5-flash",
-      "translatedAt": "2027-01-02T06:06:12.838Z",
-      "updatedAt": "2027-01-02T06:06:12.838Z"
-    },
-    "a2140213ecb2a4d4fa6fe6a59223f57656446137df7b381aab306736df38768b": {
-      "titleKo": "[영상] 픽업 뉴스 (1월 2일)",
-      "model": "gemini-2.5-flash",
-      "translatedAt": "2027-01-02T06:06:12.838Z",
-      "updatedAt": "2027-01-02T06:06:12.838Z"
-    },
     "0023893791e69d2d369aa64ccd71e20293848aa98b6826359d179f044e13139e": {
       "titleKo": "이란의 공격 속 두바이에서 요격 파편으로 1명 사망, 2명 부상",
-      "model": "gemini-2.5-flash",
-      "translatedAt": "2027-01-02T06:06:12.838Z",
-      "updatedAt": "2027-01-02T06:06:12.838Z"
-    },
-    "c04b4d8ac4e5dbde655adfdbfe39428f2615b44039c58885a8c5357343458e1a": {
-      "titleKo": "성지에서 십자군이 설탕을 산업으로 만들다, 세계는 결코 이전과 같지 않을 것",
       "model": "gemini-2.5-flash",
       "translatedAt": "2027-01-02T06:06:12.838Z",
       "updatedAt": "2027-01-02T06:06:12.838Z"
@@ -505,20 +787,8 @@
       "translatedAt": "2027-01-02T06:06:12.838Z",
       "updatedAt": "2027-01-02T06:06:12.838Z"
     },
-    "17297f27b1d13d5de2c091fb35b4dd12a385e17bfab004a99d3f90aa4c42d300": {
-      "titleKo": "냉소적인 태도가 당신의 삶을 망치고 있다. 하지만 벗어날 방법은 있다",
-      "model": "gemini-2.5-flash",
-      "translatedAt": "2027-01-02T06:06:12.838Z",
-      "updatedAt": "2027-01-02T06:06:12.838Z"
-    },
     "f649465559c1e87dffa89ed7c321c38da1345956999edc1730e20289219dceb8": {
       "titleKo": "【교통 영향】 항공편 결항 잇따라, 신칸센은 대체로 정상 운행",
-      "model": "gemini-2.5-flash",
-      "translatedAt": "2027-01-02T06:06:12.838Z",
-      "updatedAt": "2027-01-02T06:06:12.838Z"
-    },
-    "ced9529d415befdaee7b574bf8a5f370e9a4d2bfe8115d9ebfef8bbe4f687c64": {
-      "titleKo": "미 중부사령부, 이란 공격에 '모든 폭탄의 어머니' 사용했다고 발표",
       "model": "gemini-2.5-flash",
       "translatedAt": "2027-01-02T06:06:12.838Z",
       "updatedAt": "2027-01-02T06:06:12.838Z"
@@ -547,18 +817,6 @@
       "translatedAt": "2027-01-02T06:06:12.838Z",
       "updatedAt": "2027-01-02T06:06:12.838Z"
     },
-    "323bb79e246a0640bc8a186620f22244015b8b6e5a38ac6cf305d9fd66e7be6c": {
-      "titleKo": "공명당 오카모토 대표, 소비세 감세 두고 \"2년 후 대비해 대책 신속히\"",
-      "model": "gemini-2.5-flash",
-      "translatedAt": "2027-01-02T06:06:12.838Z",
-      "updatedAt": "2027-01-02T06:06:12.838Z"
-    },
-    "bc2163f5af870e5cf2a7f625cd235fe85f5b3e0c11cb61dfe2c82ff7f8db896e": {
-      "titleKo": "트럼프 대통령, 모지타바 살해는 \"반반 또는 7대 3\"",
-      "model": "gemini-2.5-flash",
-      "translatedAt": "2027-01-02T06:06:12.838Z",
-      "updatedAt": "2027-01-02T06:06:12.838Z"
-    },
     "f99c79b20a552c87402657b4dda66d4a763482113d5cb196d2b2a46b1e3ba457": {
       "titleKo": "이란, 이스라엘을 향해 또다시 미사일 일제 사격 감행",
       "model": "gemini-2.5-flash",
@@ -573,12 +831,6 @@
     },
     "abd8c3015c91b05f7efb08e3211aed692b6c8b8f6618046e1ed0d7d413f39d7d": {
       "titleKo": "이란, 미·이스라엘 공습 관련 유엔 안보리 '긴급회의' 소집 요구",
-      "model": "gemini-2.5-flash",
-      "translatedAt": "2027-01-02T06:06:12.838Z",
-      "updatedAt": "2027-01-02T06:06:12.838Z"
-    },
-    "fd8fa15f4310ee14d10492cb1d5a7d2d992ac74e194863be599b5ee60a53dfb2": {
-      "titleKo": "백화점서 첫 세일 시작… 물가 고등 이어지는 가운데 식품福주머니 늘려",
       "model": "gemini-2.5-flash",
       "translatedAt": "2027-01-02T06:06:12.838Z",
       "updatedAt": "2027-01-02T06:06:12.838Z"
@@ -621,18 +873,6 @@
     },
     "a59ff5384f48499c9d565fe208bfcd6139a1de5e00d6793a1759a1bf85332ca5": {
       "titleKo": "맘다니, 미국의 대이란 공습은 '불법 침략 전쟁'이라고 규정",
-      "model": "gemini-2.5-flash",
-      "translatedAt": "2027-01-02T06:06:12.838Z",
-      "updatedAt": "2027-01-02T06:06:12.838Z"
-    },
-    "46f26d61e899886d57e9f640c4ad8cbc6e16ce0499606eac72e17085f05e26ea": {
-      "titleKo": "알바니지, 중동 분쟁 재개 '매우 우려스럽다'며 이란에 공격 중단 촉구",
-      "model": "gemini-2.5-flash",
-      "translatedAt": "2027-01-02T06:06:12.838Z",
-      "updatedAt": "2027-01-02T06:06:12.838Z"
-    },
-    "b11612e4721684428b16831e027d3478f15ef60eb357dbe5246dc93372db05ab": {
-      "titleKo": "6개월간의 외교 후 트럼프는 왜 이란과의 전쟁으로 돌아갔나 - 분석",
       "model": "gemini-2.5-flash",
       "translatedAt": "2027-01-02T06:06:12.838Z",
       "updatedAt": "2027-01-02T06:06:12.838Z"
@@ -29760,246 +30000,6 @@
       "model": "gemini-2.5-flash",
       "translatedAt": "2026-11-19T00:44:58.246Z",
       "updatedAt": "2026-11-19T00:44:58.246Z"
-    },
-    "47ecd52f695abc30f64a358509f73b9dbf1534225e3967698ae3861daa6d200d": {
-      "titleKo": "앤트로픽 IPO, 당신의 401(k)와 AI 산업에 미칠 영향은?",
-      "model": "gemini-2.5-flash",
-      "translatedAt": "2026-11-19T00:44:58.246Z",
-      "updatedAt": "2026-11-19T00:44:58.246Z"
-    },
-    "495102eb6cf09b83ea9792c1a9b3133897a73518ddff41b40115bea209154406": {
-      "titleKo": "라미레즈 의원, 최근 기술 장애 관련 당국 안심 발언 '믿기 어렵다' 비판",
-      "model": "gemini-2.5-flash",
-      "translatedAt": "2026-11-19T00:44:58.246Z",
-      "updatedAt": "2026-11-19T00:44:58.246Z"
-    },
-    "ea4db97a002623e4de27170c8194b1805f2806688c124a867769ac47e8c100bf": {
-      "titleKo": "앤트로픽, IPO 주당 83달러 가격 발표",
-      "model": "gemini-2.5-flash",
-      "translatedAt": "2026-11-19T00:44:58.246Z",
-      "updatedAt": "2026-11-19T00:44:58.246Z"
-    },
-    "cd7b73d16f997cf56a2f66d510763b5bcbe3a370899d1235bcbb79448d3e5f0b": {
-      "titleKo": "클로드 개발사 앤트로픽, 1조 4천억 달러 이상 규모로 증시 데뷔 임박",
-      "model": "gemini-2.5-flash",
-      "translatedAt": "2026-11-19T00:44:58.246Z",
-      "updatedAt": "2026-11-19T00:44:58.246Z"
-    },
-    "404c14660ff47e5f46abb82ff921e976e4fe28bc30326f53b2bfc5885768169b": {
-      "titleKo": "사우디, \"경보 발령 후 남부 3개 도시 위험 지나갔다\"",
-      "model": "gemini-2.5-flash",
-      "translatedAt": "2026-11-19T00:44:58.246Z",
-      "updatedAt": "2026-11-19T00:44:58.246Z"
-    },
-    "9c9a6a0f0cb0490ee3ab8cac01bcb25fa77da501fbc40915ebc3a46f2035eb9b": {
-      "titleKo": "트럼프, 시진핑·푸틴과 회담 위해 중국 방문…무엇을 기대할까?",
-      "model": "gemini-2.5-flash",
-      "translatedAt": "2026-11-19T00:44:58.246Z",
-      "updatedAt": "2026-11-19T00:44:58.246Z"
-    },
-    "06cf62fa195ef408e01c57e5149afddd5cbeadd5b20958e2408c24341ceb2b92": {
-      "titleKo": "러시아인, 우크라이나 지원 美 방위산업체 스파이 혐의",
-      "model": "gemini-2.5-flash",
-      "translatedAt": "2026-11-19T00:44:58.246Z",
-      "updatedAt": "2026-11-19T00:44:58.246Z"
-    },
-    "0336854c2574ec7390d6df65e44dde17595d0bc7d8bcf9658f18b96018c30ffc": {
-      "titleKo": "하원의장 민주당 후보로 쉽게 지명된 하킴 제프리스, 그에 대해 알아야 할 것들",
-      "model": "gemini-2.5-flash",
-      "translatedAt": "2026-11-19T00:44:58.246Z",
-      "updatedAt": "2026-11-19T00:44:58.246Z"
-    },
-    "770a9c1a2108db4c354e1b5ca7c073a3dafa77b30da0785fe3f95072afccaaf5": {
-      "titleKo": "앤트로픽, 목요일 상장 예정…역사상 최대 규모 IPO 중 하나 될 수도",
-      "model": "gemini-2.5-flash",
-      "translatedAt": "2026-11-19T00:44:58.246Z",
-      "updatedAt": "2026-11-19T00:44:58.246Z"
-    },
-    "3e0c718e4dfca9f0fd1d4875bc6609de2501e93af422564c5e3429ad0eb9f2c1": {
-      "titleKo": "뉴욕 증시 다우, 한때 1000달러 넘게 하락…IT·금융주 매도 주문",
-      "model": "gemini-2.5-flash",
-      "translatedAt": "2026-11-18T18:34:22.355Z",
-      "updatedAt": "2026-11-18T18:34:22.355Z"
-    },
-    "af952c8095e47f3af2f8939f19de19a4a896a3a07bc3d0cccbb6622982d968e0": {
-      "titleKo": "미군, 이란 미사일 시설 공격... 양측 공방전으로 확산",
-      "model": "gemini-2.5-flash",
-      "translatedAt": "2026-11-18T18:34:22.355Z",
-      "updatedAt": "2026-11-18T18:34:22.355Z"
-    },
-    "d8857d4670298fa93bc49c65bfc067804377c62657840a25050bc7792dae721c": {
-      "titleKo": "서안지구서 개를 산에서 던진 혐의로 팔레스타인 부자 체포돼",
-      "model": "gemini-2.5-flash",
-      "translatedAt": "2026-11-18T18:34:22.355Z",
-      "updatedAt": "2026-11-18T18:34:22.355Z"
-    },
-    "fb7c5e8aa3f870cc43ee7872a25070c3971a64f0d7d0221b9c1501efd590ca50": {
-      "titleKo": "헤르초그 대통령, 아랍사회 '끔찍한 유혈사태' 비난…정부에 범죄 대책 촉구",
-      "model": "gemini-2.5-flash",
-      "translatedAt": "2026-11-18T18:34:22.355Z",
-      "updatedAt": "2026-11-18T18:34:22.355Z"
-    },
-    "1f69e25ab7aa4d54ad7358c4bc3ebd7dfa2be81565446f1cf0a818021019d705": {
-      "titleKo": "전 세계 정부, \"자바 결함으로 컴퓨터 시스템 해커에 노출\" 경고",
-      "model": "gemini-2.5-flash",
-      "translatedAt": "2026-11-18T18:34:22.355Z",
-      "updatedAt": "2026-11-18T18:34:22.355Z"
-    },
-    "4d631a1299d038b1a257d7aa8f102b93c7194a3ac335f116db6f8d5d718371f2": {
-      "titleKo": "이스라엘 '딥테크' 프로젝트에 최대 150만 달러 지원하는 새 보조금 프로그램 시작",
-      "model": "gemini-2.5-flash",
-      "translatedAt": "2026-11-18T18:34:22.355Z",
-      "updatedAt": "2026-11-18T18:34:22.355Z"
-    },
-    "910591eea151ab5d122ef2f05f9d545be121f340f9bedbdcd258f36cc5073366": {
-      "titleKo": "고프만, 워싱턴 방문 중 미국-이스라엘의 이란 공격 옹호 주장…소식통 보도",
-      "model": "gemini-2.5-flash",
-      "translatedAt": "2026-11-18T18:34:22.355Z",
-      "updatedAt": "2026-11-18T18:34:22.355Z"
-    },
-    "f8144621fc33e113432b29e65d7300a33aec10e43a8e33c8f343935bcb107559": {
-      "titleKo": "민주당, 하킴 제프리스 차기 미국 하원의장으로 공식 지명",
-      "model": "gemini-2.5-flash",
-      "translatedAt": "2026-11-18T18:34:22.355Z",
-      "updatedAt": "2026-11-18T18:34:22.355Z"
-    },
-    "21657ca0ba3f6aeaa0713714233a463379f4fd03720b109d045473c7c877cc89": {
-      "titleKo": "이스라엘군·COGAT, 서안지구 불법 건축물 철거 및 올리브 나무 수백 그루 제거",
-      "model": "gemini-2.5-flash",
-      "translatedAt": "2026-11-18T18:34:22.355Z",
-      "updatedAt": "2026-11-18T18:34:22.355Z"
-    },
-    "75c4a3f18f5993a8ae3cee3487b03bfdd84c714c75f2f3281602d71ecf22c613": {
-      "titleKo": "마크웨인 멀린, 항공 운항 중단에도 정부 전용기 이용해 축구 경기 참석 옹호",
-      "model": "gemini-2.5-flash",
-      "translatedAt": "2026-11-18T18:34:22.355Z",
-      "updatedAt": "2026-11-18T18:34:22.355Z"
-    },
-    "a27f89d3695f794d554c3a835ff3db387f2a2623e22f5c3b2c5130c2922f944c": {
-      "titleKo": "이스라엘·그리스 공군, '장거리 임무' 급유 훈련 완료",
-      "model": "gemini-2.5-flash",
-      "translatedAt": "2026-11-18T18:34:22.355Z",
-      "updatedAt": "2026-11-18T18:34:22.355Z"
-    },
-    "a5bb8e542edbf266c36deb4ab00639dddc66639fe6c6067f6b90fcd64ff0256d": {
-      "titleKo": "보도: 아이젠코트 블록 정당 대표들, 오늘 회의서 향후 방향 두고 논쟁",
-      "model": "gemini-2.5-flash",
-      "translatedAt": "2026-11-18T18:34:22.355Z",
-      "updatedAt": "2026-11-18T18:34:22.355Z"
-    },
-    "d3689fcb7cec2ac495b0369c240d98e52f35dc777616a5c6bc5a6ff61ca5ef5a": {
-      "titleKo": "미국 최대 데이터센터들, 일부 국가만큼 전력 소비",
-      "model": "gemini-2.5-flash",
-      "translatedAt": "2026-11-18T18:34:22.355Z",
-      "updatedAt": "2026-11-18T18:34:22.355Z"
-    },
-    "84e558a21a7caac3dbc307eb91d9fc007135d600984d8a5b77e03f85b08e2fdf": {
-      "titleKo": "이 기자가 \"그랜드 테프트 오토 VI\"를 \"놀라운 미국 서사시\"라 부르는 이유",
-      "model": "gemini-2.5-flash",
-      "translatedAt": "2026-11-18T18:34:22.355Z",
-      "updatedAt": "2026-11-18T18:34:22.355Z"
-    },
-    "6153b4f27fd84f8b15c03f4dfc44f497e7d6b60083b508c97bef53a42ebc3e65": {
-      "titleKo": "민주당, 수사 주시하며 쿠슈너 등 트럼프 측근에 기록 보존 경고",
-      "model": "gemini-2.5-flash",
-      "translatedAt": "2026-11-18T18:34:22.355Z",
-      "updatedAt": "2026-11-18T18:34:22.355Z"
-    },
-    "4c1bb666913c1e55900e5cdf19cf67a8563139ddeaa9c86c17d5419d48fd9683": {
-      "titleKo": "EPA와 LA시, 리니지 창고 화재 테스트 데이터 관련 피소",
-      "model": "gemini-2.5-flash",
-      "translatedAt": "2026-11-18T18:34:22.355Z",
-      "updatedAt": "2026-11-18T18:34:22.355Z"
-    },
-    "d9b6324dd4168f232d0665e83306c68868cb3092cc5ea15a43b98e1aff53e5fe": {
-      "titleKo": "출처 불명 TV 보도: 이스라엘, 근시일 내 이란 군사 행동 검토 중",
-      "model": "gemini-2.5-flash",
-      "translatedAt": "2026-11-18T18:34:22.355Z",
-      "updatedAt": "2026-11-18T18:34:22.355Z"
-    },
-    "d29ed78ee433e78b40bdc61dd751585eae31f6560d6f7e5743382830b7cd86d4": {
-      "titleKo": "미국 반시오니즘 형사 공모 사건 주 피고인, 추가 혐의 적용",
-      "model": "gemini-2.5-flash",
-      "translatedAt": "2026-11-18T18:34:22.355Z",
-      "updatedAt": "2026-11-18T18:34:22.355Z"
-    },
-    "96b9fcd88747fab81c821991aafc8b79ef3ea0af2f365f2b5d94d06369462a8d": {
-      "titleKo": "일리노이 에탄올 공장 폭탄 위협 관련 남성 기소",
-      "model": "gemini-2.5-flash",
-      "translatedAt": "2026-11-18T18:34:22.355Z",
-      "updatedAt": "2026-11-18T18:34:22.355Z"
-    },
-    "a2fad473e14da4fa6d6a5e0c9ff3c1ecd6c0231b69bcac2c668a8e3a13f8faec": {
-      "titleKo": "미국, 테러 단체 지정 확대 검토... 무슬림 형제단 국제적 압력 증대 직면 - 분석",
-      "model": "gemini-2.5-flash",
-      "translatedAt": "2026-11-18T18:34:22.355Z",
-      "updatedAt": "2026-11-18T18:34:22.355Z"
-    },
-    "13deee7ad0a0260a81222c6d57590627fcc301d18d8f3412e71a2c416bc11e19": {
-      "titleKo": "비평가들, '그랜드 테프트 오토 6' 걸작이라 평가",
-      "model": "gemini-2.5-flash",
-      "translatedAt": "2026-11-18T18:34:22.355Z",
-      "updatedAt": "2026-11-18T18:34:22.355Z"
-    },
-    "cc061abb343c34557ceb0bef4bddf8defa9886334ceb57da414bd2d0f30b1f65": {
-      "titleKo": "앤트로픽 IPO, 이번 주 상장 예정... AI 붐의 주요 시험대",
-      "model": "gemini-2.5-flash",
-      "translatedAt": "2026-11-18T18:34:22.355Z",
-      "updatedAt": "2026-11-18T18:34:22.355Z"
-    },
-    "8164007f94325d826336808166b68c3ee18aebcd9a20ac8d15f4d357ab419251": {
-      "titleKo": "'당신을 존경한다': 바이든의 네타냐후 마지막 통화 녹취록, 회고록과 상충 - 단독",
-      "model": "gemini-2.5-flash",
-      "translatedAt": "2026-11-18T09:52:39.232Z",
-      "updatedAt": "2026-11-18T09:52:39.232Z"
-    },
-    "bdb5767e57eb258c8437c1fa0b0c1f07ace30f2983540efdf3f96b731441234c": {
-      "titleKo": "미국, 호르무즈 해협 이란 케슘섬 공습 개시",
-      "model": "gemini-2.5-flash",
-      "translatedAt": "2026-11-18T09:52:39.232Z",
-      "updatedAt": "2026-11-18T09:52:39.232Z"
-    },
-    "1cac4bfcea0f8fde64501d95a194995fe653296e03ec50513d7ef7ebc609422c": {
-      "titleKo": "영국서 체포된 미군 병사, 간첩 혐의로 미국 구금 중",
-      "model": "gemini-2.5-flash",
-      "translatedAt": "2026-11-18T09:52:39.232Z",
-      "updatedAt": "2026-11-18T09:52:39.232Z"
-    },
-    "2f4445ffa6b7e50c9b8e3279906b2319dbade16b6909a69710a74328ceb317bd": {
-      "titleKo": "아랍 운동가 체포 배후 제보자, 고위 안보 관계자 사칭 후 총리실 사임",
-      "model": "gemini-2.5-flash",
-      "translatedAt": "2026-11-18T09:52:39.232Z",
-      "updatedAt": "2026-11-18T09:52:39.232Z"
-    },
-    "3582b47ef5a96cd3765004ae002775aa1119f2a0548b1eb4e13875d7d8168226": {
-      "titleKo": "이란 분쟁 도시서 새 반정부 시위 발생",
-      "model": "gemini-2.5-flash",
-      "translatedAt": "2026-11-18T09:52:39.232Z",
-      "updatedAt": "2026-11-18T09:52:39.232Z"
-    },
-    "2a34c79b574c0b671873133be7542b18b124c083107ff86378ab85ca4439de7e": {
-      "titleKo": "레오 교황 특사, 성지 기독교인에 위로와 통합 메시지 전달",
-      "model": "gemini-2.5-flash",
-      "translatedAt": "2026-11-18T09:52:39.232Z",
-      "updatedAt": "2026-11-18T09:52:39.232Z"
-    },
-    "b33665cd1ceb3eb70d43e95a78981f12167d020a5741964d9106ca0e4425fb2f": {
-      "titleKo": "벨벳 혁명 기념일, 슬로바키아 친러 지도자 규탄 시위",
-      "model": "gemini-2.5-flash",
-      "translatedAt": "2026-11-18T09:52:39.232Z",
-      "updatedAt": "2026-11-18T09:52:39.232Z"
-    },
-    "90501886f664d339c8d3b59d2ad6c2356c62b5aa1ca4f456b59ad994ecdbc962": {
-      "titleKo": "WATCH: 이글스 자폐증 재단 직원들, 경기 당일 빛났다",
-      "model": "gemini-2.5-flash",
-      "translatedAt": "2026-11-18T09:52:39.232Z",
-      "updatedAt": "2026-11-18T09:52:39.232Z"
-    },
-    "4c8fcb3bc19b65f97edfb17dc0a02c29eb6941003895f3207d65348201928bb2": {
-      "titleKo": "EU·아세안, 무역 관계 심화 추진…비공식 장벽에 기업들 고전하며 난관 여전",
-      "model": "gemini-2.5-flash",
-      "translatedAt": "2026-11-18T09:52:39.232Z",
-      "updatedAt": "2026-11-18T09:52:39.232Z"
     }
   }
 }
